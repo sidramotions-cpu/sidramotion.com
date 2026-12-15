@@ -28,9 +28,9 @@ export interface SeoPageConfig {
 export const SEO_PAGES: SeoPageConfig[] = [
   {
     slug: '/',
-    title: 'Sidra Motion | Software, Website, Video & Digital Marketing Agency in Lucknow',
+    title: 'Sidra Motion | Software, Website & Video Agency Lucknow',
     description:
-      'Sidra Motion (Lucknow, India) builds high-converting websites, custom ERP & POS software, 4K commercial videos, and complete Digital Marketing & SEO services. WhatsApp +91 6306348371.',
+      'Sidra Motion (Lucknow) builds custom ERP & POS software, React websites, 4K commercial videos, and Digital Marketing & SEO. WhatsApp +91 6306348371.',
     h1: 'We Turn Ideas Into Digital Experiences.',
     eyebrow: 'PREMIER SOFTWARE COMPANY & VIDEO STUDIO IN LUCKNOW',
     intro:
@@ -58,7 +58,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
     slug: '/website-development-company-lucknow',
     title: 'Website Development Company in Lucknow | Sidra Motion',
     description:
-      'Top Website Development Company in Lucknow, India. Fast React, Next.js & business websites starting ₹4,999–₹14,999 with 48-hour launch & local SEO. WhatsApp +91 6306348371.',
+      'Website Development Company in Lucknow building fast React & Next.js business sites starting ₹4,999 with 48-hour launch & local SEO. WhatsApp +91 6306348371.',
     h1: 'Website Development Company in Lucknow',
     eyebrow: 'SIDRA MOTION • SERVING LUCKNOW, UTTAR PRADESH & GLOBAL',
     intro:
@@ -101,9 +101,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/website-designer-lucknow',
-    title: 'Website Designer in Lucknow | Custom UI/UX & Responsive Sites – Sidra Motion',
+    title: 'Website Designer & UI/UX Company Lucknow | Sidra Motion',
     description:
-      'Hire an experienced Website Designer in Lucknow for modern, high-converting business websites, landing pages, and brand portals. Call or WhatsApp +91 6306348371.',
+      'Experienced Website Designer & UI/UX Company in Lucknow for modern responsive business sites, landing pages, and brand portals. Call +91 6306348371.',
     h1: 'Website Designer in Lucknow',
     eyebrow: 'SIDRA MOTION • CUSTOM UI/UX & BRAND DESIGN LUCKNOW',
     intro:
@@ -139,9 +139,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/software-company-lucknow',
-    title: 'Software Company in Lucknow | Custom Business & POS Software – Sidra Motion',
+    title: 'Software Company in Lucknow | Custom ERP & POS Software',
     description:
-      'Trusted Software Company in Lucknow, India building custom ERP, CRM, billing POS, clinic & Hajj/Umrah software. 50+ live demos available. WhatsApp +91 6306348371.',
+      'Top Software Company in Lucknow building custom ERP, CRM, billing POS, clinic & Hajj/Umrah software. 50+ live demos ready. WhatsApp +91 6306348371.',
     h1: 'Software Company in Lucknow',
     eyebrow: 'SIDRA MOTION • CUSTOM SOFTWARE ENGINEERING LUCKNOW',
     intro:
@@ -178,7 +178,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/seo-company-lucknow',
-    title: 'SEO Company in Lucknow | Technical, Local & On-Page SEO – Sidra Motion',
+    title: 'SEO Company in Lucknow | Local & Technical SEO Agency',
     description:
       'Results-driven SEO Company in Lucknow offering Technical SEO, On-Page SEO, Off-Page backlinks, Local Google Maps SEO, and Core Web Vitals optimization.',
     h1: 'SEO Company in Lucknow',
@@ -216,9 +216,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/seo-services-lucknow',
-    title: 'SEO Services in Lucknow | Complete SEO Checklist & Growth – Sidra Motion',
+    title: 'SEO Services in Lucknow | Audits & Google Maps Growth',
     description:
-      'Comprehensive SEO Services in Lucknow covering Audit, Keyword Research, On-Page, Technical, Local GBP & Link Building. Message directly on WhatsApp +91 6306348371.',
+      'SEO Services in Lucknow covering Technical Audit, Keyword Research, On-Page, Local GBP & Link Building. Message on WhatsApp +91 6306348371.',
     h1: 'SEO Services in Lucknow',
     eyebrow: 'SIDRA MOTION • TRANSPARENT A–L SEO DELIVERABLES',
     intro:
@@ -252,7 +252,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
     slug: '/custom-erp-software-lucknow',
     title: 'Custom ERP Software Development in Lucknow | Sidra Motion',
     description:
-      'Custom ERP Software Development in Lucknow for inventory, multi-branch billing, HR, accounting, and GST compliance. Request a live demo on WhatsApp +91 6306348371.',
+      'Custom ERP Software Development in Lucknow for inventory, multi-branch billing, HR, accounting & GST compliance. Live demo on WhatsApp +91 6306348371.',
     h1: 'Custom ERP Software Development in Lucknow',
     eyebrow: 'SIDRA MOTION • BESPOKE ENTERPRISE ERP LUCKNOW',
     intro:
@@ -284,7 +284,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/crm-software-development-lucknow',
-    title: 'CRM Software Development Lucknow | Lead & WhatsApp Automation – Sidra Motion',
+    title: 'CRM Software Development Lucknow | WhatsApp Lead CRM',
     description:
       'Custom CRM Software Development in Lucknow to manage leads, follow-ups, WhatsApp reminders, and sales pipelines without monthly per-seat fees.',
     h1: 'CRM Software Development in Lucknow',
@@ -318,7 +318,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/business-automation-lucknow',
-    title: 'Business Automation Company Lucknow | WhatsApp & Workflow Bots – Sidra Motion',
+    title: 'Business Automation Company Lucknow | WhatsApp Workflows',
     description:
       'Leading Business Automation Company in Lucknow automating billing, WhatsApp alerts, inventory sync, and reporting workflows for SMEs. Call +91 6306348371.',
     h1: 'Business Automation Company in Lucknow',
@@ -352,7 +352,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/mobile-app-development-lucknow',
-    title: 'Mobile App Development Company Lucknow | Android, iOS & PWA – Sidra Motion',
+    title: 'Mobile App Development Lucknow | Android, iOS & PWA Apps',
     description:
       'Reliable Mobile App Development Company in Lucknow building Android, iOS, and installable Progressive Web Apps (PWA) for local businesses and enterprises.',
     h1: 'Mobile App Development Company in Lucknow',
@@ -386,7 +386,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/pos-billing-software-lucknow',
-    title: 'POS Billing Software Lucknow | GST & Offline Retail POS – Sidra Motion',
+    title: 'POS Billing Software Lucknow | Offline GST Retail POS',
     description:
       'Fast POS Billing Software in Lucknow for retail shops, restaurants, pharmacies, and supermarkets. Works offline with barcode & thermal print support.',
     h1: 'POS Billing Software in Lucknow',
@@ -420,9 +420,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/clinic-management-software-lucknow',
-    title: 'Clinic Management Software Lucknow | OPD, Token & Rx – Sidra Motion',
+    title: 'Clinic Management Software Lucknow | ClinicMate OPD & Rx',
     description:
-      'ClinicMate & Clinic Suite Pro in Lucknow starting ₹14,999/year. 10-second WhatsApp prescriptions, Reception Android app, Doctor & Pharmacy desktop + 3 months SEO.',
+      'ClinicMate & Clinic Suite Pro in Lucknow from ₹14,999/year. 10-sec WhatsApp prescriptions, Reception Android app, Doctor & Pharmacy desktop + SEO.',
     h1: 'Clinic Management Software in Lucknow',
     eyebrow: 'SIDRA MOTION • CLINIC SUITE PRO & CLINICMATE',
     intro:
@@ -454,9 +454,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/ecommerce-development-lucknow',
-    title: 'E-commerce Website Development Lucknow | Online Store & UPI – Sidra Motion',
+    title: 'E-commerce Website Development Lucknow | Online Store',
     description:
-      'Complete E-commerce Website Development in Lucknow with Razorpay/UPI, COD, live inventory, and WhatsApp order alerts. Launch your online store with Sidra Motion.',
+      'E-commerce Website Development in Lucknow with Razorpay/UPI, COD, live inventory, and WhatsApp order alerts. Launch your online store with Sidra Motion.',
     h1: 'E-commerce Website Development in Lucknow',
     eyebrow: 'SIDRA MOTION • ZERO-COMMISSION ONLINE STORES',
     intro:
@@ -488,9 +488,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/video-drm-software-lucknow',
-    title: 'Affordable Video DRM Software in Lucknow & Global | Encrypted LMS – Sidra Motion',
+    title: 'Affordable Video DRM Software Lucknow | Encrypted LMS',
     description:
-      'Affordable Video DRM Software in Lucknow & worldwide. Protect online & offline video courses with Widevine, FairPlay, AES-256 encryption, screen-recording block & watermark.',
+      'Top Video DRM Software in Lucknow for teachers & coaching institutes. Protect courses with Widevine, AES-256 encryption, screen-record block & watermark.',
     h1: 'Affordable Video DRM Software in Lucknow',
     eyebrow: 'SIDRA MOTION • ANTI-PIRACY VIDEO DRM & COACHING LMS',
     intro:
@@ -504,9 +504,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/offline-encrypted-video-classes-lucknow',
-    title: 'Offline Encrypted Video Classes Software in Lucknow | Pendrive & App LMS – Sidra Motion',
+    title: 'Offline Encrypted Video Classes & Pendrive LMS Lucknow',
     description:
-      'Offline Encrypted Video Classes Software in Lucknow for coaching centers & teachers. Secure pendrive & Android/Windows video lectures with AES-256 encryption & 1-device lock.',
+      'Offline Encrypted Video Classes & Pendrive LMS Software in Lucknow for coaching centers. Secure Android & Windows lectures with AES-256 & 1-device lock.',
     h1: 'Offline Encrypted Video Classes Software in Lucknow',
     eyebrow: 'SIDRA MOTION • PENDRIVE & OFFLINE APP ENCRYPTION',
     intro:
@@ -520,9 +520,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/erp-software-development-company-lucknow',
-    title: 'ERP Software Development Company in Lucknow | Custom Business ERP – Sidra Motion',
+    title: 'ERP Software Development Company Lucknow | Custom ERP',
     description:
-      'Top ERP Software Development Company in Lucknow serving India & global clients. Custom inventory, GST billing, CRM, HR, clinic & Hajj/Umrah ERP systems. WhatsApp +91 6306348371.',
+      'ERP Software Development Company in Lucknow for India & global clients. Custom GST billing, inventory, CRM, HR & clinic ERP. WhatsApp +91 6306348371.',
     h1: 'ERP Software Development Company in Lucknow',
     eyebrow: 'SIDRA MOTION • MULTI-BRANCH ENTERPRISE ERP',
     intro:
@@ -556,7 +556,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
     slug: '/hajj-umrah-software',
     title: 'Hajj & Umrah Software for Travel Agencies | Sidra Motion',
     description:
-      'Complete Hajj and Umrah Software for tour operators: pilgrim CRM, visa & passport tracking, package billing, hotel & flight allocation, and WhatsApp updates. ₹14,999/Year.',
+      'Hajj & Umrah Software for travel agencies: pilgrim CRM, visa & passport tracking, package billing, hotel allocation & WhatsApp updates. ₹14,999/Year.',
     h1: 'Haj & Umrah Software, Website & Mobile Manager App',
     eyebrow: 'COMPLETE HAJJ & UMRAH TRAVEL AGENCY DIGITAL SUITE',
     intro:
@@ -642,7 +642,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
     slug: '/kot-pos-spot-billing-software',
     title: 'POS GST Invoice, Spot Billing & KOT Software | Sidra Motion',
     description:
-      'Offline-ready POS machine GST invoice, spot billing & restaurant/cloud kitchen KOT software in Lucknow. 58mm/80mm thermal print & WhatsApp bills. +91 6306348371.',
+      'Offline-ready POS GST invoice, spot billing & restaurant/cloud kitchen KOT software in Lucknow. 58mm/80mm thermal print & WhatsApp bills. +91 6306348371.',
     h1: 'POS Machine GST Invoice, Spot Billing & Restaurant KOT Software',
     eyebrow: 'SIDRA MOTION • RESTAURANT KOT, CLOUD KITCHEN & RETAIL SPOT BILLING',
     intro:
@@ -674,9 +674,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/real-estate-software-lucknow',
-    title: 'Real Estate Software Company in Lucknow | CRM & ERP – Sidra Motion',
+    title: 'Real Estate Software & Mobile CRM Lucknow | Sidra Motion',
     description:
-      'Custom Real Estate Software & CRM in Lucknow for builders and property dealers: lead tracking, plot inventory, installment schedules, and WhatsApp follow-ups.',
+      'Real Estate Software & Mobile CRM in Lucknow for builders and brokers: lead tracking, plot inventory, installment schedules, and WhatsApp follow-ups.',
     h1: 'Real Estate Software Company in Lucknow',
     eyebrow: 'SIDRA MOTION • BUILDER & BROKER CRM / ERP LUCKNOW',
     intro:
