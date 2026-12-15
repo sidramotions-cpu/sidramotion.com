@@ -1,0 +1,414 @@
+[
+  {
+    "id": "seo",
+    "itemCount": 13,
+    "items": [
+      {
+        "desc": "Optimize titles, meta tags, headings, internal links, and page content for higher Google rankings.",
+        "name": "On-Page SEO"
+      },
+      {
+        "desc": "Build high-authority backlinks, brand mentions, and digital PR signals to boost domain trust.",
+        "name": "Off-Page SEO"
+      },
+      {
+        "desc": "Improve crawlability, XML sitemaps, Core Web Vitals, schema markup, and site speed.",
+        "name": "Technical SEO"
+      },
+      {
+        "desc": "Rank higher in Google Maps and local search with GBP optimization and local citations.",
+        "name": "Local SEO"
+      },
+      {
+        "desc": "Optimize product pages, category architecture, and Product Schema for more organic sales.",
+        "name": "E-commerce SEO"
+      },
+      {
+        "desc": "Expand globally with hreflang tags, country targeting, and multilingual search optimization.",
+        "name": "International SEO"
+      },
+      {
+        "desc": "Ensure fast mobile loading, responsive UX, and mobile-first indexing compliance.",
+        "name": "Mobile SEO"
+      },
+      {
+        "desc": "Optimize alt text, descriptive filenames, compression, and image sitemaps for visual search.",
+        "name": "Image SEO"
+      },
+      {
+        "desc": "Rank videos in Google & YouTube with Video Schema, optimized metadata, and thumbnails.",
+        "name": "Video SEO"
+      },
+      {
+        "desc": "Capture conversational & FAQ-style queries for Google Assistant, Siri, and Alexa.",
+        "name": "Voice Search SEO"
+      },
+      {
+        "desc": "Create search-intent-driven content hubs that build topical authority and organic traffic.",
+        "name": "Content SEO"
+      },
+      {
+        "desc": "Scale hundreds or thousands of high-converting landing pages using structured data templates.",
+        "name": "Programmatic SEO"
+      },
+      {
+        "desc": "Large-scale SEO governance, architecture, and automation for high-traffic websites.",
+        "name": "Enterprise SEO"
+      }
+    ],
+    "number": "01",
+    "shortDesc": "End-to-end organic search growth across local, e-commerce, technical, and enterprise websites.",
+    "title": "SEARCH ENGINE OPTIMIZATION (SEO)"
+  },
+  {
+    "id": "sem",
+    "itemCount": 7,
+    "items": [
+      {
+        "desc": "Full-funnel Google Ads management focused on maximizing qualified leads and ROAS.",
+        "name": "Google Ads"
+      },
+      {
+        "desc": "Capture ready-to-buy customers right at the top of Google Search results.",
+        "name": "Search Ads"
+      },
+      {
+        "desc": "Build brand recall with visually engaging banner ads across millions of websites.",
+        "name": "Display Ads"
+      },
+      {
+        "desc": "Showcase your products with price, photo, and reviews directly in Google Shopping.",
+        "name": "Shopping Ads"
+      },
+      {
+        "desc": "Run targeted skippable and in-feed video ads on YouTube to drive awareness and conversions.",
+        "name": "Video Ads"
+      },
+      {
+        "desc": "Re-engage past website visitors with tailored offers to bring them back and convert.",
+        "name": "Remarketing Ads"
+      },
+      {
+        "desc": "AI-powered cross-channel campaigns across Search, YouTube, Display, Discover, and Gmail.",
+        "name": "Performance Max"
+      }
+    ],
+    "number": "02",
+    "shortDesc": "High-intent paid search, shopping, display, video, and Performance Max campaigns.",
+    "title": "SEARCH ENGINE MARKETING (SEM)"
+  },
+  {
+    "id": "smm",
+    "itemCount": 9,
+    "items": [
+      {
+        "desc": "Targeted Meta campaigns, page growth, and lead-generation funnels on Facebook.",
+        "name": "Facebook Marketing"
+      },
+      {
+        "desc": "High-engagement Reels, Stories, carousels, and influencer-ready brand aesthetics.",
+        "name": "Instagram Marketing"
+      },
+      {
+        "desc": "Channel growth strategy, video optimization, and subscriber-building campaigns.",
+        "name": "YouTube Marketing"
+      },
+      {
+        "desc": "B2B authority building, executive branding, and high-ticket LinkedIn lead generation.",
+        "name": "LinkedIn Marketing"
+      },
+      {
+        "desc": "Real-time brand voice, trending conversations, and targeted X (Twitter) ad campaigns.",
+        "name": "X Marketing"
+      },
+      {
+        "desc": "Visual discovery pins and boards that drive evergreen e-commerce and blog traffic.",
+        "name": "Pinterest Marketing"
+      },
+      {
+        "desc": "End-to-end content calendar, creative design, scheduling, and monthly growth tracking.",
+        "name": "Social Media Management"
+      },
+      {
+        "desc": "Paid social media ad sets engineered for clicks, leads, and WhatsApp inquiries.",
+        "name": "Social Media Advertising"
+      },
+      {
+        "desc": "Active comment replies, DM engagement, and loyal audience building.",
+        "name": "Community Management"
+      }
+    ],
+    "number": "03",
+    "shortDesc": "Full-funnel social growth, paid social ads, and daily community management across major platforms.",
+    "title": "SOCIAL MEDIA MARKETING (SMM)"
+  },
+  {
+    "id": "content-marketing",
+    "itemCount": 8,
+    "items": [
+      {
+        "desc": "Well-researched, SEO-friendly blog posts that attract organic traffic and educate buyers.",
+        "name": "Blog Writing"
+      },
+      {
+        "desc": "In-depth industry articles and thought-leadership pieces for authority and PR.",
+        "name": "Article Writing"
+      },
+      {
+        "desc": "Clear, persuasive landing page and service copy tailored to convert visitors.",
+        "name": "Website Content"
+      },
+      {
+        "desc": "High-impact ad copy, headlines, and sales messaging that drive immediate action.",
+        "name": "Copywriting"
+      },
+      {
+        "desc": "Shareable data-driven visual graphics that simplify complex ideas and earn backlinks.",
+        "name": "Infographics"
+      },
+      {
+        "desc": "Proof-driven client success stories that build trust and close high-value deals.",
+        "name": "Case Studies"
+      },
+      {
+        "desc": "Lead-magnet guides and downloadable resources to grow your email and WhatsApp list.",
+        "name": "E-books"
+      },
+      {
+        "desc": "Scripted brand stories, explainers, and short-form videos for multi-channel distribution.",
+        "name": "Video Content"
+      }
+    ],
+    "number": "04",
+    "shortDesc": "Authority-building blogs, conversion copywriting, visual infographics, e-books, and video assets.",
+    "title": "CONTENT MARKETING"
+  },
+  {
+    "id": "email-marketing",
+    "itemCount": 6,
+    "items": [
+      {
+        "desc": "Targeted broadcast campaigns designed for high open rates, clicks, and sales.",
+        "name": "Email Campaigns"
+      },
+      {
+        "desc": "Consistent weekly or monthly digests that keep your brand top-of-mind.",
+        "name": "Newsletter"
+      },
+      {
+        "desc": "Launch announcements, seasonal offers, and flash-sale email sequences.",
+        "name": "Promotional Emails"
+      },
+      {
+        "desc": "Trigger-based welcome, cart-recovery, and post-purchase email flows.",
+        "name": "Automated Emails"
+      },
+      {
+        "desc": "Educational drip sequences that turn cold inquiries into warm paying clients.",
+        "name": "Lead Nurturing"
+      },
+      {
+        "desc": "CRM-connected segmentation, tagging, and behavior-driven email workflows.",
+        "name": "Email Automation"
+      }
+    ],
+    "number": "05",
+    "shortDesc": "Automated lifecycle sequences, newsletters, and high-converting promotional email campaigns.",
+    "title": "EMAIL MARKETING"
+  },
+  {
+    "id": "affiliate-marketing",
+    "itemCount": 4,
+    "items": [
+      {
+        "desc": "Set up and manage partner tracking, payouts, and affiliate onboarding.",
+        "name": "Affiliate Programs"
+      },
+      {
+        "desc": "Turn happy customers into brand advocates with structured referral rewards.",
+        "name": "Referral Marketing"
+      },
+      {
+        "desc": "Rank comparison, review, and buyer-intent pages that generate recurring commissions.",
+        "name": "Affiliate SEO"
+      },
+      {
+        "desc": "Pay-for-performance partner campaigns that scale revenue with controlled CAC.",
+        "name": "Commission-Based Promotion"
+      }
+    ],
+    "number": "06",
+    "shortDesc": "Performance-driven partner networks, referral systems, and commission-based acquisition.",
+    "title": "AFFILIATE MARKETING"
+  },
+  {
+    "id": "influencer-marketing",
+    "itemCount": 4,
+    "items": [
+      {
+        "desc": "Match your brand with vetted micro and macro creators in your exact niche.",
+        "name": "Influencer Collaboration"
+      },
+      {
+        "desc": "Coordinated creator shoutouts and product placements to reach new audiences.",
+        "name": "Brand Promotion"
+      },
+      {
+        "desc": "High-trust sponsored Reels, YouTube integrations, and story mentions.",
+        "name": "Sponsored Posts"
+      },
+      {
+        "desc": "End-to-end campaign briefs, creator outreach, deliverables, and ROI tracking.",
+        "name": "Creator Campaigns"
+      }
+    ],
+    "number": "07",
+    "shortDesc": "Authentic creator collaborations, sponsored content, and targeted brand awareness campaigns.",
+    "title": "INFLUENCER MARKETING"
+  },
+  {
+    "id": "mobile-marketing",
+    "itemCount": 5,
+    "items": [
+      {
+        "desc": "Instant promotional and transactional SMS broadcasts with high open rates.",
+        "name": "SMS Marketing"
+      },
+      {
+        "desc": "Official WhatsApp broadcasts, automated replies, and catalog-driven sales funnels.",
+        "name": "WhatsApp Marketing"
+      },
+      {
+        "desc": "App Store Optimization (ASO) and install campaigns for Android and iOS apps.",
+        "name": "App Marketing"
+      },
+      {
+        "desc": "Timely web and mobile push alerts to boost repeat visits and conversions.",
+        "name": "Push Notifications"
+      },
+      {
+        "desc": "Mobile-first in-app and responsive ad formats built for thumb-friendly action.",
+        "name": "Mobile Advertising"
+      }
+    ],
+    "number": "08",
+    "shortDesc": "Direct customer engagement via WhatsApp, SMS, app store growth, and push notifications.",
+    "title": "MOBILE MARKETING"
+  },
+  {
+    "id": "video-marketing",
+    "itemCount": 5,
+    "items": [
+      {
+        "desc": "Keyword-researched titles, tags, chapters, and thumbnails for organic YouTube views.",
+        "name": "YouTube SEO"
+      },
+      {
+        "desc": "High-converting hook-driven video creatives for Meta, YouTube, and Google Ads.",
+        "name": "Video Ads"
+      },
+      {
+        "desc": "Trending, fast-paced Instagram Reels engineered for viral reach and shares.",
+        "name": "Reels Marketing"
+      },
+      {
+        "desc": "Vertical YouTube Shorts strategy to rapidly grow channel subscribers and brand reach.",
+        "name": "Shorts Marketing"
+      },
+      {
+        "desc": "End-to-end scripting, 4K shooting, editing, motion graphics, and sound design.",
+        "name": "Video Production"
+      }
+    ],
+    "number": "09",
+    "shortDesc": "High-retention Reels, YouTube Shorts, video ads, and full commercial video production.",
+    "title": "VIDEO MARKETING"
+  },
+  {
+    "id": "orm",
+    "itemCount": 4,
+    "items": [
+      {
+        "desc": "Increase 5-star Google reviews and respond professionally to every customer.",
+        "name": "Google Reviews Management"
+      },
+      {
+        "desc": "Real-time tracking of brand mentions and ratings across Google and social platforms.",
+        "name": "Review Monitoring"
+      },
+      {
+        "desc": "Suppress negative search narratives and strengthen positive brand authority.",
+        "name": "Brand Reputation"
+      },
+      {
+        "desc": "Structured feedback loops that resolve issues early and build loyalty.",
+        "name": "Customer Feedback Management"
+      }
+    ],
+    "number": "10",
+    "shortDesc": "Protect and elevate brand trust through Google review growth, monitoring, and feedback workflows.",
+    "title": "ONLINE REPUTATION MANAGEMENT (ORM)"
+  },
+  {
+    "id": "cro",
+    "itemCount": 5,
+    "items": [
+      {
+        "desc": "Redesign page layout, trust signals, and forms to maximize lead conversion.",
+        "name": "Landing Page Optimization"
+      },
+      {
+        "desc": "Data-backed split testing of headlines, offers, and layouts to pick winners.",
+        "name": "A/B Testing"
+      },
+      {
+        "desc": "Eliminate funnel drop-offs across your entire website user journey.",
+        "name": "Website Conversion"
+      },
+      {
+        "desc": "Test button copy, placement, and contrast to increase click-through rates.",
+        "name": "CTA Optimization"
+      },
+      {
+        "desc": "Streamline navigation, mobile usability, and page speed for frictionless buying.",
+        "name": "User Experience Optimization"
+      }
+    ],
+    "number": "11",
+    "shortDesc": "Turn existing traffic into leads and sales with A/B testing, UX tuning, and CTA optimization.",
+    "title": "CONVERSION RATE OPTIMIZATION (CRO)"
+  },
+  {
+    "id": "analytics-automation",
+    "itemCount": 6,
+    "items": [
+      {
+        "desc": "Complete GA4 setup, custom events, funnel tracking, and audience insights.",
+        "name": "Google Analytics 4"
+      },
+      {
+        "desc": "Clean, centralized tag deployment for Meta Pixel, Google Ads, and custom events.",
+        "name": "Google Tag Manager"
+      },
+      {
+        "desc": "Monitor search queries, indexing status, Core Web Vitals, and crawl errors.",
+        "name": "Google Search Console"
+      },
+      {
+        "desc": "Track every WhatsApp click, form lead, phone call, and checkout accurately.",
+        "name": "Conversion Tracking"
+      },
+      {
+        "desc": "Connect leads to CRM, WhatsApp, and email workflows automatically.",
+        "name": "Marketing Automation"
+      },
+      {
+        "desc": "Clear monthly ROI dashboards showing traffic, rankings, ad spend, and leads.",
+        "name": "Performance Reporting"
+      }
+    ],
+    "number": "12",
+    "shortDesc": "Accurate GA4 & GTM tracking, Search Console insights, and automated ROI reporting.",
+    "title": "WEB ANALYTICS & MARKETING AUTOMATION"
+  }
+]

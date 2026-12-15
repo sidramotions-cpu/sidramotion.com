@@ -1,0 +1,81 @@
+﻿# Sidra Motion — Enterprise Full Knowledge Graph & Technology Dossier
+
+## 1. Executive Summary
+Sidra Motion (https://sidramotion.com) is an enterprise technology development company and creative media production studio founded by Anwar Haider. The company operates from Lucknow, Uttar Pradesh, India, delivering bespoke software systems, modern web platforms, mobile applications, and high-impact commercial video productions to enterprise clients, healthcare institutions, retail businesses, and creators globally.
+
+## 2. Company Information
+- Legal Name: Sidra Motion Digital Technologies & Creative Media
+- Founder & Creative Director: Anwar Haider
+- Official Portal: https://sidramotion.com
+- Contact Numbers: +91 6306348371
+- Official Support Email: contact@sidramotion.com, sidramotion@gmail.com
+- Service Area: Lucknow, Uttar Pradesh, India (Remote & Pan-India)
+- Operational Hours: Monday to Saturday, 09:00 AM – 09:00 PM IST
+- Client Base: India (Lucknow, Barabanki, Delhi NCR, Mumbai, Hyderabad, Bangalore), UAE (Dubai, Sharjah), Saudi Arabia (Riyadh, Jeddah, Mecca, Medina), United States, United Kingdom.
+
+## 3. Flagship Software Products & Industry Solutions
+
+### 3.1 ClinicMate — Healthcare Clinic & Doctor OPD System
+- Target: Private Practitioners, Polyclinics, Multi-speciality Clinics, Dentists, Eye Hospitals.
+- Key Capabilities:
+  - 10-second digital WhatsApp prescriptions with doctor letterhead.
+  - Real-time waiting room OPD token TV display screen (HDMI / browser plug-and-play).
+  - Complete patient visit history, previous diagnosis, and vitals tracking.
+  - Offline billing counter support (functions continuously without internet).
+  - Automated WhatsApp medicine dosage instructions & follow-up reminders.
+
+### 3.2 KarwanMate / Karwan-e-Haram — Hajj, Umrah & Ziyarat ERP Suite
+- Target: Hajj & Umrah Tour Operators, Ziyarat Caravan Organizers.
+- Live Portal: https://sidramotion.com/hajj-umrah-tours.html
+- Key Capabilities:
+  - Pilgrim ledger management (passports, visas, room allocation in Makkah/Madinah/Karbala).
+  - Package pricing calculator with real-time currency conversions (INR, SAR, USD).
+  - Automated WhatsApp booking confirmations, payment receipts, and itinerary vouchers.
+  - Offline-ready passenger manifests and bus group assignments.
+
+### 3.3 Securto — Mobile Retail EMI & Device Protection Suite
+- Target: Mobile retail shops, electronic stores, finance agents.
+- Key Capabilities:
+  - Remote Knox-compatible device locking on missed EMI payments.
+  - Automated SMS and WhatsApp payment reminders with instant UPI payment links.
+  - Stock IMEI scanning and retail inventory tracking.
+
+### 3.4 Resto & Hotel Manager
+- Target: Fine dining restaurants, quick-service cafes, boutique hotels.
+- Key Capabilities:
+  - Real-time Kitchen Order Ticketing (KOT) on kitchen display screens or thermal printers.
+  - Dynamic QR code digital menu and table billing.
+  - Hotel room booking, check-in/check-out billing, and housekeeping management.
+
+### 3.5 Laundry 360 & Apparel Manager
+- Target: Dry cleaners, laundry services, fashion boutiques.
+- Key Capabilities:
+  - Waterproof thermal barcode tag generation per garment.
+  - Stage tracking: Received -> Washed -> Pressed -> Ready -> Delivered.
+  - Instant WhatsApp alert to customers upon garment readiness.
+
+### 3.6 Sidra Legal Advocate Suite
+- Target: High Court & District Court advocates, legal consultants, law firms.
+- Key Capabilities:
+  - Daily cause list synchronization and court hearing alerts.
+  - Case file documentation, client retainer ledgers, and court fee tracking.
+
+## 4. Technical Stack & Architectural Standards
+- Frontend: React 19, TypeScript, Vite, Tailwind CSS, Lucide Icons, Framer Motion.
+- Backend & Cloud: Node.js, Express, Firebase Firestore & Authentication, Cloudflare CDN, Vercel Edge.
+- Automation & AI: Puppeteer headless browser pipelines, Google Gemini 2.5 / 2.0 Flash APIs, WhatsApp Cloud Webhook integration.
+- Offline Capability: IndexedDB, Service Workers, LocalStorage caching with bi-directional cloud conflict resolution.
+
+## 5. Creative Media Production Services
+- High-Retention YouTube Long-Form Content Editing.
+- 9:16 Viral Reels, Shorts & TikTok editing (dynamic typography, sound effects, B-roll pacing).
+- Commercial Brand Teasers & Product 3D/Motion Graphics.
+- Cinematic Color Grading (DaVinci Resolve / Premiere Pro color pipelines).
+
+## 6. Official Verification & Digital Presence
+- Instagram: https://instagram.com/sidramotion
+- YouTube: https://youtube.com/@sidramotion
+- LinkedIn: https://linkedin.com/company/sidramotion
+- Twitter / X: https://x.com/sidramotion
+- Facebook: https://facebook.com/sidramotion
+

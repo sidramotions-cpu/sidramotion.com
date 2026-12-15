@@ -1,0 +1,1826 @@
+[
+  {
+    "badge": "Live Interactive Demo",
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Cloud Factory ERP Software",
+      "Weighbridge Kanta Sync Terminal",
+      "Owner Live Mobile Monitor App",
+      "Customer Grain Khata Portal"
+    ],
+    "description": "Cloud ERP & POS terminal specifically designed for flour mills, mustard oil expellers, and grain processing units. Includes electronic weighbridge/kanta scale sync, customer grain deposit khata, oil-to-khal yield tracking, and thermal billing tokens.",
+    "features": [
+      "Electronic Kanta & Weighbridge Scale Direct Integration",
+      "Flour Milling & Mustard Oil Expeller Yield Analytics",
+      "Farmer & Customer Grain Deposit Khata Ledger (अनाज खाता)",
+      "Instant Thermal Token & Billing Slip Generation",
+      "WhatsApp Daily Milling Summary & Khata Balance Alerts"
+    ],
+    "hindiName": "रामा आटा व सरसों तेल मिल फैक्ट्री",
+    "id": "meal-factory",
+    "index": 1,
+    "name": "Meal Factory & Oil Mill ERP",
+    "sampleStats": {
+      "label1": "Daily Crushing",
+      "label2": "Oil Yield",
+      "label3": "Active Ledgers",
+      "value1": "2,800+ Kg",
+      "value2": "38.6% Master Ratio",
+      "value3": "1,450+ Farmers"
+    },
+    "tagline": "Complete Mill Automation, Electronic Kanta Scale Sync, Grain Khata & Oil Expeller Yield"
+  },
+  {
+    "badge": "Popular ERP",
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Web Portal",
+      "Hospital ERP Software",
+      "Doctor & Nurse App",
+      "WhatsApp Patient Reports"
+    ],
+    "description": "Patient registration, doctor scheduling, bed management, pathology integration, and automated discharge summaries.",
+    "features": [
+      "OPD/IPD Registration",
+      "Doctor Token & Queue Management",
+      "Bed & ICU Occupancy Tracker",
+      "Medicine & Pharmacy Integration",
+      "Emergency Triage & Discharge Slip"
+    ],
+    "hindiName": "अस्पताल और मल्टीस्पेशलिटी",
+    "id": "hospital-management",
+    "index": 2,
+    "name": "Hospital & Multispeciality",
+    "sampleStats": {
+      "label1": "Daily OPD",
+      "label2": "Bed Tracker",
+      "label3": "Lab Sync",
+      "value1": "240+ Tokens",
+      "value2": "92% Active",
+      "value3": "Instant"
+    },
+    "tagline": "Complete Hospital ERP, Bed Occupancy, OPD/IPD & Billing System"
+  },
+  {
+    "badge": "High Demand",
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Doctor Web Portal",
+      "Clinic Desk Software",
+      "Patient Mobile Booking",
+      "WhatsApp Reminders"
+    ],
+    "description": "Specialist appointment booking, digital Rx pad with medicine auto-suggestions, and WhatsApp visit reminders.",
+    "features": [
+      "Instant WhatsApp Token Booking",
+      "Digital Prescription (Rx Pad)",
+      "Medical History Archive",
+      "Fee Collection & QR Billing",
+      "Vaccination / Follow-up SMS"
+    ],
+    "hindiName": "डॉक्टर क्लिनिक और पॉलीक्लिनिक",
+    "id": "clinic-poly-clinic",
+    "index": 3,
+    "name": "Doctor Clinic & Polyclinic",
+    "sampleStats": {
+      "label1": "Avg Wait Time",
+      "label2": "Digital Rx",
+      "label3": "Follow-ups",
+      "value1": "12 mins",
+      "value2": "One-Click",
+      "value3": "Auto SMS"
+    },
+    "tagline": "Smart Token System, Prescription Pad & Patient History"
+  },
+  {
+    "badge": null,
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Dental Web Portal",
+      "Clinic Software",
+      "Patient App",
+      "WhatsApp Notifications"
+    ],
+    "description": "Interactive dental chart for teeth numbering, root canal session logs, patient X-ray gallery and payment installments.",
+    "features": [
+      "32-Teeth Interactive Charting",
+      "Multi-Sitting Plan Tracker",
+      "Before / After Smile Photos",
+      "Dental Lab Work Status",
+      "EMI / Advance Payment Log"
+    ],
+    "hindiName": "डेंटल क्लिनिक",
+    "id": "dental-clinic",
+    "index": 4,
+    "name": "Dental Clinic & Orthodontics",
+    "sampleStats": {
+      "label1": "Active Treatments",
+      "label2": "Lab Orders",
+      "label3": "Recall Rate",
+      "value1": "38 Patients",
+      "value2": "5 In-Transit",
+      "value3": "94%"
+    },
+    "tagline": "Teeth Charting, Treatment Sessions & Sitting Plans"
+  },
+  {
+    "badge": "Specialist Clinic",
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Eye Care Website",
+      "Ophthalmic Clinic ERP",
+      "Doctor Mobile App",
+      "WhatsApp Vision Report"
+    ],
+    "description": "Specialized eye care portal: computerized vision test records, cataract & Lasik surgery planner, spectacle power preservation, and eye drops reminder.",
+    "features": [
+      "Computerized Eye Power Matrix (Sph, Cyl, Axis)",
+      "Cataract & Lasik Surgery Scheduler",
+      "Digital Slit-Lamp Photo & Retina Notes",
+      "Spectacle Lens Counter Integration",
+      "Glaucoma & Eye Pressure (IOP) Tracker"
+    ],
+    "hindiName": "आंखों का क्लिनिक व लेसिक सेंटर",
+    "id": "eye-clinic",
+    "index": 5,
+    "name": "Eye Clinic & Lasik Center",
+    "sampleStats": {
+      "label1": "Vision Tests",
+      "label2": "Surgeries Booked",
+      "label3": "Power Accuracy",
+      "value1": "45 Today",
+      "value2": "6 Lasik/Phaco",
+      "value3": "100%"
+    },
+    "tagline": "Vision Testing, Retina Scanning, Lasik Surgery & Optical Integration"
+  },
+  {
+    "badge": "Verified Tech",
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Diagnostic Website",
+      "Lab Management Software",
+      "Patient Result Portal",
+      "WhatsApp PDF Delivery"
+    ],
+    "description": "Phlebotomist home collection dispatch, auto analyzer interfacing, barcode tubes, and tamper-proof QR code test reports.",
+    "features": [
+      "Barcode Tube Label Printing",
+      "Machine Interfacing (LIS)",
+      "Online PDF Report Download",
+      "Doctor Commission Sharing Log",
+      "Home Collection Slot Booking"
+    ],
+    "hindiName": "पैथोलॉजी व डायग्नोस्टिक लैब",
+    "id": "pathology-lab",
+    "index": 6,
+    "name": "Pathology & Diagnostic Lab",
+    "sampleStats": {
+      "label1": "Samples Processed",
+      "label2": "QR Verified",
+      "label3": "Delivery Time",
+      "value1": "180 Today",
+      "value2": "100%",
+      "value3": "Sub-2 Hours"
+    },
+    "tagline": "Barcode Sample Tracking, QR Test Reports & WhatsApp Delivery"
+  },
+  {
+    "badge": "Popular POS",
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Medical Billing Software",
+      "Customer Refill Web App",
+      "Barcode System",
+      "WhatsApp Bill Dispatch"
+    ],
+    "description": "High-speed retail & wholesale medicine billing, scheduled drug H1 registers, strip cutter billing, and generic salt search.",
+    "features": [
+      "Expiry & Near-Expiry Alerts",
+      "Generic Medicine Substitute Finder",
+      "Schedule H & Narcotic Register",
+      "Thermal Barcode & Strip Billing",
+      "Distributor Purchase Order Sync"
+    ],
+    "hindiName": "मेडिकल स्टोर व फार्मेसी",
+    "id": "pharmacy-chemist",
+    "index": 7,
+    "name": "Pharmacy & Chemist Store",
+    "sampleStats": {
+      "label1": "Stock Value",
+      "label2": "Expired Avoided",
+      "label3": "Bill Speed",
+      "value1": "₹14.8 Lakh",
+      "value2": "₹34,000/mo",
+      "value3": "5 Seconds"
+    },
+    "tagline": "Batch & Expiry Alert POS with Salt Matching Substitute"
+  },
+  {
+    "badge": null,
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Eyewear E-Store",
+      "Optician POS Software",
+      "Customer Prescription Cloud",
+      "SMS Alerts"
+    ],
+    "description": "Spherical/Cylindrical power preservation, virtual frame catalog, optical workshop fitting tracker, and delivery notifications.",
+    "features": [
+      "Eye Prescription Matrix (Sph, Cyl, Axis)",
+      "Frame & Sunglasses Barcoding",
+      "Lens Fitting Workshop Tracker",
+      "Ready-for-Pickup WhatsApp Ping",
+      "Contact Lens Expiry Refill"
+    ],
+    "hindiName": "ऑप्टिकल व चश्मा स्टोर",
+    "id": "optician-eyewear",
+    "index": 8,
+    "name": "Optician & Eyewear Store",
+    "sampleStats": {
+      "label1": "Frames In Stock",
+      "label2": "In Fitting Lab",
+      "label3": "Delivery Rate",
+      "value1": "1,450 Pairs",
+      "value2": "14 Specs",
+      "value3": "99%"
+    },
+    "tagline": "Eye Power Matrix, Frame Barcoding & Lens Lab Status"
+  },
+  {
+    "badge": null,
+    "category": "Healthcare",
+    "categoryEnglish": "Healthcare",
+    "deliverables": [
+      "Clinic Website",
+      "Therapy Session Software",
+      "Patient App",
+      "SMS Alerts"
+    ],
+    "description": "Package sessions management (10/20 sittings), physiotherapist slot booking, video exercise routine instructions for patients.",
+    "features": [
+      "Session Pack Tracker (e.g. 5/10 Done)",
+      "Body Pain Chart Mapping",
+      "Therapist Shift Planner",
+      "Home Visit Physiotherapist GPS",
+      "Exercise Video Prescriptions"
+    ],
+    "hindiName": "फिजियोथेरेपी व रिहैब सेंटर",
+    "id": "physiotherapy-center",
+    "index": 9,
+    "name": "Physiotherapy & Rehab Center",
+    "sampleStats": {
+      "label1": "Active Sessions",
+      "label2": "Recovery Rate",
+      "label3": "Home Visits",
+      "value1": "46 Packs",
+      "value2": "91%",
+      "value3": "12 Today"
+    },
+    "tagline": "Exercise Prescription, Session Packages & Recovery Chart"
+  },
+  {
+    "badge": "Bestseller",
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "E-Commerce Website",
+      "Retail POS Software",
+      "Inventory Mobile App",
+      "WhatsApp Bill"
+    ],
+    "description": "Dual IMEI tracking per handset, second-hand phone buyback valuation, accessory barcode billing and customer EMI records.",
+    "features": [
+      "Unique IMEI / Serial Number Tracking",
+      "Old Phone Exchange Calculator",
+      "Accessories Rapid Barcode Billing",
+      "Finance & EMI Partner Logs",
+      "Instant WhatsApp Thermal Bill"
+    ],
+    "hindiName": "मोबाइल शॉप और इलेक्ट्रॉनिक्स",
+    "id": "mobile-tech-shop",
+    "index": 10,
+    "name": "Mobile Shop & Electronics",
+    "sampleStats": {
+      "label1": "IMEI Tracked",
+      "label2": "Daily Turnout",
+      "label3": "Mismatches",
+      "value1": "100%",
+      "value2": "₹1.85 Lakh",
+      "value3": "Zero"
+    },
+    "tagline": "IMEI Scanning, Warranty Slips, Exchange Old Phone & Accessories"
+  },
+  {
+    "badge": "High Speed",
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Grocery Ordering App",
+      "Supermarket ERP POS",
+      "Supplier Ledger Portal",
+      "Thermal Bill Printer"
+    ],
+    "description": "Lightning-fast supermarket billing with electronic weighing scale sync, loose grain packaging, supplier purchase orders and points.",
+    "features": [
+      "Electronic Weighing Scale Direct Connect",
+      "Multi-Counter Cashier Sync",
+      "Barcode Printing for Loose Items",
+      "Customer Loyalty & Points Redemption",
+      "Stock Shortage Auto Re-order"
+    ],
+    "hindiName": "सुपरमार्केट और किराना मार्ट",
+    "id": "supermarket-grocery",
+    "index": 11,
+    "name": "Supermarket & Grocery Mart",
+    "sampleStats": {
+      "label1": "Bill Speed",
+      "label2": "SKUs Active",
+      "label3": "Counters Sync",
+      "value1": "3.2 sec/bill",
+      "value2": "6,200 Items",
+      "value3": "4 Terminals"
+    },
+    "tagline": "Weighing Scale Integration, Multi-Counter POS & Loyalty Club"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Fashion Boutique Website",
+      "Garment POS Software",
+      "Digital Catalog App",
+      "SMS Offer Engine"
+    ],
+    "description": "Apparel inventory by Brand, Size (S/M/L/XL), Color, altered garments stitching slip, and seasonal discount management.",
+    "features": [
+      "Size-Color-Brand SKU Matrix",
+      "Custom Tailoring & Alteration Slip",
+      "Barcode Hangtag Generation",
+      "End of Season Sale Discounts",
+      "Fashion Lookbook Online Catalog"
+    ],
+    "hindiName": "कपड़ा दुकान व फैशन बुटीक",
+    "id": "clothing-fashion-boutique",
+    "index": 12,
+    "name": "Clothing Store & Boutique",
+    "sampleStats": {
+      "label1": "Garments Catalog",
+      "label2": "Tailoring Orders",
+      "label3": "Repeat Buyers",
+      "value1": "3,800 Pcs",
+      "value2": "28 In-Progress",
+      "value3": "76%"
+    },
+    "tagline": "Size-Color-Fit Matrix, Tailoring Job Cards & Fashion Lookbook"
+  },
+  {
+    "badge": "Luxury Suite",
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Luxury Jewellery Website",
+      "Jewellery ERP POS",
+      "Catalog Tablet App",
+      "GST Estimate Slip"
+    ],
+    "description": "Gold, Silver & Diamond showroom billing with real-time daily gold rate sync, HUID hallmark tracking, stone weight deduction and old gold exchange.",
+    "features": [
+      "Live Gold & Silver Rate Engine",
+      "HUID Hallmark Laser Code Log",
+      "Gross Weight to Net Weight Math",
+      "Old Gold Exchange Purity Ledger",
+      "Custom Order Advance & Karigar Tracker"
+    ],
+    "hindiName": "ज्वैलरी व सराफा शोरूम",
+    "id": "jewellery-showroom",
+    "index": 13,
+    "name": "Jewellery Showroom",
+    "sampleStats": {
+      "label1": "Daily Gold Rate",
+      "label2": "HUID Certified",
+      "label3": "Karigar Ledger",
+      "value1": "₹7,140/gm",
+      "value2": "100% Items",
+      "value3": "Synced"
+    },
+    "tagline": "Hallmark UID (HUID), Metal Rate Fluctuation & Making Charges"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Shoe Store E-Commerce",
+      "Footwear POS Software",
+      "Inventory Scanner App",
+      "Digital Bill"
+    ],
+    "description": "Shoe sizing by UK/India standards (6, 7, 8, 9, 10), left/right pair verification, footwear categories from formal to sneakers.",
+    "features": [
+      "Shoe Size Variant Grid (6-11 UK)",
+      "Box Shelf Locator Tag",
+      "Fast Warranty / Return Policy Check",
+      "Accessories Cross-Sell (Socks/Polishes)",
+      "Customer Footwear Wishlist"
+    ],
+    "hindiName": "जूता-चप्पल व लेदर स्टोर",
+    "id": "footwear-leather-store",
+    "index": 14,
+    "name": "Footwear & Shoes Store",
+    "sampleStats": {
+      "label1": "Shoe Brands",
+      "label2": "Box Scan Time",
+      "label3": "Stock Accuracy",
+      "value1": "24 Brands",
+      "value2": "1.2 Seconds",
+      "value3": "99.8%"
+    },
+    "tagline": "Pair Size Matrix, Box Barcoding & Brand Assortment"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Hardware Catalog Web",
+      "Building Material POS",
+      "Contractor Passbook App",
+      "WhatsApp Ledger"
+    ],
+    "description": "Unit of measure flexibility (meters, pieces, kg, bundles), plumber & contractor commission registry, and builder ledger accounts.",
+    "features": [
+      "Multiple Units (Meters, Boxes, Bundles)",
+      "Plumber & Electrician Referral Points",
+      "Contractor Running Khata / Credit Ledger",
+      "Paint Color Formulation Code Store",
+      "Quotation to GST Invoice Converter"
+    ],
+    "hindiName": "हार्डवेयर व सेनेटरी स्टोर",
+    "id": "hardware-sanitaryware",
+    "index": 15,
+    "name": "Hardware & Sanitaryware Store",
+    "sampleStats": {
+      "label1": "Khata Accounts",
+      "label2": "Pending Balance",
+      "label3": "UOM Mapped",
+      "value1": "142 Builders",
+      "value2": "₹8.4 Lakh",
+      "value3": "35 Units"
+    },
+    "tagline": "Plumbing, Paints, Building Tools & Plumber Referral Ledger"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Furniture Showcase Website",
+      "Showroom POS & Order Tracker",
+      "Delivery Driver App",
+      "Warranty Slip"
+    ],
+    "description": "Modular furniture configuration, fabric swatch selector, warehouse dispatch scheduler, and carpenter installation punch-list.",
+    "features": [
+      "Custom Wood & Polish Selector",
+      "Assembly & Installation Slot Tracker",
+      "Warehouse to Home Truck Dispatch",
+      "Advance Payment & Milestone Receipts",
+      "Virtual 3D Room Visualizer Links"
+    ],
+    "hindiName": "फर्नीचर व होम डेकोर शोरूम",
+    "id": "furniture-showroom",
+    "index": 16,
+    "name": "Furniture & Decor Showroom",
+    "sampleStats": {
+      "label1": "Orders In Carpentry",
+      "label2": "Deliveries Scheduled",
+      "label3": "Avg Ticket",
+      "value1": "19 Sets",
+      "value2": "6 Today",
+      "value3": "₹48,000"
+    },
+    "tagline": "Custom Woodwork Orders, Showroom Floor Display & Delivery"
+  },
+  {
+    "badge": "Popular",
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Electronics E-Store",
+      "Appliance POS System",
+      "Delivery & Demo Tracking App",
+      "WhatsApp Invoicing"
+    ],
+    "description": "TV, AC, Refrigerator, and Washing machine sales with manufacturer warranty registration, technician demo coordination, and zero-cost EMI.",
+    "features": [
+      "Compressor / Motor Serial Number Logging",
+      "Technician Installation Scheduling",
+      "Bajaj Finserv & Credit Card EMI Logs",
+      "Old Appliance Buyback Valuation",
+      "Extended Warranty Card Generator"
+    ],
+    "hindiName": "इलेक्ट्रॉनिक्स व होम अप्लायंसेज",
+    "id": "electronics-home-appliances",
+    "index": 17,
+    "name": "Electronics & Home Appliances",
+    "sampleStats": {
+      "label1": "Serial Nos Stored",
+      "label2": "Installations Done",
+      "label3": "EMI Financed",
+      "value1": "100% Sold Units",
+      "value2": "14 Today",
+      "value3": "68%"
+    },
+    "tagline": "Serial Number Warranty, Extended Protection & Free Delivery"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Online Book Store",
+      "Stationery POS Software",
+      "School Order Portal",
+      "WhatsApp Receipt"
+    ],
+    "description": "ISBN barcode integration, annual school syllabus bundle creation, publisher commission records, and corporate stationery accounts.",
+    "features": [
+      "ISBN Barcode Quick Database",
+      "Class-wise School Book Set Bundling",
+      "Publisher Royalty / Commission Ledger",
+      "Office Stationery Monthly Credit Bill",
+      "Second-Hand Textbook Exchange"
+    ],
+    "hindiName": "बुक स्टोर व स्टेशनरी मार्ट",
+    "id": "book-store-stationery",
+    "index": 18,
+    "name": "Book Store & Stationery Mart",
+    "sampleStats": {
+      "label1": "Book Titles",
+      "label2": "School Sets Sold",
+      "label3": "ISBN Scan Rate",
+      "value1": "9,400 Books",
+      "value2": "420 Sets",
+      "value3": "99%"
+    },
+    "tagline": "ISBN Lookup, School Book Sets & Office Stationery"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Beauty Products Web Store",
+      "Retail POS Software",
+      "Customer Skin Profile App",
+      "SMS Offer Engine"
+    ],
+    "description": "Makeup, skincare, and fragrance retail with shade chart selector, tester tracking, brand counter sales, and gift hamper builder.",
+    "features": [
+      "Shade & Skin Tone Code Categorization",
+      "Tester Bottle Write-off Ledger",
+      "Brand-wise Counter Sales Incentives",
+      "Festive Gift Hamper Assembly POS",
+      "Loyalty Club & Birthday Perks"
+    ],
+    "hindiName": "कॉस्मेटिक्स व ब्यूटी स्टोर",
+    "id": "cosmetics-beauty-store",
+    "index": 19,
+    "name": "Cosmetics & Beauty Store",
+    "sampleStats": {
+      "label1": "Beauty Brands",
+      "label2": "Active Members",
+      "label3": "Hamper Builder",
+      "value1": "65 Brands",
+      "value2": "1,200+",
+      "value3": "Instant"
+    },
+    "tagline": "Shade Matching, Skin Type Filter & Expiry Guard"
+  },
+  {
+    "badge": null,
+    "category": "Retail & POS",
+    "categoryEnglish": "Retail & POS",
+    "deliverables": [
+      "Pet Store Website",
+      "Veterinary POS Software",
+      "Pet Parent Mobile App",
+      "WhatsApp Reminders"
+    ],
+    "description": "Breed-specific pet supplies, dog/cat vaccination reminder dates, grooming salon appointment booking, and microchip logs.",
+    "features": [
+      "Pet Profile & Breed Record",
+      "Rabies / DHPPIL Vaccination Reminder",
+      "Grooming Salon Slot Scheduler",
+      "Pet Food Weight Billing",
+      "Veterinary Prescription Generator"
+    ],
+    "hindiName": "पेट शॉप और वेटरनरी क्लिनिक",
+    "id": "pet-shop-clinic",
+    "index": 20,
+    "name": "Pet Shop & Pet Clinic",
+    "sampleStats": {
+      "label1": "Pets Registered",
+      "label2": "Vaccinations Due",
+      "label3": "Grooming Slots",
+      "value1": "480 Dogs/Cats",
+      "value2": "14 This Wk",
+      "value3": "Full"
+    },
+    "tagline": "Pet Food, Accessories, Vet Vaccination & Grooming Slots"
+  },
+  {
+    "badge": "Popular POS",
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Cake Ordering Website",
+      "Bakery POS Software",
+      "Kitchen Display System (KDS)",
+      "WhatsApp Bill"
+    ],
+    "description": "Custom photo cake designer with advance delivery scheduling, weight/flavor choices, live kitchen KOT printer, and fresh bakery shelf life.",
+    "features": [
+      "Advance Cake Booking with Delivery Slot",
+      "Photo Cake Image Upload & Weight Selector",
+      "Kitchen Order Ticket (KOT) Direct Printing",
+      "Eggless vs Regular Flag Filter",
+      "Raw Material & Flour Inventory"
+    ],
+    "hindiName": "बेकरी व केक शॉप",
+    "id": "bakery-cake-shop",
+    "index": 21,
+    "name": "Bakery & Cake Shop",
+    "sampleStats": {
+      "label1": "Cakes Today",
+      "label2": "Advance Booked",
+      "label3": "Flavors Ready",
+      "value1": "32 Orders",
+      "value2": "18 Orders",
+      "value3": "14 Types"
+    },
+    "tagline": "Custom Photo Cakes, Eggless Filters & Live Order KOT"
+  },
+  {
+    "badge": "High Speed",
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Restaurant Website",
+      "Dine-in POS Software",
+      "Captain Ordering App",
+      "Kitchen Display Tablet"
+    ],
+    "description": "Dine-in table QR digital menu, captain tablet order punch, kitchen KOT screen, split payment, and Zomato/Swiggy order sync.",
+    "features": [
+      "QR Code Digital Table Menu",
+      "Captain Mobile App for Taking Orders",
+      "Kitchen Order Ticket (KOT) to Chef",
+      "Split Bill & Discount Engine",
+      "Zomato / Swiggy Menu & Order Bridge"
+    ],
+    "hindiName": "रेस्टोरेंट, कैफे और लाउंज",
+    "id": "restaurant-cafe",
+    "index": 22,
+    "name": "Restaurant, Cafe & Lounge",
+    "sampleStats": {
+      "label1": "Tables Active",
+      "label2": "Avg Turn Time",
+      "label3": "KOT Punch Speed",
+      "value1": "16/18 Tables",
+      "value2": "38 mins",
+      "value3": "2 Seconds"
+    },
+    "tagline": "Table QR Ordering, Captain App, Kitchen KOT & Split Bills"
+  },
+  {
+    "badge": "Luxury Suite",
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Luxury Hotel Website",
+      "Hotel Property ERP (PMS)",
+      "Guest Self-Checkin App",
+      "Invoice Printer"
+    ],
+    "description": "Online direct room reservation, Aadhar/Passport guest ID scanner, room service food billing, banquet bookings, and housekeeping status.",
+    "features": [
+      "Direct Room Booking Engine (Zero OTA Commission)",
+      "Aadhar/Passport Guest KYC Scanner",
+      "Room Service & Minibar Billing",
+      "Housekeeping Clean/Dirty Status",
+      "Banquet & Party Hall Event Calendar"
+    ],
+    "hindiName": "होटल, रिजॉर्ट व गेस्ट हाउस",
+    "id": "hotel-resort",
+    "index": 23,
+    "name": "Hotel, Resort & Guest House",
+    "sampleStats": {
+      "label1": "Occupancy Rate",
+      "label2": "Direct Bookings",
+      "label3": "OTA Synced",
+      "value1": "86% This Week",
+      "value2": "58%",
+      "value3": "MakeMyTrip/Agoda"
+    },
+    "tagline": "Room Booking Engine, Guest ID Proof, Housekeeping & Room Service"
+  },
+  {
+    "badge": null,
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Mithai Store Website",
+      "High-Speed Sweet POS",
+      "Festive Hamper Catalog App",
+      "Thermal Slip"
+    ],
+    "description": "Traditional sweets & namkeen billing with digital tare-weight scale, dry fruit festive gift hampers, batch-wise shelf life tracker.",
+    "features": [
+      "Scale Auto-Weight Sync (Subtracts Box Weight)",
+      "Festive Corporate Hamper Customizer",
+      "Freshness & Shelf Life Counter Clock",
+      "Ghee / Milk Sourcing Cost Ledger",
+      "Fast Festival Queue Mode"
+    ],
+    "hindiName": "मिठाई व नमकीन शॉप",
+    "id": "sweet-shop-mithai",
+    "index": 24,
+    "name": "Sweet Shop & Mithai Counter",
+    "sampleStats": {
+      "label1": "Peak Speed",
+      "label2": "Box Tare Weight",
+      "label3": "Mithai Varieties",
+      "value1": "80 bills/hr",
+      "value2": "Auto-Deducted",
+      "value3": "45 Types"
+    },
+    "tagline": "Weighing Scale Sync, Festive Gift Boxes & Freshness Clock"
+  },
+  {
+    "badge": null,
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Banquet Showcase Web",
+      "Catering Event ERP",
+      "Client Menu Selection App",
+      "Contract Agreement PDF"
+    ],
+    "description": "Wedding & reception event planner, per-plate food menu creator (starters, main course, live counters), staff roster and advance payment schedule.",
+    "features": [
+      "Interactive Per-Plate Menu Builder",
+      "Hall Booking Calendar & Conflict Guard",
+      "Live Counter & Buffet Setup Punch-List",
+      "Vendor & Halwai Ingredient Requisition",
+      "Multi-Stage Advance & Balance Khata"
+    ],
+    "hindiName": "केटरिंग व मैरिज हॉल",
+    "id": "catering-banquet",
+    "index": 25,
+    "name": "Catering & Banquet Hall",
+    "sampleStats": {
+      "label1": "Functions Booked",
+      "label2": "Avg Gathering",
+      "label3": "Advance Secured",
+      "value1": "26 Dates",
+      "value2": "650 Guests",
+      "value3": "100%"
+    },
+    "tagline": "Per Plate Pricing, Menu Tasting Selector & Function Dates"
+  },
+  {
+    "badge": "Cloud Native",
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Direct Ordering Web App",
+      "Cloud Kitchen POS",
+      "Kitchen Display System",
+      "WhatsApp Tracking"
+    ],
+    "description": "Multi-brand cloud kitchen single screen manager, prep time timer, delivery rider dispatch, packaging checklist, and recipe cost calculation.",
+    "features": [
+      "Multi-Brand Kitchen Central Dashboard",
+      "Zomato / Swiggy / Direct Web Sync",
+      "Live Order Preparation Timer (10 Mins)",
+      "In-House Rider GPS Dispatch",
+      "Recipe Ingredient Auto-Deduction"
+    ],
+    "hindiName": "फास्ट फूड व क्लाउड किचन",
+    "id": "fast-food-cloud-kitchen",
+    "index": 26,
+    "name": "Fast Food & Cloud Kitchen",
+    "sampleStats": {
+      "label1": "Avg Prep Time",
+      "label2": "Live Orders",
+      "label3": "Direct Orders",
+      "value1": "8.5 Mins",
+      "value2": "9 Cooking",
+      "value3": "38%"
+    },
+    "tagline": "Zomato/Swiggy Central Hub, Delivery Boy Dispatch & 10-Min Prep"
+  },
+  {
+    "badge": null,
+    "category": "Food & Hospitality",
+    "categoryEnglish": "Food & Hospitality",
+    "deliverables": [
+      "Dry Fruits E-Store",
+      "Specialty Grocery POS",
+      "Corporate Catalog App",
+      "GST Invoice"
+    ],
+    "description": "Premium dry fruits and spices inventory with origin tags (Afghani Anjeer, Kashmiri Walnut), gift wooden box packaging, and corporate orders.",
+    "features": [
+      "High-Precision Gram Scale Integration",
+      "Origin & Grade Label Barcode (W-180 / W-240)",
+      "Corporate Gift Box Customizer",
+      "Loose vs Vacuum Packed Stock Control",
+      "Wholesale Bulk Gunny Bag Ledger"
+    ],
+    "hindiName": "ड्राई फ्रूट्स व मसाले स्टोर",
+    "id": "dry-fruits-spices-store",
+    "index": 27,
+    "name": "Dry Fruits & Spices Store",
+    "sampleStats": {
+      "label1": "Grades Stocked",
+      "label2": "Gift Boxes Sold",
+      "label3": "Scale Accuracy",
+      "value1": "18 Cashew/Almond",
+      "value2": "160 This Month",
+      "value3": "0.1g"
+    },
+    "tagline": "Gram-Level Weighing, Vacuum Pack Barcoding & Gift Packaging"
+  },
+  {
+    "badge": "Enterprise",
+    "category": "Education",
+    "categoryEnglish": "Education",
+    "deliverables": [
+      "School Official Website",
+      "Institution ERP Software",
+      "Parent & Teacher Mobile App",
+      "SMS/WhatsApp Gateway"
+    ],
+    "description": "End-to-end institution ERP: admission paperwork, automated fee receipt with SMS alert, biometric/RFID attendance, marksheet generation, and bus live tracking.",
+    "features": [
+      "Multi-Quarter Fee Payment & Defaulter SMS",
+      "RFID / App Student Attendance",
+      "CBSE / ICSE Report Card Generator",
+      "School Bus GPS Live Tracking on Map",
+      "Teacher Class & Homework Broadcast"
+    ],
+    "hindiName": "स्कूल और कॉलेज ईआरपी",
+    "id": "school-management-system",
+    "index": 28,
+    "name": "School & College ERP",
+    "sampleStats": {
+      "label1": "Students Enrolled",
+      "label2": "Fee Collected",
+      "label3": "Bus Fleet",
+      "value1": "1,250 Pupils",
+      "value2": "94% On-Time",
+      "value3": "8 Buses Live"
+    },
+    "tagline": "Fee Collection, Student Attendance, Report Cards & Bus GPS"
+  },
+  {
+    "badge": "Popular",
+    "category": "Education",
+    "categoryEnglish": "Education",
+    "deliverables": [
+      "Coaching Web Portal",
+      "Student Learning App (Android/iOS)",
+      "Admin LMS Software",
+      "WhatsApp Test Results"
+    ],
+    "description": "IIT/NEET/Commerce coaching portal with batch fee installments, live question paper exam simulator, performance charts, and video lectures.",
+    "features": [
+      "Online Mock Test & NTA-Style CBT Simulator",
+      "Batch Time-Table & Classroom Attendance",
+      "Student Rank & Weakness Analytical Graphs",
+      "Installment Fee Reminder & QR Receipts",
+      "Study Notes PDF & Encrypted Video Hub"
+    ],
+    "hindiName": "कोचिंग संस्थान व टेस्ट प्रेप",
+    "id": "coaching-institute-edtech",
+    "index": 29,
+    "name": "Coaching Institute & Test Prep",
+    "sampleStats": {
+      "label1": "Active Students",
+      "label2": "Tests Conducted",
+      "label3": "Avg Score Growth",
+      "value1": "420 Enrolled",
+      "value2": "85 Mocks",
+      "value3": "+28%"
+    },
+    "tagline": "Batch Scheduling, Online Mock Tests & Student Rank Analytics"
+  },
+  {
+    "badge": null,
+    "category": "Education",
+    "categoryEnglish": "Education",
+    "deliverables": [
+      "Library Booking Web Portal",
+      "Desk Management Software",
+      "Student Pass App",
+      "SMS Alerts"
+    ],
+    "description": "Modern 24x7 study library seat booking (Morning/Evening/Full Day shifts), AC cabin assignment, Wi-Fi token, and monthly subscription.",
+    "features": [
+      "Interactive Seat Layout Map (Choose Seat)",
+      "Shift Time Allocation (Morning/Evening/Night)",
+      "Locker Allocation & Key Deposit Ledger",
+      "Membership Expiry WhatsApp Alert",
+      "Turnstile Gate / Biometric Access"
+    ],
+    "hindiName": "लाइब्रेरी व सेल्फ-स्टडी सेंटर",
+    "id": "library-study-center",
+    "index": 30,
+    "name": "Digital Library & Reading Room",
+    "sampleStats": {
+      "label1": "Seats Occupied",
+      "label2": "Shift Active",
+      "label3": "Renewals",
+      "value1": "78/80 Seats",
+      "value2": "Full Day (8 AM - 8 PM)",
+      "value3": "96%"
+    },
+    "tagline": "Seat Reservation, Shift Management & Lockers Tracker"
+  },
+  {
+    "badge": null,
+    "category": "Education",
+    "categoryEnglish": "Education",
+    "deliverables": [
+      "Academy Website",
+      "Class Scheduling Software",
+      "Student Portal App",
+      "WhatsApp Notices"
+    ],
+    "description": "Guitar, keyboard, classical vocal, and dance class scheduling, student practice video library, instructor payouts, and recital ticketing.",
+    "features": [
+      "Batch Slot Booking (Weekend / Weekdays)",
+      "Instructor Attendance & Session Remuneration",
+      "Student Performance Video Portfolio",
+      "Instrument Rental & Care Log",
+      "Annual Show Ticket & Certificate Generator"
+    ],
+    "hindiName": "डांस, म्यूजिक व आर्ट एकेडमी",
+    "id": "dance-music-academy",
+    "index": 31,
+    "name": "Dance, Music & Art Academy",
+    "sampleStats": {
+      "label1": "Students Active",
+      "label2": "Instruments",
+      "label3": "Certificates Issued",
+      "value1": "180 Learners",
+      "value2": "6 Courses",
+      "value3": "140"
+    },
+    "tagline": "Batch Sittings, Performance Videos & Annual Recital Pass"
+  },
+  {
+    "badge": null,
+    "category": "Education",
+    "categoryEnglish": "Education",
+    "deliverables": [
+      "Play School Website",
+      "Daycare ERP Software",
+      "Parent Companion App",
+      "WhatsApp Alerts"
+    ],
+    "description": "Preschool safety hub: authorized parent pickup QR, child nap/meal daily diary feed, live classroom video streaming, and nursery fee portal.",
+    "features": [
+      "Authorized Parent Pick-up Security QR",
+      "Daily Meal, Nap & Activity Photo Feed",
+      "Live Class CCTV Camera Access for Parents",
+      "Milestone & Early Growth Progress Report",
+      "Term Fee Collection & Admission Enquiries"
+    ],
+    "hindiName": "किंडरगार्टन व प्ले स्कूल",
+    "id": "kindergarten-play-school",
+    "index": 32,
+    "name": "Kindergarten & Daycare Center",
+    "sampleStats": {
+      "label1": "Kids Enrolled",
+      "label2": "Pick-up Security",
+      "label3": "Parent Feedbacks",
+      "value1": "64 Toddlers",
+      "value2": "100% QR Verified",
+      "value3": "4.9 ★"
+    },
+    "tagline": "Live CCTV Camera Access, Meal Chart & Daily Activity Feed"
+  },
+  {
+    "badge": "Popular",
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Salon Booking Website",
+      "Salon POS & Chair Software",
+      "Client Mobile App",
+      "WhatsApp Appointment Bot"
+    ],
+    "description": "Appointment scheduling by favorite stylist, bridal makeup advance contracts, service package memberships, and salon hair care retail billing.",
+    "features": [
+      "Chair & Stylist Live Slot Booking",
+      "Bridal & Grooming Package Contracts",
+      "Stylist Service Commission Calculation",
+      "Client Hair / Skin History & Preferences",
+      "Pre-Appointment SMS/WhatsApp Ping"
+    ],
+    "hindiName": "सैलून, ब्यूटी पार्लर व स्पा",
+    "id": "salon-beauty-spa",
+    "index": 33,
+    "name": "Salon, Beauty Parlour & Spa",
+    "sampleStats": {
+      "label1": "Bookings Today",
+      "label2": "Stylists Busy",
+      "label3": "Bridal Packages",
+      "value1": "24 Slots",
+      "value2": "5 Chairs Active",
+      "value3": "8 Confirmed"
+    },
+    "tagline": "Stylist Chair Booking, Bridal Packages & Beauty Product POS"
+  },
+  {
+    "badge": "Automated",
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Customer Booking Web",
+      "Laundry POS Software",
+      "Delivery Driver App",
+      "WhatsApp Status Bot"
+    ],
+    "description": "Thermal wash-proof garment barcode tags, cloth status stages (Received -> Washing -> Steam Press -> Ready), delivery van routing and cloth loss protection.",
+    "features": [
+      "Wash-Proof Barcode Tag Printing",
+      "4-Stage Cloth Progress Tracker",
+      "Pickup & Delivery Driver App with Route",
+      "Damage & Pre-Existing Stain Notes",
+      "Ready-to-Collect WhatsApp Notification"
+    ],
+    "hindiName": "लॉन्ड्री और ड्राई क्लीनर्स",
+    "id": "laundry-dry-cleaners",
+    "index": 34,
+    "name": "Laundry & Dry Cleaners",
+    "sampleStats": {
+      "label1": "Garments Processed",
+      "label2": "Tags Lost",
+      "label3": "Ready WhatsApps",
+      "value1": "320 Pcs Today",
+      "value2": "0%",
+      "value3": "42 Sent"
+    },
+    "tagline": "Garment Tagging, Steam Press Tracking & Pickup/Drop Delivery"
+  },
+  {
+    "badge": "Professional",
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Law Firm Website",
+      "Advocate Case Diary Software",
+      "Client Portal App",
+      "Hearing SMS Alerts"
+    ],
+    "description": "Next date of hearing daily causelist, case document vault, automated CNR number case tracker, client consultation billings, and legal briefs.",
+    "features": [
+      "e-Courts Case Cause-List & Hearing Calendar",
+      "CNR Number Status Quick Lookup",
+      "Client Legal Document Vault & Scans",
+      "Court Fee & Retainer Billing Ledger",
+      "Hearing Date SMS Reminder to Clients"
+    ],
+    "hindiName": "लॉ फर्म और एडवोकेट",
+    "id": "law-firm-advocate",
+    "index": 35,
+    "name": "Law Firm & Advocate Practice",
+    "sampleStats": {
+      "label1": "Active Cases",
+      "label2": "Hearings This Week",
+      "label3": "Case Vault",
+      "value1": "142 Matters",
+      "value2": "18 Dates",
+      "value3": "100% Encrypted"
+    },
+    "tagline": "Court Hearing Diary, CNR Case Search & Client Retainers"
+  },
+  {
+    "badge": null,
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "CA Practice Website",
+      "Office Task & Compliance ERP",
+      "Client Document Vault",
+      "WhatsApp Reminders"
+    ],
+    "description": "Tax calendar for ITR, GST, ROC, and TDS filings, secure client bank statement uploader, automated due-date reminders, and fee ledger.",
+    "features": [
+      "Statutory Filing Calendar (ITR, GST, TDS, ROC)",
+      "Secure Document Upload Link for Clients",
+      "Task Assignment to Articles & Trainees",
+      "Client Professional Fee & Bill Tracking",
+      "GST Filing Due Date Auto Broadcast"
+    ],
+    "hindiName": "चार्टर्ड अकाउंटेंट व टैक्स कंसलटेंट",
+    "id": "chartered-accountant-tax",
+    "index": 36,
+    "name": "Chartered Accountant & Tax Firm",
+    "sampleStats": {
+      "label1": "GST Returns",
+      "label2": "Pending Documents",
+      "label3": "Compliance Rate",
+      "value1": "84 Filed",
+      "value2": "6 Clients",
+      "value3": "98.5%"
+    },
+    "tagline": "GST / ITR Compliance Due Dates, Client Documents & Invoicing"
+  },
+  {
+    "badge": "Creative Tech",
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Cinematic Portfolio Website",
+      "Studio Booking ERP",
+      "Client Online Proofing Gallery",
+      "Invoice Contract"
+    ],
+    "description": "Wedding shoot dates calendar, password-protected photo selection gallery with AI face recognition for guests, and raw footage archive.",
+    "features": [
+      "Wedding Event Dates Calendar & Team Roster",
+      "AI Face Recognition Client Photo Selection Gallery",
+      "Album Sheet Approval & Revision Notes",
+      "Drone & Cinema Gear Equipment Dispatch",
+      "Advance Payment & Milestones Contract"
+    ],
+    "hindiName": "फोटोग्राफी व वीडियोग्राफी स्टूडियो",
+    "id": "photography-studio",
+    "index": 37,
+    "name": "Photography & Wedding Studio",
+    "sampleStats": {
+      "label1": "Weddings Booked",
+      "label2": "Photos Selected",
+      "label3": "Client Approvals",
+      "value1": "14 Events",
+      "value2": "AI Filter Active",
+      "value3": "Online"
+    },
+    "tagline": "Event Booking, AI Face Selection Gallery & Album Printing"
+  },
+  {
+    "badge": "Popular",
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Fitness Club Website",
+      "Gym Management Software",
+      "Member Mobile App",
+      "WhatsApp Expiry Bot"
+    ],
+    "description": "Fingerprint/Face-scan gym entry, monthly/annual fee renewal automation, personal trainer bookings, and customized workout/diet chart app.",
+    "features": [
+      "Biometric & Turnstile Door Access Sync",
+      "Auto WhatsApp Membership Expiry Reminder",
+      "Personal Trainer (PT) Slot & Commission",
+      "Workout & Diet Chart Generator App",
+      "Supplement & Protein Shake POS Counter"
+    ],
+    "hindiName": "जिम और फिटनेस क्लब",
+    "id": "gym-fitness-club",
+    "index": 38,
+    "name": "Gym, Crossfit & Fitness Club",
+    "sampleStats": {
+      "label1": "Active Members",
+      "label2": "Check-ins Today",
+      "label3": "Renewal Rate",
+      "value1": "320 Members",
+      "value2": "145 Athletes",
+      "value3": "88%"
+    },
+    "tagline": "Biometric Turnstile, Diet Plans & Membership Expiry Alerts"
+  },
+  {
+    "badge": null,
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Event Production Website",
+      "Wedding ERP Software",
+      "Guest RSVP Mobile Site",
+      "Vendor Invoice Tracker"
+    ],
+    "description": "Full-scale wedding production: stage design, DJ/sound, light catering coordination, budget cost control, and digital RSVP invitation website.",
+    "features": [
+      "Interactive Wedding Budget & Expense Ledger",
+      "Vendor Contracts (Decorator, DJ, Anchor, Lights)",
+      "Guest List & WhatsApp RSVP Invitation System",
+      "Day-of-Event Minute-by-Minute Run Sheet",
+      "3D Stage & Entry Concept Showcase"
+    ],
+    "hindiName": "इवेंट और वेडिंग मैनेजमेंट",
+    "id": "event-wedding-planner",
+    "index": 39,
+    "name": "Event & Wedding Management",
+    "sampleStats": {
+      "label1": "Events Handled",
+      "label2": "Vendors Synced",
+      "label3": "RSVP Response",
+      "value1": "45+ Weddings",
+      "value2": "38 Partners",
+      "value3": "92%"
+    },
+    "tagline": "Vendor Coordination, Budget Planner & Guest RSVP Engine"
+  },
+  {
+    "badge": null,
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Security Agency Website",
+      "Guard Operations ERP",
+      "Patrol Guard App",
+      "Client Invoice Portal"
+    ],
+    "description": "Security agency operations: guard deployment, night patrol QR code checkpoint scanner, weapon license registry, and client monthly billing.",
+    "features": [
+      "Guard Duty Roster & Reliever Allocation",
+      "Night Patrol QR Checkpoint Tour System",
+      "Uniform & Identity Card Generator",
+      "Monthly Client Security Invoice & PF/ESI",
+      "Incident Logging & Emergency SOS Broadcast"
+    ],
+    "hindiName": "सिक्योरिटी गार्ड व फैसिलिटी एजेंसी",
+    "id": "security-guard-agency",
+    "index": 40,
+    "name": "Security Guard & Facility Agency",
+    "sampleStats": {
+      "label1": "Guards Deployed",
+      "label2": "Sites Secured",
+      "label3": "Patrol Checks",
+      "value1": "160 Guards",
+      "value2": "28 Locations",
+      "value3": "100% Verified"
+    },
+    "tagline": "Guard Shift Roster, Guard Patrol QR & Client Invoice"
+  },
+  {
+    "badge": null,
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Pest Control Website",
+      "Service AMC Management Software",
+      "Technician Field App",
+      "WhatsApp Receipts"
+    ],
+    "description": "Termite, cockroach, and rodent treatment contracts: quarterly service schedule reminder, chemical safety certificates, and technician job card.",
+    "features": [
+      "1-Year / 3-Year AMC Contract Lifecycle",
+      "Quarterly Service Visit Auto-Scheduling",
+      "Chemical Safety & Govt Approved Certificate",
+      "Technician GPS Route & Before/After Proof",
+      "Customer Renewal WhatsApp Alerts"
+    ],
+    "hindiName": "पेस्ट कंट्रोल व सैनिटाइजेशन",
+    "id": "pest-control-service",
+    "index": 41,
+    "name": "Pest Control & Sanitization",
+    "sampleStats": {
+      "label1": "Active AMCs",
+      "label2": "Visits Today",
+      "label3": "Renewal Rate",
+      "value1": "340 Contracts",
+      "value2": "16 Homes",
+      "value3": "91%"
+    },
+    "tagline": "Annual Maintenance Contracts (AMC), Service Rounds & Warranty"
+  },
+  {
+    "badge": "Popular",
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Travel Agency Website",
+      "Itinerary & Booking ERP",
+      "Customer Travel Pass App",
+      "WhatsApp Itinerary"
+    ],
+    "description": "Domestic & international tour packages, day-wise itinerary creator, quotation generator with flight/hotel details, and visa application tracker.",
+    "features": [
+      "Day-wise Holiday Itinerary Builder",
+      "Instant PDF Tour Quotation with Pricing",
+      "Flight Ticket & Hotel Voucher Displayer",
+      "Visa Document Checklist & Status Log",
+      "Customer Travel Feedback & Photo Wall"
+    ],
+    "hindiName": "टूर और ट्रेवल एजेंसी",
+    "id": "tour-travel-agency",
+    "index": 42,
+    "name": "Tour & Travel Agency",
+    "sampleStats": {
+      "label1": "Tours Booked",
+      "label2": "Top Destinations",
+      "label3": "Itinerary Time",
+      "value1": "38 Trips This Mo",
+      "value2": "Kashmir, Dubai, Goa",
+      "value3": "3 Mins"
+    },
+    "tagline": "Holiday Package Builder, Flight/Hotel Vouchers & Visa Help"
+  },
+  {
+    "badge": null,
+    "category": "Services",
+    "categoryEnglish": "Services",
+    "deliverables": [
+      "Luxury Design Portfolio Website",
+      "Project Management ERP",
+      "Client Milestone App",
+      "BOQ Generator"
+    ],
+    "description": "Turnkey residential and commercial interior projects: Bill of Quantities (BOQ), 3D render approval stages, contractor milestone payments.",
+    "features": [
+      "Detailed Bill of Quantities (BOQ) Generator",
+      "3D Floorplan & Render Approval Gallery",
+      "Site Progress Photos & Milestone Checklist",
+      "Contractor & Material Vendor Ledger",
+      "Client Advance & Payment Installment Schedule"
+    ],
+    "hindiName": "इंटीरियर डिजाइन व आर्किटेक्चर",
+    "id": "interior-design-studio",
+    "index": 43,
+    "name": "Interior Design & Architecture",
+    "sampleStats": {
+      "label1": "Active Sites",
+      "label2": "Avg Project Value",
+      "label3": "Milestone Sync",
+      "value1": "8 Projects",
+      "value2": "₹18 Lakh",
+      "value3": "Real-Time"
+    },
+    "tagline": "Project Milestones, 3D Render Gallery & BOQ Estimates"
+  },
+  {
+    "badge": "High Value",
+    "category": "Real Estate & Auto",
+    "categoryEnglish": "Real Estate & Auto",
+    "deliverables": [
+      "Real Estate Portal",
+      "Property CRM Software",
+      "Buyer Virtual Tour App",
+      "WhatsApp Brochure Bot"
+    ],
+    "description": "Flats, plots, and commercial showroom listing: interactive master layout map, buyer CRM with caller recording notes, and site visit cab booking.",
+    "features": [
+      "Property Listing with Price, Photos & Video Tour",
+      "Interactive Project Master Plan (Sold/Available Units)",
+      "Buyer Lead CRM with Follow-up Alarms",
+      "Site Visit Scheduling with Driver Alert",
+      "Broker Commission & Agreement Generator"
+    ],
+    "hindiName": "रियल एस्टेट, बिल्डर व ब्रोकर",
+    "id": "real-estate-builder",
+    "index": 44,
+    "name": "Real Estate, Builder & Broker",
+    "sampleStats": {
+      "label1": "Units Listed",
+      "label2": "Site Visits",
+      "label3": "Leads Managed",
+      "value1": "240 Flats/Plots",
+      "value2": "14 This Weekend",
+      "value3": "650 Active"
+    },
+    "tagline": "Property Inventory, Lead CRM, Site Visit Scheduler & Unit Map"
+  },
+  {
+    "badge": "Popular",
+    "category": "Real Estate & Auto",
+    "categoryEnglish": "Real Estate & Auto",
+    "deliverables": [
+      "Garage Showcase Website",
+      "Automotive Workshop ERP",
+      "Mechanic Job Card App",
+      "WhatsApp Bill with Photos"
+    ],
+    "description": "Vehicle inspection job card, denting/painting/engine work itemization, spare parts counter sync, and SMS oil-change service reminders.",
+    "features": [
+      "Vehicle Number Plate & Dent Mark Job Card",
+      "Mechanic Labor & Spare Parts Cost Estimator",
+      "Live Repair Status Photo Updates for Owner",
+      "Periodic Service (Oil Change) Auto SMS",
+      "Insurance Claim Cashless Documentation"
+    ],
+    "hindiName": "ऑटोमोबाइल वर्कशॉप व कार सर्विस",
+    "id": "automobile-garage-workshop",
+    "index": 45,
+    "name": "Automobile Garage & Car Service",
+    "sampleStats": {
+      "label1": "Cars in Service",
+      "label2": "Parts In Stock",
+      "label3": "Next Service SMS",
+      "value1": "12 Bays Full",
+      "value2": "1,800 SKUs",
+      "value3": "Automated"
+    },
+    "tagline": "Digital Job Card, Spare Parts Inventory & Service Reminder"
+  },
+  {
+    "badge": null,
+    "category": "Real Estate & Auto",
+    "categoryEnglish": "Real Estate & Auto",
+    "deliverables": [
+      "Cab Booking Website",
+      "Taxi Dispatch Software",
+      "Driver Mobile App",
+      "Customer Tracking Link"
+    ],
+    "description": "Outstation cabs, airport transfers, and wedding luxury car rentals: toll/parking calculation, driver allowance, and customer trip confirmation.",
+    "features": [
+      "Instant Fare Calculator (Local, Outstation, Airport)",
+      "Driver Assignment & Vehicle Allotment",
+      "Digital Duty Slip (Start KM -> End KM)",
+      "Toll, State Tax & Night Allowance Ledger",
+      "GPS Live Vehicle Location Sharing with Passenger"
+    ],
+    "hindiName": "कार रेंटल और टैक्सी सर्विस",
+    "id": "car-rental-taxi-service",
+    "index": 46,
+    "name": "Car Rental & Outstation Taxi",
+    "sampleStats": {
+      "label1": "Fleet Size",
+      "label2": "Trips Today",
+      "label3": "On-Time Arrival",
+      "value1": "32 Sedans & SUVs",
+      "value2": "18 Trips",
+      "value3": "99%"
+    },
+    "tagline": "Fleet Management, Per KM Billing & Driver Duty Slip"
+  },
+  {
+    "badge": null,
+    "category": "Real Estate & Auto",
+    "categoryEnglish": "Real Estate & Auto",
+    "deliverables": [
+      "Pre-Owned Car Web Portal",
+      "Dealership Stock ERP",
+      "Buyer Inspection App",
+      "WhatsApp Vehicle Details"
+    ],
+    "description": "Second-hand car inventory: inspection report with health scores, RTO ownership transfer status, test drive bookings, and loan EMI calculator.",
+    "features": [
+      "140-Point Mechanical Inspection Checklist",
+      "RTO Registration Certificate (RC) Transfer Tracker",
+      "Test Drive Slot Booking & Driving License Log",
+      "Bank Finance / Car Loan Pre-Approval Bridge",
+      "Customer Car Buyback Valuation Calculator"
+    ],
+    "hindiName": "पुरानी कार व बाइक डीलरशिप",
+    "id": "used-car-dealership",
+    "index": 47,
+    "name": "Used Car & Bike Dealership",
+    "sampleStats": {
+      "label1": "Cars in Yard",
+      "label2": "Avg Sale Time",
+      "label3": "RC Transfer Status",
+      "value1": "28 Inspected",
+      "value2": "14 Days",
+      "value3": "Tracked"
+    },
+    "tagline": "140-Point Inspection, RC Transfer & Pre-Owned Car Showcase"
+  },
+  {
+    "badge": "Reliable",
+    "category": "Real Estate & Auto",
+    "categoryEnglish": "Real Estate & Auto",
+    "deliverables": [
+      "Packers & Movers Website",
+      "Moving Operations ERP",
+      "Driver & Supervisor App",
+      "Customer Tracking Portal"
+    ],
+    "description": "Home & office shifting: room-by-room item inventory survey, insurance transit coverage, packing box count, and real-time truck tracking.",
+    "features": [
+      "Video / Physical Household Survey Calculator",
+      "Instant Detailed Shifting Quotation PDF",
+      "Box-by-Box Inventory List with Barcode",
+      "Goods Transit Insurance Documentation",
+      "Live Moving Truck Tracking GPS Link"
+    ],
+    "hindiName": "पैकर्स एंड मूवर्स",
+    "id": "packers-movers",
+    "index": 48,
+    "name": "Packers & Movers Logistics",
+    "sampleStats": {
+      "label1": "Shifts Done",
+      "label2": "Zero Damage Rate",
+      "label3": "Quotation Time",
+      "value1": "620+ Relocations",
+      "value2": "99.4%",
+      "value3": "Under 5 Mins"
+    },
+    "tagline": "Household Goods Survey, Quotation & Container Tracking"
+  },
+  {
+    "badge": null,
+    "category": "Real Estate & Auto",
+    "categoryEnglish": "Real Estate & Auto",
+    "deliverables": [
+      "Co-working Space Website",
+      "Desk & Room Booking Software",
+      "Member Community App",
+      "Monthly Invoice Portal"
+    ],
+    "description": "Modern workspace rental: flexi-desk passes, private cabin leases, meeting room projector bookings, and digital keycard access.",
+    "features": [
+      "Interactive Floor Plan (Pick Your Desk)",
+      "Conference / Meeting Room Hourly Slot Booking",
+      "Monthly Flexible Desk Subscription System",
+      "Visitor Check-in & Wi-Fi Password Generation",
+      "Cafeteria & Beverage Credit Balance"
+    ],
+    "hindiName": "को-वर्किंग व शेयर्ड ऑफिस",
+    "id": "coworking-office-space",
+    "index": 49,
+    "name": "Co-Working & Shared Offices",
+    "sampleStats": {
+      "label1": "Desks Occupied",
+      "label2": "Meeting Rooms",
+      "label3": "Startups Housed",
+      "value1": "92/100 Desks",
+      "value2": "Booked 6 hrs",
+      "value3": "24 Companies"
+    },
+    "tagline": "Dedicated Desks, Meeting Room Hourly Booking & High-Speed Wi-Fi"
+  },
+  {
+    "badge": "Industrial",
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Printing Company Website",
+      "Printing Production ERP",
+      "Proof Approval Portal",
+      "GST Invoice"
+    ],
+    "description": "Commercial printing & carton boxes: paper GSM calculator, multicolor offset printing job cards, dye cutting, and bulk carton deliveries.",
+    "features": [
+      "Paper GSM, Reel & Sheet Size Calculator",
+      "Offset Plates & Digital Print Job Card",
+      "Dye Cutting, Lamination & Binding Steps",
+      "Bulk Quantity Tiered Pricing Matrix",
+      "Sample Proof PDF Approval Workflow"
+    ],
+    "hindiName": "प्रिंटिंग प्रेस व पैकेजिंग",
+    "id": "printing-press-packaging",
+    "index": 50,
+    "name": "Printing Press & Packaging",
+    "sampleStats": {
+      "label1": "Jobs in Print",
+      "label2": "Daily Output",
+      "label3": "Proof Approval",
+      "value1": "16 Running",
+      "value2": "50,000 Sheets",
+      "value3": "100% Digital"
+    },
+    "tagline": "Paper GSM, Offset vs Digital Sizing & Custom Dye Boxes"
+  },
+  {
+    "badge": "Govt Aligned",
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Solar Company Website",
+      "Solar Installation ERP",
+      "Customer Savings App",
+      "Govt Subsidy Tracker"
+    ],
+    "description": "On-grid and hybrid solar installations: monthly electricity bill savings calculator, PM Surya Ghar subsidy tracking, and net-metering status.",
+    "features": [
+      "Rooftop Area & Monthly Bill Savings Calculator",
+      "PM Surya Ghar / Central Subsidy Application Log",
+      "Inverter & Solar Panel Serial Number Warranty",
+      "DISCOM Net Metering Approval Milestones",
+      "Technician Structure Mounting Job Slip"
+    ],
+    "hindiName": "सोलर पावर व सोलर इंस्टालेशन",
+    "id": "solar-energy-installation",
+    "index": 51,
+    "name": "Solar Power & Clean Energy",
+    "sampleStats": {
+      "label1": "KW Installed",
+      "label2": "Avg Bill Savings",
+      "label3": "Subsidy Processed",
+      "value1": "450+ KW",
+      "value2": "85%",
+      "value3": "₹78,000/Home"
+    },
+    "tagline": "Rooftop Solar Calculator, Govt Subsidy (PM Surya Ghar) & Net Metering"
+  },
+  {
+    "badge": "Heavy Duty",
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Logistics Portal",
+      "Transport ERP Software",
+      "Driver Trip Mobile App",
+      "Consignment Tracking Link"
+    ],
+    "description": "Heavy transport and consignment: instant Lorry Receipt (LR / Bilty) generation with e-Way bill sync, diesel card ledger, and toll expenses.",
+    "features": [
+      "Instant Lorry Receipt (LR / Bilty) PDF Generator",
+      "E-Way Bill Number Verification & Expiry Guard",
+      "Truck Driver Advance & Diesel Khata",
+      "Consignment Tracking SMS to Consignor/Consignee",
+      "Freight Invoice & POD (Proof of Delivery) Upload"
+    ],
+    "hindiName": "लॉजिस्टिक्स व ट्रांसपोर्ट कंपनी",
+    "id": "logistics-fleet-transport",
+    "index": 52,
+    "name": "Logistics & Fleet Transport",
+    "sampleStats": {
+      "label1": "Fleet Vehicles",
+      "label2": "Active Bilties",
+      "label3": "POD Verified",
+      "value1": "48 Trucks",
+      "value2": "124 In-Transit",
+      "value3": "Within 24h"
+    },
+    "tagline": "Bilty (LR) Generation, Truck Dispatch & E-Way Bill Sync"
+  },
+  {
+    "badge": null,
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Water Tech Website",
+      "RO Service & AMC Software",
+      "Delivery Boy App",
+      "WhatsApp Service Due"
+    ],
+    "description": "Domestic & commercial RO plants: membrane & carbon filter replacement alert, annual maintenance, and 20L water can daily route delivery.",
+    "features": [
+      "Filter & Membrane Replacement Life Cycle Alert",
+      "Water TDS Level & Quality Test Record",
+      "20-Litre Jar / Can Daily Delivery Passbook",
+      "Technician Service Assignment & QR Service Tag",
+      "Customer AMC Renewal Reminder"
+    ],
+    "hindiName": "वाटर प्यूरीफायर व आरओ सर्विस",
+    "id": "water-purification-ro",
+    "index": 53,
+    "name": "Water Purification & RO Systems",
+    "sampleStats": {
+      "label1": "Active ROs",
+      "label2": "Jars Delivered",
+      "label3": "TDS Monitored",
+      "value1": "640 Homes",
+      "value2": "180 Jars Today",
+      "value3": "Optimal"
+    },
+    "tagline": "Filter Change AMC, TDS Testing Log & Water Delivery Bottles"
+  },
+  {
+    "badge": null,
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Agri Store Web Portal",
+      "Agriculture POS Software",
+      "Farmer Passbook App",
+      "WhatsApp Advisory"
+    ],
+    "description": "Pesticide, certified seed, and fertilizer dealership: farmer ledger, batch expiry, season-wise crop advisory, and DBT subsidy compliance.",
+    "features": [
+      "Farmer Aadhaar / Mobile Purchase Ledger",
+      "Batch & Expiry for Insecticides and Seeds",
+      "Govt DBT Fertilizer Quota Compatible",
+      "Season Crop Advisory & Weather Broadcast",
+      "Credit / Udhaar Khata for Sowing Season"
+    ],
+    "hindiName": "कृषि बीज, खाद व कीटनाशक",
+    "id": "agriculture-seeds-fertilizers",
+    "index": 54,
+    "name": "Agriculture Seeds & Fertilizers",
+    "sampleStats": {
+      "label1": "Farmers Served",
+      "label2": "Certified Seeds",
+      "label3": "Udhaar Clear Rate",
+      "value1": "850+ Kisans",
+      "value2": "Wheat, Mustard, Paddy",
+      "value3": "98%"
+    },
+    "tagline": "Kisan Aadhaar Sale, Subsidy Pass & Seasonal Crop Seeds"
+  },
+  {
+    "badge": "Social Impact",
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "NGO Official Website",
+      "Donor Management ERP",
+      "Fundraising Gateway",
+      "Automated 80G Receipts"
+    ],
+    "description": "Non-profit organization platform: instant 80G tax receipt PDF for donors, cause fundraising campaigns, volunteer signups, and annual impact reports.",
+    "features": [
+      "Instant 80G Tax Exemption Donation Receipt",
+      "Cause-wise Crowdfunding Campaign Meter",
+      "Volunteer Registration & Certificate System",
+      "Transparency Expense & Impact Report PDF",
+      "Donor Thank You Certificate on WhatsApp"
+    ],
+    "hindiName": "एनजीओ, फाउंडेशन व ट्रस्ट",
+    "id": "ngo-charitable-trust",
+    "index": 55,
+    "name": "NGO, Foundation & Charitable Trust",
+    "sampleStats": {
+      "label1": "Donors Active",
+      "label2": "Tax 80G Synced",
+      "label3": "Campaigns Funded",
+      "value1": "1,400+ Donors",
+      "value2": "100% Automated",
+      "value3": "12 Projects"
+    },
+    "tagline": "80G Tax Exemption Receipts, Donation Campaigns & Volunteer Hub"
+  },
+  {
+    "badge": "Trust Verified",
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Matrimonial Web Portal",
+      "Matchmaking Database Software",
+      "Candidate Mobile App",
+      "WhatsApp Biodata PDF"
+    ],
+    "description": "Community-based matchmaking platform: verified biodata profiles, horoscope/kundali matching, photo privacy control, and family meeting scheduler.",
+    "features": [
+      "Verified Candidate Biodata & Education Profile",
+      "Kundali / Horoscope Guna Milan Integration",
+      "Photo Privacy Shield (Visible on Request Only)",
+      "Shortlisted Match Sharing on WhatsApp",
+      "Relationship Manager Family Meeting Call Log"
+    ],
+    "hindiName": "मैट्रिमोनी व मैचमेकिंग ब्यूरो",
+    "id": "matrimonial-bureau",
+    "index": 56,
+    "name": "Matrimonial Bureau & Matchmaking",
+    "sampleStats": {
+      "label1": "Active Biodatas",
+      "label2": "Matches Made",
+      "label3": "Privacy Mode",
+      "value1": "2,800 Profiles",
+      "value2": "420+ Marriages",
+      "value3": "100% Secure"
+    },
+    "tagline": "Biodata Matching, Privacy Protection & Verified Horoscope"
+  },
+  {
+    "badge": null,
+    "category": "Industrial & Trade",
+    "categoryEnglish": "Industrial & Trade",
+    "deliverables": [
+      "Surveillance Solutions Web",
+      "Security Hardware POS",
+      "Technician Installation App",
+      "Warranty Slip"
+    ],
+    "description": "CCTV installation estimating: camera channel (4/8/16/32 Ch), storage recording days calculator, site wiring diagram, and warranty AMC maintenance.",
+    "features": [
+      "Hard Disk Storage & Days Recording Calculator",
+      "Channel DVR / NVR & IP Camera Quotation",
+      "Technician Installation Site Map & Cable Meter",
+      "Annual Maintenance Contract (AMC) Service Log",
+      "Customer Live Remote View Setup Checklist"
+    ],
+    "hindiName": "सीसीटीवी कैमरा व सर्विलांस",
+    "id": "cctv-security-surveillance",
+    "index": 57,
+    "name": "CCTV & Security Surveillance",
+    "sampleStats": {
+      "label1": "Cameras Installed",
+      "label2": "AMC Contracts",
+      "label3": "Quote Speed",
+      "value1": "2,400+ Units",
+      "value2": "110 Sites",
+      "value3": "2 Mins"
+    },
+    "tagline": "Channel DVR/NVR Sizing, Hard Disk Days Calculator & Cable Run"
+  }
+]
