@@ -17,9 +17,9 @@ const ORG_JSON_LD = {
   alternateName: ['Sidra Motion Software & Studio', 'Sidra Motion Lucknow'],
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
-  image: `${SITE_URL}/logo.png`,
+  image: `${SITE_URL}/images/hero-studio-bg.jpg`,
   description:
-    'Sidra Motion is a premier software company and digital media studio based in Lucknow, Uttar Pradesh. We design and engineer custom business software, ERP systems, clinic software, POS billing solutions, modern websites, and high-impact video productions.',
+    'Video editing agency, 4K commercial video production studio, custom business software, ERP/POS systems, and web development studio based in Lucknow, Uttar Pradesh.',
   telephone: '+916306348371',
   email: ['contact@sidramotion.com', 'sidramotion@gmail.com'],
   priceRange: '₹₹',
@@ -49,13 +49,34 @@ const ORG_JSON_LD = {
     { '@type': 'City', name: 'Lucknow' },
     { '@type': 'State', name: 'Uttar Pradesh' },
     { '@type': 'Country', name: 'India' },
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'Country', name: 'United Kingdom' },
-    { '@type': 'Country', name: 'Canada' },
-    { '@type': 'Country', name: 'Saudi Arabia' },
-    { '@type': 'Country', name: 'United Arab Emirates' },
   ],
-  serviceArea: 'Global (USA, UK, Canada, Europe, Middle East, Asia & Lucknow, India)',
+};
+
+const VIDEO_SERVICE_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Video Editing & Commercial Video Production in Lucknow',
+  provider: { '@type': 'LocalBusiness', name: 'Sidra Motion', url: SITE_URL },
+  areaServed: { '@type': 'City', name: 'Lucknow' },
+  serviceType: [
+    'Instagram Reels & Shorts Editing',
+    'YouTube Long-Form & Podcast Editing',
+    'DaVinci Resolve Color Grading',
+    'Commercial Brand Video Production',
+    'Motion Graphics & Title Design',
+  ],
+};
+
+const SHOWREEL_VIDEO_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: 'Sidra Motion Studio Showreel (Lucknow)',
+  description:
+    'Showreel featuring commercial video editing, color grading, and post-production by Sidra Motion in Lucknow.',
+  thumbnailUrl: `${SITE_URL}/images/hero-studio-bg.jpg`,
+  contentUrl: `${SITE_URL}/videos/video-02-showreel.mp4`,
+  uploadDate: '2026-12-16',
+  publisher: { '@type': 'Organization', name: 'Sidra Motion', url: SITE_URL },
 };
 
 function escapeHtmlAttr(str) {
@@ -94,6 +115,50 @@ async function main() {
     const jsonLdBlocks = [
       `<script type="application/ld+json">${JSON.stringify(ORG_JSON_LD)}</script>`,
     ];
+
+    if (page.noindex) {
+      jsonLdBlocks.unshift(`<meta name="robots" content="noindex, follow" />`);
+    }
+
+    if (page.slug === '/' || page.slug === '/video-editing-agency-lucknow' || page.slug === '/video-production-lucknow') {
+      jsonLdBlocks.push(`<script type="application/ld+json">${JSON.stringify(VIDEO_SERVICE_SCHEMA)}</script>`);
+      jsonLdBlocks.push(`<script type="application/ld+json">${JSON.stringify(SHOWREEL_VIDEO_SCHEMA)}</script>`);
+    }
+
+    if (page.slug === '/') {
+      jsonLdBlocks.push(
+        `<script type="application/ld+json">${JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What video editing and production services does Sidra Motion offer in Lucknow?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Sidra Motion edits Instagram Reels, YouTube Shorts, long-form YouTube videos, multi-cam podcasts, commercial brand films, and DaVinci Resolve color grading from Lucknow and remotely.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How do I share footage and get a video editing quote?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Send a Google Drive or WeTransfer link along with your target length and format to WhatsApp +91 6306348371 for a custom quote.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Does Sidra Motion also build custom software and business websites?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. Alongside our video editing studio, our software team builds custom ERP, ClinicMate OPD, POS billing, and React business websites in Lucknow.',
+              },
+            },
+          ],
+        })}</script>`
+      );
+    }
 
     if (page.faqs && page.faqs.length > 0) {
       jsonLdBlocks.push(
@@ -212,9 +277,10 @@ async function main() {
     .replace('<!--app-html-->', render('/__not_found_404__'));
   fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf-8');
 
-  // Generate sitemap.xml cleanly from SEO_PAGES
-  const today = '2026-12-15';
+  // Generate sitemap.xml cleanly from indexable SEO_PAGES (exclude noindex pages)
+  const today = '2026-12-16';
   const urlEntries = pages
+    .filter((p) => !p.noindex)
     .map((p) => {
       const loc = `${SITE_URL}${p.slug === '/' ? '/' : p.slug}`;
       const imageBlock =

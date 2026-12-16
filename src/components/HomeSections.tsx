@@ -3,7 +3,6 @@ import {
   Play,
   ArrowRight,
   Sparkles,
-  ShieldCheck,
   Film,
   Terminal,
   FolderOpen,
@@ -13,16 +12,15 @@ import {
   Mail,
   MapPin,
   Send,
-  Star,
 } from 'lucide-react';
 import {
   HERO_STATS,
   VERIFIED_DIRECTORIES,
   STUDIO_FOLDERS,
   PILLARS_DATA,
-  TESTIMONIALS_DATA,
 } from '../data/studioData';
 import { CONTACT, buildWhatsAppUrl } from '../data/siteConfig';
+import { trackConversion } from '../data/analytics';
 import { ActiveView } from './Navbar';
 
 export const HeroSection: React.FC<{
@@ -44,49 +42,59 @@ export const HeroSection: React.FC<{
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0a0d14]/70 via-[#0a0d14]/85 to-[#0a0d14]" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        {/* Hero Headline Block — Always opacity:1, zero animation stalling */}
+        {/* Hero Headline Block — Clear two-pillar positioning led by Video Editing & Software */}
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel-gold text-[11px] font-bold tracking-wider uppercase text-amber-300">
             <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-            <span>PREMIER SOFTWARE COMPANY &amp; VIDEO STUDIO IN LUCKNOW</span>
+            <span>VIDEO EDITING STUDIO &amp; SOFTWARE COMPANY IN LUCKNOW</span>
           </div>
 
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-black tracking-tight text-white leading-[1.08]">
-            We Turn Ideas Into{' '}
-            <span className="text-gradient-gold">Digital Experiences.</span>
+            Video Editing Studio &amp;{' '}
+            <span className="text-gradient-gold">Software Company in Lucknow</span>
           </h1>
 
           <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Sidra Motion builds enterprise-grade software, high-conversion websites, and cinematic commercial video productions for ambitious businesses across Lucknow and globally.
+            Sidra Motion runs two dedicated teams under one roof: commercial video editing, Reels, YouTube &amp; color grading — alongside custom business ERP, POS software, and React websites.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-            <button
-              type="button"
-              onClick={onExploreDemos}
+            <a
+              href="/video-editing-agency-lucknow"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 text-black font-extrabold text-sm shadow-lg shadow-amber-500/25 hover:brightness-110 transition-all"
             >
-              <Sparkles className="w-4 h-4" />
-              <span>Explore 50+ Demos</span>
+              <Film className="w-4 h-4" />
+              <span>Video Editing Agency</span>
               <ArrowRight className="w-4 h-4" />
-            </button>
+            </a>
             <button
               type="button"
-              onClick={onWatchShowreel}
+              onClick={() => {
+                trackConversion('showreel_play', 'hero_showreel');
+                onWatchShowreel();
+              }}
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl glass-panel text-white font-bold text-sm hover:bg-white/10 transition-all"
             >
               <Play className="w-4 h-4 text-amber-400 fill-amber-400" />
               <span>Watch Showreel</span>
-              <span className="text-[10px] px-1.5 py-0.5 rounded bg-white/10 text-amber-300">4K</span>
             </button>
             <button
               type="button"
-              onClick={onStartProject}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg shadow-emerald-950/50 transition-all"
+              onClick={onExploreDemos}
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl glass-panel border border-cyan-500/30 text-cyan-200 font-bold text-sm hover:bg-white/10 transition-all"
             >
-              <ShieldCheck className="w-4 h-4" />
-              <span>Start Project</span>
+              <Terminal className="w-4 h-4 text-cyan-400" />
+              <span>Software &amp; 57 Demos</span>
             </button>
+            <a
+              href={buildWhatsAppUrl('Hello Sidra Motion, I want to discuss video editing or software services.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg shadow-emerald-950/50 transition-all"
+            >
+              <MessageCircle className="w-4 h-4" />
+              <span>WhatsApp Quote</span>
+            </a>
           </div>
         </div>
 
@@ -94,32 +102,32 @@ export const HeroSection: React.FC<{
         <div className="max-w-5xl mx-auto rounded-2xl glass-panel border border-white/15 p-4 sm:p-5 space-y-3 shadow-2xl">
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-gray-400 border-b border-white/10 pb-2.5">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-amber-400 font-bold">TIMELINE: MASTER_SEQUENCE_01</span>
+              <span className="text-amber-400 font-bold">POST-PRODUCTION PIPELINE</span>
               <span>•</span>
-              <span>RES: 3840 × 2160 (ProRes 422 HQ)</span>
+              <span>Premiere Pro • After Effects • DaVinci Resolve</span>
             </div>
             <span className="px-2.5 py-0.5 rounded bg-black/50 border border-amber-500/30 text-amber-300">
-              TC: 00:05:58:12
+              16:9 &amp; 9:16 REELS
             </span>
           </div>
 
           <div className="relative space-y-2 text-xs font-mono">
             <div className="flex items-center gap-3">
-              <span className="w-16 shrink-0 text-gray-400">V1 REEL</span>
+              <span className="w-16 shrink-0 text-gray-400">V1 EDIT</span>
               <div className="flex-1 rounded-lg bg-amber-500/15 border border-amber-500/30 px-3 py-2 text-amber-200 truncate">
-                Clip 01: Udaipur Royal Heritage 4K (Log to Rec.709 Color Transform)
+                Story Cut, Retention Pacing, YouTube Long-Form &amp; Reels Montage
               </div>
             </div>
             <div className="flex items-center gap-3">
               <span className="w-16 shrink-0 text-gray-400">V2 VFX</span>
               <div className="flex-1 rounded-lg bg-cyan-500/15 border border-cyan-500/30 px-3 py-2 text-cyan-200 truncate">
-                Layer 02: 3D Kinetic Typography &amp; Logo Reveal Node
+                Motion Titles, Captions, Lower Thirds &amp; Log-to-Rec.709 Color Grade
               </div>
             </div>
             <div className="flex items-center gap-3">
-              <span className="w-16 shrink-0 text-gray-400">A1 SCORE</span>
+              <span className="w-16 shrink-0 text-gray-400">A1 MIX</span>
               <div className="flex-1 rounded-lg bg-purple-500/15 border border-purple-500/30 px-3 py-2 text-purple-200 truncate">
-                Track 01: Classical Orchestral Symphony (-14 LUFS Integrated)
+                Dialogue Cleanup, Sound Design, SFX Layering &amp; Music Mastering
               </div>
             </div>
           </div>
@@ -227,20 +235,18 @@ export const TwoWingsSection: React.FC<{
               </div>
             </div>
             <div className="flex flex-wrap gap-3 pt-2">
-              <button
-                type="button"
-                onClick={() => onNavigateView('creative', '/#creative')}
+              <a
+                href="/video-editing-agency-lucknow"
                 className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-sm transition-colors"
               >
-                View Creative Services
-              </button>
-              <button
-                type="button"
-                onClick={() => onOpenQuote('Video Production & Editing')}
+                Video Editing Services
+              </a>
+              <a
+                href="/video-production-lucknow"
                 className="px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm transition-colors"
               >
-                Get Video Quote
-              </button>
+                4K Video Production
+              </a>
             </div>
           </div>
 
@@ -286,19 +292,18 @@ export const TwoWingsSection: React.FC<{
               </div>
             </div>
             <div className="flex flex-wrap gap-3 pt-2">
-              <button
-                type="button"
-                onClick={() => onNavigateView('solutions', '/#solutions')}
+              <a
+                href="/software-company-lucknow"
                 className="px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black font-bold text-sm transition-colors"
               >
-                Explore Business Solutions
-              </button>
+                Explore Software Company
+              </a>
               <button
                 type="button"
-                onClick={() => onOpenQuote('Custom Software & ERP')}
+                onClick={() => onNavigateView('demos', '/#demos')}
                 className="px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm transition-colors"
               >
-                Get Software Quote
+                57 Live Software Demos
               </button>
             </div>
           </div>
@@ -356,14 +361,19 @@ export const FoldersSection: React.FC<{
               </div>
               <div className="flex items-center justify-between pt-3 border-t border-white/10">
                 <span className="text-xs font-semibold text-emerald-400">{folder.metric}</span>
-                <button
-                  type="button"
-                  onClick={() => onNavigateView(folder.targetTab as ActiveView, `/#${folder.targetTab}`)}
+                <a
+                  href={folder.href || `/#${folder.targetTab}`}
+                  onClick={(e) => {
+                    if (folder.href && folder.href.startsWith('/#')) {
+                      e.preventDefault();
+                      onNavigateView(folder.targetTab as ActiveView, folder.href);
+                    }
+                  }}
                   className="inline-flex items-center gap-1 text-xs font-bold text-amber-400 hover:text-amber-300"
                 >
                   <span>{folder.cta}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
-                </button>
+                </a>
               </div>
             </div>
           ))}
@@ -378,21 +388,21 @@ export const MetricsSection: React.FC = () => {
     <section className="py-14 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-2">
-          <span className="text-xs font-bold uppercase tracking-widest text-cyan-400">Studio Production Metrics</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-cyan-400">Two Focused Divisions</span>
           <h2 className="font-display text-3xl sm:text-4xl font-black text-white">
-            Verified Velocity &amp; <span className="text-gradient-cyan">Data Insights</span>
+            Video Post-Production &amp; <span className="text-gradient-cyan">Software Engineering</span>
           </h2>
           <p className="text-sm text-gray-300">
-            Every statistic on our platform is grounded in real, audited project deliverables and verified business deployments across Lucknow and global markets.
+            Clear, separate workflows for our editing suite and software engineering team in Lucknow.
           </p>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           {[
-            { val: '99%', title: 'Client Retention Rate', sub: 'Proven Ongoing Support', color: 'text-emerald-400' },
-            { val: '95%', title: 'Lighthouse Performance', sub: 'Near-Instant Web Speed', color: 'text-cyan-400' },
-            { val: '100%', title: 'Authentic Review Policy', sub: 'Zero Fake Testimonials', color: 'text-amber-400' },
-            { val: '98%', title: 'On-Time Project Delivery', sub: '48hr to 5-Day Delivery', color: 'text-orange-400' },
+            { val: '5-Stage', title: 'Video Editing Workflow', sub: 'Brief → Footage → Edit → Review → Master', color: 'text-amber-400' },
+            { val: '57', title: 'Interactive Software Demos', sub: 'Test counter & ERP previews live', color: 'text-cyan-400' },
+            { val: '100%', title: 'Direct Studio Team', sub: 'Anwar Haider, Syed Shuja & Ali Mazhar', color: 'text-emerald-400' },
+            { val: 'Direct', title: 'WhatsApp & Call Desk', sub: 'Share raw clips or software briefs', color: 'text-orange-400' },
           ].map((m) => (
             <div key={m.title} className="rounded-2xl glass-panel p-5 text-center space-y-1">
               <div className={`font-display text-3xl sm:text-4xl font-black ${m.color}`}>{m.val}</div>
@@ -400,29 +410,6 @@ export const MetricsSection: React.FC = () => {
               <div className="text-xs text-gray-400">{m.sub}</div>
             </div>
           ))}
-        </div>
-
-        <div className="rounded-2xl glass-panel p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div>
-            <h3 className="text-lg font-extrabold text-white">Studio Output Volume &amp; Production Scale</h3>
-            <p className="text-xs text-gray-400 mt-0.5">
-              Measured by completed commercial deliverables &amp; live active systems
-            </p>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-5 gap-4">
-            {[
-              { val: '200+', label: 'Video Projects' },
-              { val: '150+', label: 'Color Grades' },
-              { val: '57', label: 'Industry Demos' },
-              { val: '45+', label: 'Web & Apps' },
-              { val: '10', label: 'Core Solutions' },
-            ].map((v) => (
-              <div key={v.label} className="text-center px-3 py-2 rounded-xl bg-white/[0.04] border border-white/10">
-                <div className="font-display text-xl font-black text-amber-400">{v.val}</div>
-                <div className="text-[11px] text-gray-300">{v.label}</div>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>
@@ -468,52 +455,32 @@ export const TestimonialsSection: React.FC<{
   return (
     <section className="py-16 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center max-w-2xl mx-auto space-y-2">
-          <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
-            Client Feedback &amp; Verifications
-          </span>
-          <h2 className="font-display text-3xl sm:text-4xl font-black text-white">
-            Client Feedback &amp; Verified Experiences
-          </h2>
-          <p className="text-sm text-gray-300">
-            Sidra Motion maintains a strict authentic review policy. Real client feedback and verified project reviews are updated directly from authenticated client sign-off records.
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-3 gap-6">
-          {TESTIMONIALS_DATA.map((t) => (
-            <div key={t.author} className="rounded-2xl glass-panel p-6 flex flex-col justify-between space-y-4">
-              <div className="space-y-3">
-                <div className="flex items-center gap-1 text-amber-400">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-sm text-gray-200 leading-relaxed">&ldquo;{t.quote}&rdquo;</p>
-              </div>
-              <div className="pt-3 border-t border-white/10 space-y-0.5">
-                <div className="text-sm font-bold text-white">{t.author}</div>
-                <div className="text-xs text-gray-400">{t.role}</div>
-                <div className="text-[11px] font-semibold text-amber-400 pt-1">Project: {t.project}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="rounded-2xl glass-panel-gold p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div>
-            <h3 className="text-base font-extrabold text-white">Are You a Current or Former Sidra Motion Client?</h3>
-            <p className="text-xs text-gray-300 mt-0.5">
-              We welcome honest client reviews. Your feedback helps our engineering and post-production suites continually refine our craft.
+        <div className="rounded-2xl glass-panel-gold p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="space-y-1">
+            <h2 className="text-lg sm:text-xl font-extrabold text-white">
+              Need Sample Video Edits or Client References?
+            </h2>
+            <p className="text-xs sm:text-sm text-gray-300">
+              Ask us directly on WhatsApp (+91 6306348371) for real niche-specific editing samples, or submit your feedback as a Sidra Motion client.
             </p>
           </div>
-          <button
-            type="button"
-            onClick={() => onOpenQuote('Client Feedback Submission')}
-            className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs whitespace-nowrap transition-colors"
-          >
-            Submit Client Feedback
-          </button>
+          <div className="flex flex-wrap gap-3 shrink-0">
+            <a
+              href={buildWhatsAppUrl('Hello Sidra Motion, please share real video editing samples relevant to my business.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs whitespace-nowrap transition-colors"
+            >
+              <MessageCircle className="w-4 h-4" /> Request Samples
+            </a>
+            <button
+              type="button"
+              onClick={() => onOpenQuote('Client Feedback Submission')}
+              className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs whitespace-nowrap transition-colors"
+            >
+              Submit Feedback
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -530,6 +497,7 @@ export const ContactSection: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    trackConversion('form_submit', `contact_form:${category}`);
     const msg = `Hello Sidra Motion,\nFull Name: ${name}\nPhone/WhatsApp: ${phone}\nEmail: ${email || 'N/A'}\nService Category: ${category}\nEstimated Budget: ${budget}\nProject Details: ${details || 'Requesting consultation.'}`;
     window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
   };

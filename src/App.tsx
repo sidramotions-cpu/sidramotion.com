@@ -24,6 +24,7 @@ import {
   ClinicSuitePage,
   DigitalMarketingPage,
   VideoDrmPage,
+  VideoEditingAgencyPage,
   PostersPage,
   LucknowSeoPage,
   NotFoundPage,
@@ -38,6 +39,7 @@ import {
 import { SEO_PAGE_MAP, normalizePathname, SeoPageConfig } from './data/seoPages';
 import { PortfolioItem } from './data/studioData';
 import { SITE_URL } from './data/siteConfig';
+import { trackConversion } from './data/analytics';
 
 function resolveInitialState(pathname: string, hash: string): { view: ActiveView; slug: string } {
   const clean = normalizePathname(pathname);
@@ -56,6 +58,7 @@ function resolveInitialState(pathname: string, hash: string): { view: ActiveView
   if (matched.kind === 'hajj-umrah') return { view: 'hajj', slug: clean };
   if (matched.kind === 'posters') return { view: 'posters', slug: clean };
   if (matched.kind === 'video-drm') return { view: 'video-drm', slug: clean };
+  if (matched.kind === 'video-editing') return { view: 'video-editing', slug: clean };
   if (clean === '/clinic-management-software-lucknow') return { view: 'clinic', slug: clean };
   return { view: 'lucknow-seo', slug: clean };
 }
@@ -111,6 +114,23 @@ export function App({ initialPath = '/', initialHash = '' }: { initialPath?: str
       if (rafId) cancelAnimationFrame(rafId);
       lenis?.destroy();
     };
+  }, []);
+
+  // Global GA4 conversion listener for WhatsApp and Call links
+  useEffect(() => {
+    const onDocClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const anchor = target?.closest('a') as HTMLAnchorElement | null;
+      if (!anchor) return;
+      const href = anchor.getAttribute('href') || '';
+      if (href.includes('wa.me/')) {
+        trackConversion('whatsapp_click', anchor.textContent?.trim() || 'whatsapp_link');
+      } else if (href.startsWith('tel:')) {
+        trackConversion('phone_click', anchor.textContent?.trim() || 'phone_link');
+      }
+    };
+    document.addEventListener('click', onDocClick);
+    return () => document.removeEventListener('click', onDocClick);
   }, []);
 
   // Browser back/forward navigation
@@ -254,6 +274,13 @@ export function App({ initialPath = '/', initialHash = '' }: { initialPath?: str
 
         {activeView === 'video-drm' && activeSeoPage && (
           <VideoDrmPage page={activeSeoPage} onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })} />
+        )}
+
+        {activeView === 'video-editing' && activeSeoPage && (
+          <VideoEditingAgencyPage
+            page={activeSeoPage}
+            onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })}
+          />
         )}
 
         {activeView === 'posters' && (

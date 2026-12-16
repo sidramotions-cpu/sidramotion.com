@@ -18,6 +18,7 @@ export type ActiveView =
   | 'contact'
   | 'posters'
   | 'video-drm'
+  | 'video-editing'
   | 'lucknow-seo'
   | '404';
 
@@ -29,11 +30,11 @@ interface NavbarProps {
 
 const PRIMARY_NAV: Array<{ id: ActiveView; label: string; url: string; badge?: string }> = [
   { id: 'home', label: 'Home', url: '/' },
-  { id: 'hajj', label: 'Hajj & Umrah', url: '/hajj-umrah-software', badge: '₹14,999' },
-  { id: 'clinic', label: 'Clinic Suite', url: '/clinic-management-software-lucknow', badge: '₹14,999' },
-  { id: 'demos', label: '50+ Demos', url: '/#demos' },
+  { id: 'video-editing', label: 'Video Editing', url: '/video-editing-agency-lucknow' },
+  { id: 'demos', label: '57 Demos', url: '/#demos' },
   { id: 'solutions', label: 'Solutions', url: '/#solutions' },
-  { id: 'creative', label: 'Video Studio', url: '/#creative' },
+  { id: 'hajj', label: 'Hajj & Umrah', url: '/hajj-umrah-software' },
+  { id: 'clinic', label: 'Clinic Suite', url: '/clinic-management-software-lucknow' },
   { id: 'web', label: 'Web & App', url: '/#web' },
   { id: 'digital-marketing', label: 'Digital Marketing', url: '/digital-marketing' },
 ];

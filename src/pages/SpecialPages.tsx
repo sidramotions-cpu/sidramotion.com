@@ -14,6 +14,7 @@ import dmRaw from '../data/dmCategories.json';
 import { SEO_CHECKLIST_PHASES } from '../data/seoChecklist';
 import { SeoPageConfig } from '../data/seoPages';
 import { CONTACT, buildWhatsAppUrl } from '../data/siteConfig';
+import { VIDEO_PIPELINE } from '../data/studioData';
 import { ActiveView } from '../components/Navbar';
 
 interface DmCategory {
@@ -1125,6 +1126,194 @@ export const LucknowSeoPage: React.FC<{
   );
 };
 
+export const VideoEditingAgencyPage: React.FC<{
+  page: SeoPageConfig;
+  onOpenQuote: (subject?: string) => void;
+}> = ({ page, onOpenQuote }) => {
+  const editingServices = [
+    {
+      name: 'Instagram Reels & YouTube Shorts',
+      format: '9:16 Vertical',
+      details: 'Fast hook cuts, animated captions/subtitles, sound effects & color polish',
+    },
+    {
+      name: 'YouTube Long-Form & Podcasts',
+      format: '16:9 Landscape',
+      details: 'Talking-head pacing, multi-cam switching, vocal cleanup & B-roll/motion graphics',
+    },
+    {
+      name: 'Commercial Brand & Ad Edits',
+      format: '16:9 / 9:16 / 1:1',
+      details: 'Product showcase edits, ad creatives, title cards & music mastering',
+    },
+    {
+      name: 'DaVinci Resolve Color Grading',
+      format: 'Log / Rec.709',
+      details: 'Log profile balancing (S-Log, C-Log, ProRes), skin-tone matching & consistent look',
+    },
+    {
+      name: 'Motion Graphics & Thumbnails',
+      format: 'After Effects / PS',
+      details: 'Logo reveals, kinetic lower thirds, explainer callouts & YouTube thumbnails',
+    },
+  ];
+
+  return (
+    <div className="py-12 sm:py-16 space-y-14">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        {/* Hero */}
+        <div className="max-w-4xl mx-auto text-center space-y-4">
+          <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full glass-panel-gold text-xs font-bold text-amber-300">
+            {page.eyebrow}
+          </span>
+          <h1 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight">
+            {page.h1}
+          </h1>
+          <p className="text-sm sm:text-base text-gray-300 leading-relaxed">{page.intro}</p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <a
+              href={buildWhatsAppUrl('Hello Sidra Motion, I want a quote for video editing in Lucknow / remote.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors"
+            >
+              <MessageCircle className="w-4 h-4" /> WhatsApp Video Brief ({CONTACT.primaryPhoneDisplay})
+            </a>
+            <a
+              href={`tel:${CONTACT.primaryPhoneRaw}`}
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl glass-panel hover:bg-white/10 text-white font-bold text-sm transition-colors"
+            >
+              <Phone className="w-4 h-4 text-amber-400" /> Call Studio
+            </a>
+            <button
+              type="button"
+              onClick={() => onOpenQuote('Video Editing Agency Lucknow')}
+              className="px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-sm transition-colors"
+            >
+              Send Edit Brief
+            </button>
+          </div>
+        </div>
+
+        {/* Real Local Studio Showreel */}
+        <div className="rounded-3xl glass-panel-gold p-6 sm:p-8 space-y-5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-amber-400">Real Studio Sample</span>
+              <h2 className="font-display text-2xl sm:text-3xl font-black text-white mt-0.5">
+                Watch Sidra Motion Studio Showreel
+              </h2>
+            </div>
+            <a
+              href={buildWhatsAppUrl('Hello Sidra Motion, please share real client video editing samples matching my industry.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shrink-0"
+            >
+              <MessageCircle className="w-4 h-4" /> Request Niche Samples on WhatsApp
+            </a>
+          </div>
+          <div className="rounded-2xl overflow-hidden bg-black border border-white/10 aspect-video">
+            <video
+              controls
+              preload="metadata"
+              poster="/images/hero-studio-bg.jpg"
+              className="w-full h-full object-contain"
+              src="/videos/video-02-showreel.mp4"
+            >
+              Your browser does not support HTML5 video playback.
+            </video>
+          </div>
+          <p className="text-xs text-gray-300">
+            Have a specific category in mind (brand ads, doctor explainers, real estate walkthroughs, or YouTube talking-head reels)? Message us on WhatsApp and we will share matching real edits directly.
+          </p>
+        </div>
+
+        {/* Video Editing Services */}
+        <div className="space-y-4">
+          <h2 className="font-display text-2xl sm:text-3xl font-black text-white text-center">
+            Video Editing Services We Deliver
+          </h2>
+          <div className="overflow-x-auto rounded-2xl glass-panel border border-white/10">
+            <table className="w-full text-left text-xs sm:text-sm">
+              <thead className="bg-white/5 text-amber-300 uppercase text-[11px] tracking-wider">
+                <tr>
+                  <th className="px-5 py-3.5">Service</th>
+                  <th className="px-5 py-3.5">Formats</th>
+                  <th className="px-5 py-3.5">What Is Included</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/10 text-gray-200">
+                {editingServices.map((s) => (
+                  <tr key={s.name} className="hover:bg-white/[0.03]">
+                    <td className="px-5 py-3.5 font-bold text-white">{s.name}</td>
+                    <td className="px-5 py-3.5 font-mono text-cyan-300 whitespace-nowrap">{s.format}</td>
+                    <td className="px-5 py-3.5 text-gray-300">{s.details}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* 5-Stage Process */}
+        <div className="space-y-5">
+          <h2 className="font-display text-2xl sm:text-3xl font-black text-white text-center">
+            How Our 5-Stage Editing Process Works
+          </h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {VIDEO_PIPELINE.map((stage) => (
+              <div key={stage.step} className="rounded-2xl glass-panel p-5 space-y-2">
+                <span className="text-xs font-mono font-bold text-amber-400">{stage.step}</span>
+                <h3 className="text-base font-extrabold text-white">{stage.title}</h3>
+                <p className="text-xs text-gray-300 leading-relaxed">{stage.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Transparent Quote Card (No Unverified Numbers) */}
+        <div className="rounded-3xl glass-panel p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="space-y-2 max-w-2xl">
+            <span className="text-xs font-bold uppercase tracking-wider text-amber-400">Custom Project &amp; Monthly Quotes</span>
+            <h2 className="font-display text-2xl font-black text-white">
+              Get Exact Video Editing Pricing for Your Footage
+            </h2>
+            <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">
+              Rates depend on video duration, edit complexity (basic cuts vs. heavy motion graphics/color grading), and monthly reel volume. Send your Google Drive / WeTransfer link or brief on WhatsApp to confirm pricing and timeline before editing begins.
+            </p>
+          </div>
+          <a
+            href={buildWhatsAppUrl('Hello Sidra Motion, please send your video editing pricing for my project.')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-sm shrink-0"
+          >
+            <MessageCircle className="w-4 h-4" /> Get Custom Quote
+          </a>
+        </div>
+
+        {/* Route FAQs */}
+        {page.faqs && page.faqs.length > 0 && (
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl font-black text-white text-center">
+              Frequently Asked Questions — Video Editing in Lucknow
+            </h2>
+            <div className="grid md:grid-cols-3 gap-4">
+              {page.faqs.map((faq) => (
+                <div key={faq.q} className="rounded-2xl glass-panel p-5 space-y-2">
+                  <h3 className="text-sm font-bold text-white">{faq.q}</h3>
+                  <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">{faq.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
 export const NotFoundPage: React.FC<{ onGoHome: () => void }> = ({ onGoHome }) => {
   return (
     <div className="py-24 px-4 text-center max-w-xl mx-auto space-y-5">
@@ -1133,7 +1322,7 @@ export const NotFoundPage: React.FC<{ onGoHome: () => void }> = ({ onGoHome }) =
       </div>
       <h1 className="font-display text-4xl sm:text-5xl font-black text-white">Page Not Found</h1>
       <p className="text-sm text-gray-300 leading-relaxed">
-        The URL you requested does not exist on Sidra Motion. Return to our homepage to explore 50+ software demos, website packages, or video production services.
+        The URL you requested does not exist on Sidra Motion. Return to our homepage to explore our video editing studio, 57 software demos, or website services.
       </p>
       <div className="flex flex-wrap justify-center gap-3 pt-2">
         <a

@@ -341,43 +341,43 @@ export const VideoStudioSection: React.FC<{
   const disciplines = [
     {
       title: 'YouTube Retention Editing',
-      sub: 'Pacing engineered for 65%+ average viewer retention',
-      desc: 'Documentary deep dives, talking head podcast master cuts, and educational video essays. Custom 2.5D photo parallax, sound design, and retention graphs.',
-      bullets: ['Bespoke 2.5D Archival Parallax', 'Micro-SFX & Sub-Bass Risers', 'Non-linear Story Pacing', 'Custom CTR-Optimized Thumbnails'],
+      sub: 'Long-form storytelling & channel pacing',
+      desc: 'Documentary edits, talking-head videos, and educational explainers crafted for viewer flow, clean audio, and structured chapters.',
+      bullets: ['Custom Photo & Graphic Parallax', 'Clean Sound Design & Risers', 'Structured Story Pacing', 'Custom YouTube Thumbnails'],
     },
     {
-      title: 'Viral Instagram Reels & Shorts',
-      sub: '9:16 high-velocity social media content',
-      desc: 'Sub-second hook animation, dynamic kinetic typography, speed ramp transitions, and punchy audio drops designed to trigger algorithmic distribution.',
-      bullets: ['Frame 1 Hook Visuals', 'Kinetic Animated Typography', 'Beat-Synchronized Speed Ramps', 'ProRes 422 4K 60fps Masters'],
+      title: 'Instagram Reels & Shorts',
+      sub: '9:16 short-form vertical editing',
+      desc: 'Opening hook framing, kinetic subtitles, music sync, and clean cuts built for mobile social feeds.',
+      bullets: ['Hook Visuals & Captions', 'Kinetic Animated Typography', 'Beat-Synced Cuts & Transitions', 'Crisp 9:16 & 1080p/4K Exports'],
     },
     {
-      title: 'Commercial TVC & Brand Films',
-      sub: 'Broadcast-grade cinematic corporate storytelling',
-      desc: 'Television commercials, fashion lookbooks, and luxury real estate walkthroughs filmed on RED/Arri and mastered for high-end international broadcast.',
-      bullets: ['Anamorphic 2.39:1 Mastering', 'Executive Voiceover Cleanups', 'Aerospace Blueprint Motion VFX', 'Rec.709 & HDR Deliverables'],
+      title: 'Commercial Ads & Brand Films',
+      sub: 'Corporate & promotional brand video editing',
+      desc: 'Product promos, local Lucknow business commercials, and walkthrough videos edited for WhatsApp, Meta Ads, and YouTube.',
+      bullets: ['Corporate Brand Framing', 'Dialogue & Voiceover Cleanup', 'Lower Thirds & Callouts', 'Web & Social Master Exports'],
     },
     {
-      title: 'Cinematic Color Grading (DaVinci)',
-      sub: 'Specialized film emulation & tonal balancing',
-      desc: 'Transforming flat Log profiles (Arri Log-C, Sony S-Log3, Canon Log, BMD Film) into rich, Kodak 2383-inspired film stock looks with skin tone preservation.',
-      bullets: ['Dual 10-Bit Color Scopes', 'Natural Bridal Skin Tone Balance', 'Night Neon Teal & Ember Palette', 'Split-Tone Highlight Roll-Off'],
+      title: 'Color Grading (DaVinci Resolve)',
+      sub: 'Balanced exposure, skin tones & cohesive looks',
+      desc: 'Converting flat Log camera profiles (Sony S-Log, Canon C-Log, ProRes) into balanced Rec.709 footage with natural skin tones.',
+      bullets: ['Shot-to-Shot Matching', 'Natural Skin Tone Balance', 'Custom Brand Color Tone', 'Highlight & Shadow Control'],
     },
     {
-      title: '3D Motion Graphics & CGI Reveal',
-      sub: 'Cinema 4D & After Effects visual wizardry',
-      desc: 'Photorealistic 3D product animations, exploded mechanical views, luxury gold fluid simulations, and kinetic 3D title idents for brand launches.',
-      bullets: ['Octane/Redshift 3D Rendering', 'Fluid & Particle Dynamics', 'Exploded Mechanical Assemblies', 'Alpha Transparency ProRes 4444'],
+      title: 'Motion Graphics & Logo Stings',
+      sub: 'After Effects titles & animated visuals',
+      desc: 'Clean animated product callouts, logo reveals, lower thirds, and explainer motion graphics for brand launches.',
+      bullets: ['2D/3D Title Animations', 'Logo Reveals & End Cards', 'Stat & Feature Callouts', 'Transparent Alpha Exports'],
     },
     {
-      title: 'Studio Podcasts & Multi-Cam Curation',
-      sub: 'Multi-camera studio podcast editing with 24hr turnaround',
-      desc: 'Full season editing of multi-camera podcasts with conversational rhythm matching, acoustic de-reverberation, live quote overlays, and 10 viral shorts per episode.',
-      bullets: ['3-Camera Multi-Cam Switching', 'Acoustic De-Reverberation SFX', 'Chapter Cards & Graphic Quotes', '24-Hour Expedited Turnaround'],
+      title: 'Podcasts & Multi-Cam Editing',
+      sub: 'Multi-camera studio episodes & vertical clips',
+      desc: 'Full podcast episode assembly with camera angle switching, room echo reduction, and short highlight reels from each episode.',
+      bullets: ['Multi-Cam Angle Switching', 'De-Reverb Dialogue Cleanup', 'Quote Cards & Chapter Cuts', 'Episode + Social Clip Packages'],
     },
   ];
 
-  const featuredReels = PORTFOLIO_DATA.slice(0, 6);
+  const featuredReels = PORTFOLIO_DATA.slice(0, 1);
 
   return (
     <section id="creative" className="py-14 sm:py-16 space-y-14">
@@ -700,12 +700,12 @@ export const PortfolioSection: React.FC<{
     <section id="portfolio" className="py-14 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-bold uppercase tracking-widest text-amber-400">Verified Client Showcase</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-amber-400">Studio Showreel &amp; Direct Samples</span>
           <HeadingTag className="font-display text-3xl sm:text-5xl font-black text-white">
-            Featured Portfolio &amp; <span className="text-gradient-gold">Work</span>
+            Featured <span className="text-gradient-gold">Showreel</span>
           </HeadingTag>
           <p className="text-sm text-gray-300">
-            Real client productions, cinematic color grading, and custom software systems delivered for enterprise brands, medical institutions, and high-growth startups.
+            Watch our local studio showreel below, or message +91 6306348371 on WhatsApp to request niche-matched editing samples.
           </p>
         </div>
 

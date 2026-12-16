@@ -13,9 +13,9 @@ const STUDIO_DISCIPLINES: Array<{ label: string; view: ActiveView; url: string }
   { label: 'Home', view: 'home', url: '/' },
   { label: 'Hajj & Umrah Software', view: 'hajj', url: '/hajj-umrah-software' },
   { label: 'Clinic Suite Pro', view: 'clinic', url: '/clinic-management-software-lucknow' },
-  { label: '50+ Demos', view: 'demos', url: '/#demos' },
+  { label: '57 Demos', view: 'demos', url: '/#demos' },
   { label: 'Solutions', view: 'solutions', url: '/#solutions' },
-  { label: 'Video Studio', view: 'creative', url: '/#creative' },
+  { label: 'Video Editing Agency', view: 'video-editing', url: '/video-editing-agency-lucknow' },
   { label: 'Web & App', view: 'web', url: '/#web' },
   { label: 'Digital Marketing', view: 'digital-marketing', url: '/digital-marketing' },
   { label: 'Software POS', view: 'software', url: '/#software' },
@@ -218,6 +218,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateView }) => {
                   onNavigateView(
                     p.kind === 'digital-marketing'
                       ? 'digital-marketing'
+                      : p.kind === 'video-editing'
+                      ? 'video-editing'
                       : p.kind === 'hajj-umrah'
                       ? 'hajj'
                       : p.kind === 'video-drm'
@@ -293,7 +295,7 @@ export const FloatingContact: React.FC<{
             className="flex flex-col items-center justify-center py-1.5 rounded-xl bg-white/5 text-cyan-300 text-[11px] font-semibold"
           >
             <FolderOpen className="w-4 h-4 mb-0.5" />
-            <span>50+ Demos</span>
+            <span>57 Demos</span>
           </button>
           <button
             type="button"

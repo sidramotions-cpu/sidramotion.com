@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { X, Play, CheckCircle, MessageCircle, ExternalLink, Sparkles, Send } from 'lucide-react';
 import { PortfolioItem } from '../data/studioData';
 import { CONTACT, buildWhatsAppUrl } from '../data/siteConfig';
+import { trackConversion } from '../data/analytics';
 
 export interface DemoItem {
   id: string;
@@ -286,6 +287,7 @@ export const ProjectInquiryModal: React.FC<{
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    trackConversion('form_submit', `quote_modal:${service}`);
     const msg = `Hello Sidra Motion,\nName: ${name || 'Client'}\nPhone: ${phone || 'Not provided'}\nProject/Service: ${service}\nBudget: ${budget}\nDetails: ${details || 'Requesting consultation & quote.'}`;
     window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
     onClose();

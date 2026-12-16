@@ -4,6 +4,7 @@ export type SeoPageKind =
   | 'hajj-umrah'
   | 'posters'
   | 'video-drm'
+  | 'video-editing'
   | 'lucknow-service';
 
 export interface SeoPageConfig {
@@ -14,6 +15,7 @@ export interface SeoPageConfig {
   eyebrow: string;
   intro: string;
   kind: SeoPageKind;
+  noindex?: boolean;
   changefreq: 'daily' | 'weekly' | 'monthly';
   priority: string;
   startingPrice?: string;
@@ -28,13 +30,13 @@ export interface SeoPageConfig {
 export const SEO_PAGES: SeoPageConfig[] = [
   {
     slug: '/',
-    title: 'Sidra Motion | Software, Website & Video Agency Lucknow',
+    title: 'Sidra Motion | Video Editing & Software Studio Lucknow',
     description:
-      'Sidra Motion (Lucknow) builds custom ERP & POS software, React websites, 4K commercial videos, and Digital Marketing & SEO. WhatsApp +91 6306348371.',
-    h1: 'We Turn Ideas Into Digital Experiences.',
-    eyebrow: 'PREMIER SOFTWARE COMPANY & VIDEO STUDIO IN LUCKNOW',
+      'Video editing for Reels, YouTube & ads plus custom software & websites in Lucknow. Real showreel & direct WhatsApp quote: +91 6306348371.',
+    h1: 'Video Editing Studio & Software Company in Lucknow',
+    eyebrow: 'VIDEO EDITING STUDIO & SOFTWARE ENGINEERING IN LUCKNOW',
     intro:
-      'Sidra Motion builds enterprise-grade software, high-conversion websites, and cinematic commercial video productions for ambitious businesses across Lucknow and globally.',
+      'Dedicated video editing and 4K commercial production alongside custom business software, POS billing, and React websites for clients in Lucknow and remotely.',
     kind: 'home',
     changefreq: 'daily',
     priority: '1.0',
@@ -58,42 +60,42 @@ export const SEO_PAGES: SeoPageConfig[] = [
     slug: '/website-development-company-lucknow',
     title: 'Website Development Company in Lucknow | Sidra Motion',
     description:
-      'Website Development Company in Lucknow building fast React & Next.js business sites starting ₹4,999 with 48-hour launch & local SEO. WhatsApp +91 6306348371.',
+      'Custom React & Next.js business websites in Lucknow with responsive layout, WhatsApp lead routing & local SEO setup. Message +91 6306348371.',
     h1: 'Website Development Company in Lucknow',
     eyebrow: 'SIDRA MOTION • SERVING LUCKNOW, UTTAR PRADESH & GLOBAL',
     intro:
-      'High-speed, mobile-first React & Next.js websites engineered in Lucknow with Core Web Vitals optimization, WhatsApp lead routing, and technical local SEO.',
+      'High-speed, mobile-first React & Next.js websites engineered in Lucknow with clean semantic HTML, WhatsApp lead routing, and technical local SEO.',
     kind: 'lucknow-service',
     changefreq: 'weekly',
     priority: '0.9',
-    startingPrice: '₹4,999 – ₹24,999',
-    deliveryTime: '48 Hours – 5 Days',
+    startingPrice: 'Custom Quote by Page Scope',
+    deliveryTime: 'Timeline Confirmed on Brief',
     highlights: [
-      'Lighthouse 95+ Core Web Vitals speed with pre-rendered SEO HTML',
+      'Pre-rendered SEO HTML with fast Core Web Vitals optimization',
       'Direct WhatsApp click-to-chat, call tracking, and lead brief routing',
-      'Custom React / TypeScript / Next.js architecture — zero bloated templates',
+      'Custom React / TypeScript / Next.js architecture — no bloated templates',
       'LocalBusiness & FAQ Schema markup plus Google Search Console setup',
-      'Free SSL, domain DNS configuration, and 1-year cloud hosting guidance',
+      'Free SSL, domain DNS configuration, and cloud hosting setup',
       'Responsive mobile-first layouts tested across Android, iOS & desktop',
     ],
     useCases: [
       'Clinics, Hospitals & Diagnostic Labs in Gomti Nagar, Hazratganj & Aliganj',
-      'Restaurants, Bakeries & Hotels seeking commission-free direct bookings',
+      'Restaurants, Bakeries & Hotels seeking commission-free direct inquiries',
       'Coaching Institutes, Schools & Ed-Tech Academies across Uttar Pradesh',
       'Builders, Real Estate Brokers, Law Chambers & Service Agencies',
     ],
     faqs: [
       {
-        q: 'How much does website development cost in Lucknow with Sidra Motion?',
-        a: 'Our Starter Basic Website starts at ₹4,999 (48-hour launch), Pro Custom 5-Page Website is ₹12,499, Fast-Track React Website is ₹14,999, and full Business Premium / E-commerce platforms start from ₹24,999.',
+        q: 'How is website development priced with Sidra Motion?',
+        a: 'Pricing depends on page count, custom features (forms, catalogs, multilingual support), and integrations. Message +91 6306348371 on WhatsApp with your requirements for a clear written quote.',
       },
       {
         q: 'Do you build custom-coded websites instead of slow WordPress themes?',
-        a: 'Yes. We engineer custom React, Next.js, and TypeScript websites with clean semantic HTML, instant hydration, and pre-rendered SEO metadata so your site outranks template competitors.',
+        a: 'Yes. We engineer custom React, Next.js, and TypeScript websites with clean semantic HTML and pre-rendered SEO metadata so pages load fast and remain easy to maintain.',
       },
       {
         q: 'Will my Lucknow business website appear on Google Search & Maps?',
-        a: 'Every build includes clean H1–H6 structure, canonical tags, XML sitemap, Schema.org LocalBusiness markup, and Google Business Profile link integration.',
+        a: 'Every build includes clean H1–H6 structure, canonical tags, XML sitemap, Schema.org LocalBusiness markup, and Google Search Console verification setup.',
       },
     ],
     ctaTab: 'web',
@@ -101,9 +103,9 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/website-designer-lucknow',
-    title: 'Website Designer & UI/UX Company Lucknow | Sidra Motion',
+    title: 'Website Designer in Lucknow | Custom UI/UX & Responsive',
     description:
-      'Experienced Website Designer & UI/UX Company in Lucknow for modern responsive business sites, landing pages, and brand portals. Call +91 6306348371.',
+      'Looking for a website designer in Lucknow? Mobile-ready business websites, landing pages & redesigns built with clean code. WhatsApp +91 6306348371.',
     h1: 'Website Designer in Lucknow',
     eyebrow: 'SIDRA MOTION • CUSTOM UI/UX & BRAND DESIGN LUCKNOW',
     intro:
@@ -111,8 +113,8 @@ export const SEO_PAGES: SeoPageConfig[] = [
     kind: 'lucknow-service',
     changefreq: 'weekly',
     priority: '0.9',
-    startingPrice: '₹4,999 / project',
-    deliveryTime: '48 Hours – 4 Days',
+    startingPrice: 'Custom Design & Build Quote',
+    deliveryTime: 'Timeline Confirmed on Brief',
     highlights: [
       'Bespoke brand-matched visual hierarchy, typography, and color systems',
       'Mobile-first thumb-friendly navigation with instant WhatsApp & call CTAs',
@@ -141,7 +143,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
     slug: '/software-company-lucknow',
     title: 'Software Company in Lucknow | Custom ERP & POS Software',
     description:
-      'Top Software Company in Lucknow building custom ERP, CRM, billing POS, clinic & Hajj/Umrah software. 50+ live demos ready. WhatsApp +91 6306348371.',
+      'Custom ERP, CRM, billing POS, clinic & Hajj/Umrah software in Lucknow with 57 interactive demos ready to test. WhatsApp +91 6306348371.',
     h1: 'Software Company in Lucknow',
     eyebrow: 'SIDRA MOTION • CUSTOM SOFTWARE ENGINEERING LUCKNOW',
     intro:
@@ -149,8 +151,8 @@ export const SEO_PAGES: SeoPageConfig[] = [
     kind: 'lucknow-service',
     changefreq: 'weekly',
     priority: '0.9',
-    startingPrice: '₹14,999 – ₹75,000+',
-    deliveryTime: '3 – 14 Days',
+    startingPrice: 'Custom Scope Quote',
+    deliveryTime: 'Timeline Confirmed by Module',
     highlights: [
       '57 interactive industry software prototypes ready for live walkthrough',
       'Offline-capable billing counters with automatic cloud synchronization',
@@ -166,7 +168,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
     faqs: [
       {
         q: 'Can I test a live demo before ordering custom software in Lucknow?',
-        a: 'Yes! Explore 50+ interactive industry demos right on our website or message +91 6306348371 on WhatsApp for a guided live screen-share demo.',
+        a: 'Yes! Explore 57 interactive industry demos right on our website or message +91 6306348371 on WhatsApp for a guided live walkthrough.',
       },
       {
         q: 'Does your software run without continuous internet?',
@@ -175,112 +177,6 @@ export const SEO_PAGES: SeoPageConfig[] = [
     ],
     ctaTab: 'demos',
     footerLabel: 'Software Company in Lucknow',
-  },
-  {
-    slug: '/seo-company-lucknow',
-    title: 'SEO Company in Lucknow | Local & Technical SEO Agency',
-    description:
-      'Results-driven SEO Company in Lucknow offering Technical SEO, On-Page SEO, Off-Page backlinks, Local Google Maps SEO, and Core Web Vitals optimization.',
-    h1: 'SEO Company in Lucknow',
-    eyebrow: 'SIDRA MOTION • 12-PHASE TECHNICAL & LOCAL SEO',
-    intro:
-      'Complete 12-phase SEO execution — Technical SEO, On-Page, Local Google Maps, Content & E-commerce SEO — built to move your business from Page 2 to top Google rankings and real leads.',
-    kind: 'lucknow-service',
-    changefreq: 'weekly',
-    priority: '0.9',
-    startingPrice: 'Custom Monthly & Project Plans',
-    deliveryTime: '7-Day Technical Fix + Monthly Growth',
-    highlights: [
-      'Full 160-point SEO Audit & Technical Repair (broken tags, soft-404s, sitemaps)',
-      'Google Business Profile (GBP) optimization for Lucknow Maps Pack rankings',
-      'High-intent local keyword landing pages with single-H1 & FAQ Schema',
-      'Core Web Vitals speed optimization and Search Console indexing tracking',
-    ],
-    useCases: [
-      'Local service businesses aiming for Top 3 in Lucknow Google Maps',
-      'Healthcare clinics, travel agencies, and coaching institutes',
-      'React/SPA websites suffering from poor crawlability or duplicate titles',
-    ],
-    faqs: [
-      {
-        q: 'Why is my website stuck on Page 2 (Position 15–20) in Google Search Console?',
-        a: 'Common culprits include client-side SPA pages with thin initial HTML, duplicate headings/content across city pages, soft-404 errors, slow mobile speed, and weak local citations—all of which our 12-phase SEO audit resolves.',
-      },
-      {
-        q: 'Do you optimize Google Business Profile (Google Maps) as well?',
-        a: 'Yes, Phase F of our checklist covers GBP primary/secondary categories, NAP consistency, UTM attribution, local citations, and verified review links.',
-      },
-    ],
-    ctaTab: 'digital-marketing',
-    footerLabel: 'SEO Company in Lucknow',
-  },
-  {
-    slug: '/seo-services-lucknow',
-    title: 'SEO Services in Lucknow | Audits & Google Maps Growth',
-    description:
-      'SEO Services in Lucknow covering Technical Audit, Keyword Research, On-Page, Local GBP & Link Building. Message on WhatsApp +91 6306348371.',
-    h1: 'SEO Services in Lucknow',
-    eyebrow: 'SIDRA MOTION • TRANSPARENT A–L SEO DELIVERABLES',
-    intro:
-      'Transparent, checklist-driven SEO services covering everything from technical audits and schema markup to local rank tracking and monthly Search Console reporting.',
-    kind: 'lucknow-service',
-    changefreq: 'weekly',
-    priority: '0.9',
-    startingPrice: 'Transparent Deliverable Pricing',
-    deliveryTime: 'Immediate Audit + Ongoing Execution',
-    highlights: [
-      '12 structured phases (A–L) covering 160 measurable SEO deliverables',
-      'On-page title, meta, H1–H6, internal link, and canonical cleanup',
-      'Rich Results Schema (LocalBusiness, FAQPage, Product, VideoObject)',
-      'Monthly GA4 & Search Console CTR, impressions, and position reports',
-    ],
-    useCases: [
-      'E-commerce catalogs needing Product Schema and category SEO',
-      'B2B software & SaaS companies targeting Pan-India & global search',
-      'Local Lucknow clinics, salons, hotels & real estate portals',
-    ],
-    faqs: [
-      {
-        q: 'Can I pick individual SEO services like Technical Audit or Local SEO only?',
-        a: 'Yes. On our Digital Marketing Complete Service page you can inspect all 160 deliverables and request any single phase or full monthly SEO retainer on WhatsApp.',
-      },
-    ],
-    ctaTab: 'digital-marketing',
-    footerLabel: 'SEO Services in Lucknow',
-  },
-  {
-    slug: '/custom-erp-software-lucknow',
-    title: 'Custom ERP Software Development in Lucknow | Sidra Motion',
-    description:
-      'Custom ERP Software Development in Lucknow for inventory, multi-branch billing, HR, accounting & GST compliance. Live demo on WhatsApp +91 6306348371.',
-    h1: 'Custom ERP Software Development in Lucknow',
-    eyebrow: 'SIDRA MOTION • BESPOKE ENTERPRISE ERP LUCKNOW',
-    intro:
-      'Unified ERP platforms connecting billing, multi-warehouse stock, staff permissions, vendor ledgers, and automated WhatsApp reporting in real time.',
-    kind: 'lucknow-service',
-    changefreq: 'weekly',
-    priority: '0.9',
-    startingPrice: '₹42,000 – ₹75,000+',
-    deliveryTime: '7 – 21 Days',
-    highlights: [
-      'Tailored strictly around your physical factory, retail, or office workflow',
-      'Role-based access control (Owner, Manager, Cashier, Storekeeper, Staff)',
-      'GST-ready sales/purchase registers, P&L dashboards, and audit logs',
-      'Direct WhatsApp notifications for invoices, low stock & daily summaries',
-    ],
-    useCases: [
-      'Flour & Oil Mills (Weighbridge Kanta integration & Farmer Grain Khata)',
-      'Multi-branch retail chains, wholesalers, and distributors',
-      'Hospitals, Polyclinics, Schools, and Travel Agencies',
-    ],
-    faqs: [
-      {
-        q: 'Why build a custom ERP instead of buying generic boxed software?',
-        a: 'Generic software forces your staff to adapt to rigid fields. Our custom ERP mirrors your exact Hindi/English terminology, pricing rules, approval flows, and WhatsApp alerts.',
-      },
-    ],
-    ctaTab: 'software',
-    footerLabel: 'Custom ERP Software Development in Lucknow',
   },
   {
     slug: '/crm-software-development-lucknow',
@@ -420,18 +316,18 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/clinic-management-software-lucknow',
-    title: 'Clinic Management Software Lucknow | ClinicMate OPD & Rx',
+    title: 'ClinicMate OPD & Clinic Software Lucknow | Sidra Motion',
     description:
-      'ClinicMate & Clinic Suite Pro in Lucknow from ₹14,999/year. 10-sec WhatsApp prescriptions, Reception Android app, Doctor & Pharmacy desktop + SEO.',
+      'ClinicMate OPD software in Lucknow with patient token queue, doctor desktop, pharmacy billing & WhatsApp Rx. Book live demo: +91 6306348371.',
     h1: 'Clinic Management Software in Lucknow',
     eyebrow: 'SIDRA MOTION • CLINIC SUITE PRO & CLINICMATE',
     intro:
-      'Complete OPD & clinic management suite with Receptionist Android App, Doctor Desktop with 22+ medicines & 18+ lab tests, 1-click WhatsApp prescriptions, and live Pharmacy billing.',
+      'Complete OPD & clinic management suite with Receptionist Android App, Doctor Desktop with medicine & lab test lists, WhatsApp prescriptions, and live Pharmacy billing.',
     kind: 'lucknow-service',
     changefreq: 'weekly',
     priority: '0.8',
-    startingPrice: '₹14,999 / 1 Year (4-in-1 Bundle)',
-    deliveryTime: '24 – 48 Hours Setup',
+    startingPrice: 'Custom Clinic Plan Quote',
+    deliveryTime: 'Timeline Confirmed on Demo',
     highlights: [
       'Reception Android App with loud 3-pulse Beep + Next Patient flashing warning',
       'Doctor Desktop with 22+ pre-loaded medicines, 18+ Jaanch tests & WhatsApp Rx',
@@ -454,18 +350,18 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/ecommerce-development-lucknow',
-    title: 'E-commerce Website Development Lucknow | Online Store',
+    title: 'E-commerce Website Development Lucknow | UPI & Store',
     description:
-      'E-commerce Website Development in Lucknow with Razorpay/UPI, COD, live inventory, and WhatsApp order alerts. Launch your online store with Sidra Motion.',
+      'Launch an online store in Lucknow with Razorpay/UPI checkout, COD, live stock & WhatsApp order alerts. Request store demo: +91 6306348371.',
     h1: 'E-commerce Website Development in Lucknow',
-    eyebrow: 'SIDRA MOTION • ZERO-COMMISSION ONLINE STORES',
+    eyebrow: 'SIDRA MOTION • ONLINE STORES & UPI CHECKOUT',
     intro:
-      'Zero-commission online storefronts for retail shops, boutiques, bakeries, and wholesalers in Lucknow with instant UPI, Razorpay checkout, and automated WhatsApp order alerts.',
+      'Custom online storefronts for retail shops, boutiques, bakeries, and wholesalers in Lucknow with instant UPI, Razorpay checkout, and automated WhatsApp order alerts.',
     kind: 'lucknow-service',
     changefreq: 'weekly',
     priority: '0.8',
-    startingPrice: '₹34,999 (Complete Storefront)',
-    deliveryTime: '5 – 10 Days',
+    startingPrice: 'Custom Store Quote',
+    deliveryTime: 'Timeline Confirmed on Scope',
     highlights: [
       'Up to 100+ products with size, flavor, color & weight variants',
       'Razorpay, PhonePe/UPI, Cards, Net Banking & Cash on Delivery (COD)',
@@ -568,75 +464,83 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/video-production-lucknow',
-    title: 'Video Production Company in Lucknow | Sidra Motion',
+    title: 'Video Production House in Lucknow | Ads & 4K Films',
     description:
-      'Top video production company in Lucknow for 4K corporate films, brand commercials, reels & product shoots. 24–72 hr post-production. Call +91 6306348371.',
+      '4K commercial video shoots, brand films, reels & corporate video production in Lucknow. Direct team shoot & post-production quote: +91 6306348371.',
     h1: 'Video Production House in Lucknow',
     eyebrow: 'SIDRA MOTION • 4K COMMERCIAL VIDEO PRODUCTION LUCKNOW',
     intro:
-      'End-to-end 4K corporate film production, promotional brand commercials, real estate walkthroughs, and viral social media video production in Lucknow by Sidra Motion.',
+      'End-to-end 4K corporate film production, promotional brand commercials, walkthrough shoots, and social media video production in Lucknow by Sidra Motion.',
     kind: 'lucknow-service',
     changefreq: 'weekly',
     priority: '0.9',
-    startingPrice: '₹499 – ₹2,499/min (Rate Card)',
-    deliveryTime: '24 – 72 Hours Post-Shoot',
+    startingPrice: 'Custom Shoot & Edit Quote',
+    deliveryTime: 'Turnaround Confirmed on Brief',
     highlights: [
-      'On-location 4K cinematography in Lucknow & Pan-India with Syed Shuja',
-      'DaVinci Resolve film color grading (Log-C, S-Log3, C-Log to Rec.709)',
-      '3D motion graphics, kinetic typography, VFX & broadcast audio mastering',
-      'High-retention Reels, Shorts, YouTube documentaries & corporate films',
+      'On-location shooting in Lucknow with our production team (Syed Shuja & crew)',
+      'DaVinci Resolve color grading (Log-C, S-Log3, C-Log to Rec.709)',
+      'Motion graphics, titles & audio mixing in Premiere Pro and After Effects',
+      'Vertical Reels, YouTube edits, corporate explainers & brand films',
     ],
     useCases: [
-      'Showroom, Restaurant, Hotel & Real Estate 4K launch films in Lucknow',
+      'Showroom, Restaurant, Hotel & Business launch films in Lucknow',
       'Founder personal branding Reels & multi-cam podcasts',
-      'Apparel, D2C & FMCG product ad campaigns',
+      'Product showcase shoots & promotional social video ads',
     ],
     faqs: [
       {
-        q: 'Do you handle both shooting in Lucknow and remote video editing?',
-        a: 'Yes! Our crew shoots on-location in Lucknow and nearby cities, and we also edit raw 4K footage sent via Google Drive/Frame.io for clients globally.',
+        q: 'Do you handle both on-location shoots in Lucknow and remote video editing?',
+        a: 'Yes. Our crew shoots on-location in Lucknow and nearby cities, and we also edit raw footage shared via Google Drive or WeTransfer for remote clients.',
+      },
+      {
+        q: 'How do I get pricing for a commercial shoot or brand video?',
+        a: 'Share your shoot hours, location, and deliverable format on WhatsApp (+91 6306348371) to receive an itemized production quote.',
       },
     ],
     ctaTab: 'creative',
     footerLabel: 'Video Production House in Lucknow',
   },
   {
-    slug: '/video-editing-services-lucknow',
-    title: 'Best Video Editing Company in Lucknow | Sidra Motion',
+    slug: '/video-editing-agency-lucknow',
+    title: 'Video Editing Agency & Company in Lucknow | Sidra Motion',
     description:
-      'Best video editing company in Lucknow for 4K Reels, YouTube, corporate films & color grading. 24–48 hr delivery from ₹499. Call/WhatsApp +91 6306348371.',
-    h1: 'Best Video Editing Company & Services in Lucknow',
-    eyebrow: 'SIDRA MOTION • HIGH-RETENTION POST-PRODUCTION LUCKNOW',
+      'Looking for a video editing company in Lucknow? Reels, YouTube edits, color grading & motion graphics. Watch showreel & WhatsApp +91 6306348371.',
+    h1: 'Video Editing Agency & Services in Lucknow',
+    eyebrow: 'SIDRA MOTION • VIDEO EDITING & POST-PRODUCTION LUCKNOW',
     intro:
-      'Fast, studio-grade video editing, DaVinci color grading, sound design, and motion graphics services in Lucknow for brands, creators, and businesses.',
-    kind: 'lucknow-service',
+      'Focused post-production studio in Lucknow led by Anwar Haider & Ali Mazhar—editing Instagram Reels, YouTube videos, podcasts, and brand ads with DaVinci Resolve, Premiere Pro & After Effects.',
+    kind: 'video-editing',
     changefreq: 'weekly',
-    priority: '0.9',
-    startingPrice: '₹499/video · ₹799/reel',
-    deliveryTime: '24 – 48 Hours',
+    priority: '0.95',
+    startingPrice: 'Custom Quote by Project / Reel Batch',
+    deliveryTime: 'Confirmed Before Edit Starts',
     highlights: [
-      'Instagram Reels & YouTube Shorts with Frame-1 hooks & kinetic subtitles',
-      'Long-form YouTube retention editing with 2.5D parallax & micro-SFX',
-      'Cinematic DaVinci Resolve color grading & de-reverb vocal cleanup',
-      '2D/3D Motion Graphics, logo reveals & high-CTR YouTube thumbnails (₹299)',
+      'Instagram Reels & YouTube Shorts (9:16 cuts, kinetic subtitles & SFX)',
+      'YouTube long-form edits, talking-head cuts & multi-cam podcasts',
+      'DaVinci Resolve color correction & broadcast loudness cleanup',
+      'Motion graphics, logo reveals, lower thirds & custom thumbnails',
     ],
     useCases: [
       'YouTube creators, educators & podcast channels',
-      'Instagram Reels campaigns for boutiques, salons, doctors & restaurants',
-      'Wedding highlight films, corporate event recaps & ad creatives',
+      'Local brands, clinics, boutiques, restaurants & businesses running Reels',
+      'Agencies & creators sending raw clips via Google Drive or WeTransfer',
     ],
     faqs: [
       {
-        q: 'What are your base video editing rates?',
-        a: 'Basic Video Editing starts at ₹499/video, Instagram Reels/Shorts with retention captions at ₹799/reel, Motion Graphics at ₹1,499/scene, and Premium Editing & VFX at ₹2,499/min.',
+        q: 'What video editing formats and workflows do you work with?',
+        a: 'We edit Premiere Pro, After Effects, and DaVinci Resolve projects across 9:16 Reels/Shorts, 16:9 YouTube masters, and Log camera profiles (Sony S-Log, Canon C-Log, ProRes, and mobile clips).',
       },
       {
-        q: 'Why choose Sidra Motion as your video editing agency near you in Lucknow?',
-        a: 'We deliver broadcast-grade Premiere Pro, After Effects, and DaVinci Resolve edits within 24–48 hours, serving brands and creators across Lucknow and remotely worldwide.',
+        q: 'How can I see real samples before booking an edit?',
+        a: 'You can play our studio showreel right on this page or message +91 6306348371 on WhatsApp to request sample edits matching your niche.',
+      },
+      {
+        q: 'How do I send raw footage and get pricing?',
+        a: 'Share your Google Drive, WeTransfer, or Frame.io link along with video length and edit style on WhatsApp (+91 6306348371) for an exact quote and turnaround schedule.',
       },
     ],
     ctaTab: 'creative',
-    footerLabel: 'Video Editing Services in Lucknow',
+    footerLabel: 'Video Editing Agency in Lucknow',
   },
   {
     slug: '/kot-pos-spot-billing-software',
@@ -711,13 +615,14 @@ export const SEO_PAGES: SeoPageConfig[] = [
     title: 'Sidra Motion — Commercial Graphic Ad Posters Gallery',
     description:
       "Explore Sidra Motion's commercial graphic design and social media ad poster gallery for businesses in Lucknow and worldwide.",
-    h1: 'Sidra Motion Ad Posters (100% Real Graphic Design)',
+    h1: 'Sidra Motion Ad Posters',
     eyebrow: 'PROFESSIONAL GRAPHIC DESIGN SUITE',
     intro:
-      'Built strictly with clean typography, crisp pricing cards, and zero AI clutter. Ready for Instagram, Facebook, and WhatsApp Status.',
+      'Graphic ad posters and rate cards ready for Instagram, Facebook, and WhatsApp Status.',
     kind: 'posters',
+    noindex: true,
     changefreq: 'monthly',
-    priority: '0.7',
+    priority: '0.3',
     footerLabel: 'Graphic Ad Posters',
   },
 ];

@@ -9,51 +9,66 @@
       "**/node_modules/**"
     ],
     "redirects": [
-      {
-        "source": "/posters.html",
-        "destination": "/posters",
-        "type": 301
-      },
-      {
-        "source": "/hajj-umrah-tours.html",
-        "destination": "/hajj-umrah-software",
-        "type": 301
-      },
-      {
-        "source": "/video-editing-agency-lucknow",
-        "destination": "/video-editing-services-lucknow",
-        "type": 301
-      },
-      {
-        "source": "/articles/clinicmate-digital-opd-software.html",
-        "destination": "/clinic-management-software-lucknow",
-        "type": 301
-      },
-      {
-        "source": "/articles/clinicmate-digital-opd-software",
-        "destination": "/clinic-management-software-lucknow",
-        "type": 301
-      },
-      {
-        "source": "/ecommerce-website-development",
-        "destination": "/ecommerce-development-lucknow",
-        "type": 301
-      },
-      {
-        "source": "/software-developer-lucknow",
-        "destination": "/software-company-lucknow",
-        "type": 301
-      },
-      {
-        "source": "/website-designer-near-me",
-        "destination": "/website-designer-lucknow",
-        "type": 301
-      },
-      {
-        "source": "/photography-video-studio-software-lucknow-barabanki",
-        "destination": "/software-company-lucknow",
-        "type": 301
-      }
+      { "source": "/posters.html", "destination": "/posters", "type": 301 },
+      { "source": "/hajj-umrah-tours.html", "destination": "/hajj-umrah-software", "type": 301 },
+      { "source": "/hajj-umrah-tour-agency-software-lucknow-barabanki", "destination": "/hajj-umrah-software", "type": 301 },
+      { "source": "/articles/hajj-umrah-travel-agency-erp.html", "destination": "/hajj-umrah-software", "type": 301 },
+
+      { "source": "/video-editing-services-lucknow", "destination": "/video-editing-agency-lucknow", "type": 301 },
+      { "source": "/video-editing-agency-lucknow.html", "destination": "/video-editing-agency-lucknow", "type": 301 },
+
+      { "source": "/articles/clinicmate-digital-opd-software.html", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/articles/clinicmate-digital-opd-software", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/clinic-management-software", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/clinic-management-software.html", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/pharmacy-medical-store-software-lucknow-barabanki", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/homeopathy-clinic-software-lucknow-barabanki", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/hospital-nursing-home-software-lucknow-barabanki", "destination": "/clinic-management-software-lucknow", "type": 301 },
+      { "source": "/optometry-optical-shop-software-lucknow-barabanki", "destination": "/clinic-management-software-lucknow", "type": 301 },
+
+      { "source": "/ecommerce-website-development", "destination": "/ecommerce-development-lucknow", "type": 301 },
+
+      { "source": "/website-designer-lucknow.html", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-near-me", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-barabanki", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-barabanki.html", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-kanpur", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-delhi", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-sitapur", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-tamilnadu", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-maharashtra", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-designer-maharashtra.html", "destination": "/website-designer-lucknow", "type": 301 },
+      { "source": "/website-developer-barabanki", "destination": "/website-development-company-lucknow", "type": 301 },
+
+      { "source": "/custom-erp-software-lucknow", "destination": "/erp-software-development-company-lucknow", "type": 301 },
+      { "source": "/custom-erp-software", "destination": "/erp-software-development-company-lucknow", "type": 301 },
+      { "source": "/custom-erp-software.html", "destination": "/erp-software-development-company-lucknow", "type": 301 },
+
+      { "source": "/seo-company-lucknow", "destination": "/digital-marketing", "type": 301 },
+      { "source": "/seo-services-lucknow", "destination": "/digital-marketing", "type": 301 },
+      { "source": "/digital-marketing-ad-agency-software-lucknow-barabanki", "destination": "/digital-marketing", "type": 301 },
+
+      { "source": "/restaurant-pos-software", "destination": "/kot-pos-spot-billing-software", "type": 301 },
+      { "source": "/restaurant-pos-software.html", "destination": "/kot-pos-spot-billing-software", "type": 301 },
+      { "source": "/cloud-kitchen-food-delivery-software-lucknow-barabanki", "destination": "/kot-pos-spot-billing-software", "type": 301 },
+      { "source": "/retail-pos-billing-software", "destination": "/pos-billing-software-lucknow", "type": 301 },
+
+      { "source": "/mobile-app-development-company", "destination": "/mobile-app-development-lucknow", "type": 301 },
+      { "source": "/online-lms-course-selling-software-lucknow-barabanki", "destination": "/video-drm-software-lucknow", "type": 301 },
+      { "source": "/real-estate-agency-property-dealer-software-lucknow-barabanki", "destination": "/real-estate-software-lucknow", "type": 301 },
+
+      { "source": "/seller-suite-pro", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/articles/securto-mobile-retail-finance-lock.html", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/mobile-retail-emi-finance-lock-software-lucknow-barabanki", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/software-developer-lucknow", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/software-designer-lucknow", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/software-developer-barabanki", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/software-developer-near-me", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/photography-video-studio-software-lucknow-barabanki", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/india-cities-software-directory", "destination": "/software-company-lucknow", "type": 301 },
+      { "source": "/india-cities-software-directory.html", "destination": "/software-company-lucknow", "type": 301 },
+
+      { "source": "/:slug*-software-lucknow-barabanki", "destination": "/software-company-lucknow", "type": 301 }
     ],
     "headers": [
       {
