@@ -12,10 +12,78 @@ import {
 } from 'lucide-react';
 import dmRaw from '../data/dmCategories.json';
 import { SEO_CHECKLIST_PHASES } from '../data/seoChecklist';
-import { SeoPageConfig } from '../data/seoPages';
+import { SeoPageConfig, SEO_PAGE_MAP, getViewForSeoPage } from '../data/seoPages';
 import { CONTACT, buildWhatsAppUrl } from '../data/siteConfig';
 import { VIDEO_PIPELINE } from '../data/studioData';
 import { ActiveView } from '../components/Navbar';
+
+const RelatedServicesSection: React.FC<{
+  page?: SeoPageConfig;
+  onNavigateView?: (view: ActiveView, url?: string) => void;
+}> = ({ page, onNavigateView }) => {
+  const slugs = page?.relatedSlugs;
+  if (!slugs || slugs.length === 0) return null;
+  const items = slugs
+    .map((s) => SEO_PAGE_MAP.get(s))
+    .filter((p): p is SeoPageConfig => Boolean(p));
+  if (items.length === 0) return null;
+
+  return (
+    <div className="rounded-3xl glass-panel p-6 sm:p-7 space-y-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400">
+            Explore Related Solutions
+          </span>
+          <h2 className="font-display text-lg sm:text-xl font-black text-white">
+            Connected Services by Sidra Motion Lucknow
+          </h2>
+        </div>
+        <span className="text-xs text-gray-400">Direct In-House Studio &amp; Engineering Team</span>
+      </div>
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {items.map((rel) => (
+          <a
+            key={rel.slug}
+            href={rel.slug}
+            onClick={(e) => {
+              if (!onNavigateView) return;
+              e.preventDefault();
+              onNavigateView(getViewForSeoPage(rel), rel.slug);
+            }}
+            className="rounded-2xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/10 hover:border-amber-400/40 p-4 flex flex-col justify-between gap-2 transition-colors"
+          >
+            <div className="space-y-1">
+              <div className="text-sm font-extrabold text-white">{rel.footerLabel}</div>
+              <p className="text-xs text-gray-400 line-clamp-2">{rel.description}</p>
+            </div>
+            <span className="inline-flex items-center gap-1 text-xs font-bold text-amber-400">
+              View Details <ArrowRight className="w-3.5 h-3.5" />
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+const RouteFaqsGrid: React.FC<{ page?: SeoPageConfig; heading: string }> = ({ page, heading }) => {
+  const faqs = page?.faqs;
+  if (!faqs || faqs.length === 0) return null;
+  return (
+    <div className="space-y-4">
+      <h2 className="font-display text-2xl font-black text-white text-center">{heading}</h2>
+      <div className={`grid gap-4 ${faqs.length >= 3 ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
+        {faqs.map((faq) => (
+          <div key={faq.q} className="rounded-2xl glass-panel p-5 space-y-2">
+            <h3 className="text-sm font-bold text-white">{faq.q}</h3>
+            <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
 
 interface DmCategory {
   id: string;
@@ -88,7 +156,11 @@ const DM_META: Record<string, { num: string; label: string; summary: string }> =
   },
 };
 
-export const HajUmrahPage: React.FC<{ onOpenQuote: (subject?: string) => void }> = ({ onOpenQuote }) => {
+export const HajUmrahPage: React.FC<{
+  page?: SeoPageConfig;
+  onNavigateView?: (view: ActiveView, url?: string) => void;
+  onOpenQuote: (subject?: string) => void;
+}> = ({ page, onNavigateView, onOpenQuote }) => {
   const bundleMsg =
     'Assalamu Alaikum Sidra Motion, I want the ₹14,999/year Haj & Umrah Software + Website + Mobile App bundle.';
   const gallery = [
@@ -280,12 +352,19 @@ export const HajUmrahPage: React.FC<{ onOpenQuote: (subject?: string) => void }>
             </a>
           </div>
         </div>
+
+        <RouteFaqsGrid page={page} heading="Frequently Asked Questions — Hajj &amp; Umrah Software" />
+        <RelatedServicesSection page={page} onNavigateView={onNavigateView} />
       </div>
     </div>
   );
 };
 
-export const ClinicSuitePage: React.FC<{ onOpenQuote: (subject?: string) => void }> = ({ onOpenQuote }) => {
+export const ClinicSuitePage: React.FC<{
+  page?: SeoPageConfig;
+  onNavigateView?: (view: ActiveView, url?: string) => void;
+  onOpenQuote: (subject?: string) => void;
+}> = ({ page, onNavigateView, onOpenQuote }) => {
   const bundleMsg =
     'Assalamu Alaikum Sidra Motion, I want the ₹14,999/year Clinic Suite Pro (Doctor Website + Reception Android + Doctor Desktop + Pharmacy Desktop + 3 Months SEO + Free Email) bundle.';
 
@@ -294,14 +373,14 @@ export const ClinicSuitePage: React.FC<{ onOpenQuote: (subject?: string) => void
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full glass-panel-gold text-xs font-bold text-amber-300">
-            Clinic Suite Pro by Sidra Motion — 4-in-1 Healthcare Bundle
+            Clinic Management Software in Lucknow — Clinic Suite Pro &amp; ClinicMate OPD
           </span>
           <h1 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight">
-            Clinic Suite Pro: Doctor Website,{' '}
-            <span className="text-gradient-cyan">Reception Android, Doctor &amp; Pharmacy Desktop</span>
+            Clinic Management Software Lucknow:{' '}
+            <span className="text-gradient-cyan">ClinicMate OPD, Reception App &amp; Pharmacy</span>
           </h1>
           <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
-            Built specifically for clinics, polyclinics, and family physicians. Connect your Doctor Public Website, Receptionist Android App, Doctor Prescription Desktop, and Pharmacy Billing Desktop in one seamless real-time system — with 3 Months FREE SEO and 1 Year FREE Professional Email.
+            Built specifically for clinics, polyclinics, and family physicians in Lucknow and across India. Connect your Doctor Public Website, Receptionist Android App, Doctor Prescription Desktop, and Pharmacy Billing Desktop in one seamless real-time system — with 3 Months FREE SEO and 1 Year FREE Professional Email.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <a
@@ -444,12 +523,19 @@ export const ClinicSuitePage: React.FC<{ onOpenQuote: (subject?: string) => void
             </div>
           ))}
         </div>
+
+        <RouteFaqsGrid page={page} heading="Frequently Asked Questions — Clinic Management Software Lucknow" />
+        <RelatedServicesSection page={page} onNavigateView={onNavigateView} />
       </div>
     </div>
   );
 };
 
-export const DigitalMarketingPage: React.FC<{ onOpenQuote: (subject?: string) => void }> = ({ onOpenQuote }) => {
+export const DigitalMarketingPage: React.FC<{
+  page?: SeoPageConfig;
+  onNavigateView?: (view: ActiveView, url?: string) => void;
+  onOpenQuote: (subject?: string) => void;
+}> = ({ page, onNavigateView, onOpenQuote }) => {
   const [filterTab, setFilterTab] = useState<'all' | 'dm' | 'seo'>('all');
   const [query, setQuery] = useState('');
 
@@ -485,16 +571,16 @@ export const DigitalMarketingPage: React.FC<{ onOpenQuote: (subject?: string) =>
         {/* Hero — FIXED: always opacity:1 on desktop and mobile */}
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full glass-panel-gold text-xs font-bold text-amber-300">
-            Digital Marketing – Complete Service &amp; SEO
+            Digital Marketing &amp; SEO Company in Lucknow
           </span>
           <h1 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight">
-            <span className="text-gradient-gold">Digital Marketing Complete Service</span>{' '}
+            <span className="text-gradient-gold">Digital Marketing &amp; SEO Company in Lucknow</span>{' '}
             <span className="block text-white text-xl sm:text-2xl font-extrabold mt-2">
-              Full-Funnel Growth, Paid Ads, Content &amp; Complete SEO Execution
+              Complete 12-Phase SEO Checklist, Local GMB Ranking &amp; Paid Growth
             </span>
           </h1>
           <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
-            Every digital marketing discipline and our complete 12-phase SEO work checklist in one place. Browse any category or individual service below and connect directly on WhatsApp for instant execution.
+            Sidra Motion is a full-stack SEO company &amp; digital marketing agency in Lucknow covering On-Page, Technical &amp; Local Google Business Profile SEO, Google Ads, Meta Ads, and content growth. Browse 76 services and our 160-step SEO checklist below.
           </p>
           <div className="flex flex-wrap justify-center gap-2 text-xs font-bold">
             <span className="px-3 py-1 rounded-full glass-panel text-amber-300">12 Core Categories (76 Services)</span>
@@ -660,6 +746,9 @@ export const DigitalMarketingPage: React.FC<{ onOpenQuote: (subject?: string) =>
             </div>
           </div>
         )}
+
+        <RouteFaqsGrid page={page} heading="Frequently Asked Questions — SEO &amp; Digital Marketing in Lucknow" />
+        <RelatedServicesSection page={page} onNavigateView={onNavigateView} />
       </div>
     </div>
   );
@@ -667,41 +756,71 @@ export const DigitalMarketingPage: React.FC<{ onOpenQuote: (subject?: string) =>
 
 export const VideoDrmPage: React.FC<{
   page: SeoPageConfig;
+  onNavigateView?: (view: ActiveView, url?: string) => void;
   onOpenQuote: (subject?: string) => void;
-}> = ({ page, onOpenQuote }) => {
-  const features = [
-    {
-      title: 'AES-256 & Multi-DRM Encryption',
-      desc: 'Videos are encrypted before delivery so students cannot download, extract, or share raw MP4 files.',
-    },
-    {
-      title: 'Offline Encrypted Video Classes',
-      desc: 'Distribute encrypted lectures via Pendrive, SD Card, or offline Android/Windows app for low-internet areas.',
-    },
-    {
-      title: 'Screen Recording & Screenshot Block',
-      desc: 'OS-level protection (FLAG_SECURE on Android & display affinity on Windows) blocks screen capture tools.',
-    },
-    {
-      title: '1-Device Binding & License Lock',
-      desc: 'Each student activation key locks to one mobile or PC hardware ID to stop account sharing.',
-    },
-    {
-      title: 'Dynamic Student Watermark',
-      desc: 'Displays student name, phone number, and timestamp floating over the video to deter camera recording.',
-    },
-    {
-      title: 'Complete Coaching LMS & Expiry Control',
-      desc: 'Manage batches, course validity dates, PDF notes, tests, and WhatsApp fee reminders from one dashboard.',
-    },
-  ];
+}> = ({ page, onNavigateView, onOpenQuote }) => {
+  const isOfflineRoute = page.slug === '/offline-encrypted-video-classes-lucknow';
+
+  const features = isOfflineRoute
+    ? [
+        {
+          title: 'Pendrive & SD-Card MP4 Encryption',
+          desc: 'Convert standard MP4 lectures into encrypted packages playable from pendrives, memory cards, or local storage with zero internet required.',
+        },
+        {
+          title: '1-Device USB & Hardware Binding',
+          desc: 'Lock every student activation license key to a single Windows PC or Android smartphone motherboard ID to eliminate piracy sharing.',
+        },
+        {
+          title: 'Offline Expiry Date & Batch Control',
+          desc: 'Set course validity timers (30/90/365 days) that enforce expiration cleanly even when student laptops remain disconnected.',
+        },
+        {
+          title: 'OBS & Screen-Recorder Blackout',
+          desc: 'Blocks OBS, Bandicam, Xbox Game Bar, Android recorders, and HDMI capture screenshots with hardware display affinity.',
+        },
+        {
+          title: 'Floating Student Phone Watermark',
+          desc: 'Overlays enrolled student mobile numbers and batch IDs across offline video frames to trace phone camera leaks.',
+        },
+        {
+          title: 'Coaching Center White-Label Branding',
+          desc: 'Launch under your own Lucknow institute logo, custom activation portal, and bulk license generator in 3–5 days.',
+        },
+      ]
+    : [
+        {
+          title: 'Multi-DRM (Widevine & FairPlay) + AES-256',
+          desc: 'Protect online streaming courses across Android, iOS, and Web browsers so browser extensions and downloaders cannot grab videos.',
+        },
+        {
+          title: 'Online Coaching LMS & Batch Portal',
+          desc: 'Complete branded coaching institute app & web portal with chapter organization, PDF notes, MCQ tests, and automated batch enrolment.',
+        },
+        {
+          title: 'Screen Recording & Screenshot Block',
+          desc: 'OS-level protection (FLAG_SECURE on Android & display affinity on Windows) blacks out screen capture tools immediately.',
+        },
+        {
+          title: '1-Device Login & Concurrent Stream Lock',
+          desc: 'Prevent student ID sharing by restricting active playback to 1 registered device at a time.',
+        },
+        {
+          title: 'Dynamic Student Watermark',
+          desc: 'Displays student name, phone number, and timestamp floating over the stream to deter mobile camera recording.',
+        },
+        {
+          title: 'Affordable Lucknow Studio Pricing',
+          desc: 'Zero steep per-GB CDN DRM markups—transparent flat packages from ₹14,999 with direct Lucknow & Pan-India support.',
+        },
+      ];
 
   const packages = [
     {
       name: 'Offline Encrypted Player',
       sub: 'Pendrive / Offline App Video Protection',
       price: '₹14,999',
-      popular: false,
+      popular: isOfflineRoute,
       bullets: [
         'AES-256 Video Encryption Tool for Teachers',
         'Windows / Android Offline Secure Player',
@@ -714,7 +833,7 @@ export const VideoDrmPage: React.FC<{
       name: 'Coaching LMS + Video DRM',
       sub: 'Online + Offline Encrypted Classes Suite',
       price: '₹29,999',
-      popular: true,
+      popular: !isOfflineRoute,
       bullets: [
         'Branded Coaching Website & Student Portal',
         'Online HLS / DRM Streaming + Offline Mode',
@@ -738,20 +857,15 @@ export const VideoDrmPage: React.FC<{
     },
   ];
 
-  const faqs = [
-    {
-      q: 'Can students download or screen-record our encrypted video classes?',
-      a: 'No. Videos stay encrypted on disk and play only inside your authorized player with screen-recording blocking, device binding, and dynamic student watermarks.',
-    },
-    {
-      q: 'Does offline encrypted video software work without internet?',
-      a: 'Yes. Students only need a one-time license key activation; after that, encrypted lectures play smoothly offline from pendrive or local app storage.',
-    },
-    {
-      q: 'How fast can Sidra Motion launch our Video DRM or LMS in Lucknow?',
-      a: 'Our ready Offline Encrypted Player launches in 3–5 days, and a full branded Coaching LMS with DRM protection goes live in 7–10 days.',
-    },
-  ];
+  const faqs =
+    page.faqs && page.faqs.length > 0
+      ? page.faqs
+      : [
+          {
+            q: 'Can students download or screen-record our encrypted video classes?',
+            a: 'No. Videos stay encrypted and play only inside your authorized player with screen-recording blocking, device binding, and dynamic student watermarks.',
+          },
+        ];
 
   return (
     <div className="py-12 sm:py-16 space-y-14">
@@ -838,7 +952,11 @@ export const VideoDrmPage: React.FC<{
         </div>
 
         <div className="max-w-3xl mx-auto space-y-3">
-          <h2 className="font-display text-2xl font-black text-white text-center mb-4">Video DRM &amp; Offline LMS FAQs</h2>
+          <h2 className="font-display text-2xl font-black text-white text-center mb-4">
+            {isOfflineRoute
+              ? 'Offline Encrypted Video & Pendrive Classes FAQs'
+              : 'Video DRM Software & Coaching LMS FAQs'}
+          </h2>
           {faqs.map((f) => (
             <div key={f.q} className="rounded-2xl glass-panel p-5 space-y-1.5">
               <h3 className="text-sm font-bold text-white">{f.q}</h3>
@@ -846,6 +964,8 @@ export const VideoDrmPage: React.FC<{
             </div>
           ))}
         </div>
+
+        <RelatedServicesSection page={page} onNavigateView={onNavigateView} />
       </div>
     </div>
   );
@@ -1106,21 +1226,18 @@ export const LucknowSeoPage: React.FC<{
         </div>
 
         {/* Route-Specific FAQs */}
-        {page.faqs && page.faqs.length > 0 && (
-          <div className="space-y-4">
-            <h2 className="font-display text-2xl font-black text-white text-center">
-              Frequently Asked Questions — {page.h1}
-            </h2>
-            <div className="grid md:grid-cols-2 gap-4">
-              {page.faqs.map((faq) => (
-                <div key={faq.q} className="rounded-2xl glass-panel p-5 space-y-2">
-                  <h3 className="text-sm font-bold text-white">{faq.q}</h3>
-                  <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">{faq.a}</p>
-                </div>
-              ))}
-            </div>
+        <RouteFaqsGrid page={page} heading={`Frequently Asked Questions — ${page.h1}`} />
+
+        {/* Service Coverage & Local Trust Strip */}
+        <div className="rounded-2xl bg-white/[0.02] border border-white/10 p-5 text-xs sm:text-sm text-gray-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>
+            <span className="font-bold text-amber-300">Service Coverage:</span>{' '}
+            Gomti Nagar, Hazratganj, Aliganj, Indira Nagar, Alambagh, Charbagh &amp; Barabanki (Lucknow, UP) — plus Pan-India &amp; global remote execution.
           </div>
-        )}
+          <span className="font-mono text-xs text-emerald-400 shrink-0">Direct Studio: {CONTACT.primaryPhoneDisplay}</span>
+        </div>
+
+        <RelatedServicesSection page={page} onNavigateView={onNavigateView} />
       </div>
     </div>
   );
@@ -1128,8 +1245,9 @@ export const LucknowSeoPage: React.FC<{
 
 export const VideoEditingAgencyPage: React.FC<{
   page: SeoPageConfig;
+  onNavigateView?: (view: ActiveView, url?: string) => void;
   onOpenQuote: (subject?: string) => void;
-}> = ({ page, onOpenQuote }) => {
+}> = ({ page, onNavigateView, onOpenQuote }) => {
   const editingServices = [
     {
       name: 'Instagram Reels & YouTube Shorts',
@@ -1294,21 +1412,9 @@ export const VideoEditingAgencyPage: React.FC<{
         </div>
 
         {/* Route FAQs */}
-        {page.faqs && page.faqs.length > 0 && (
-          <div className="space-y-4">
-            <h2 className="font-display text-2xl font-black text-white text-center">
-              Frequently Asked Questions — Video Editing in Lucknow
-            </h2>
-            <div className="grid md:grid-cols-3 gap-4">
-              {page.faqs.map((faq) => (
-                <div key={faq.q} className="rounded-2xl glass-panel p-5 space-y-2">
-                  <h3 className="text-sm font-bold text-white">{faq.q}</h3>
-                  <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">{faq.a}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+        <RouteFaqsGrid page={page} heading="Frequently Asked Questions — Video Editing in Lucknow" />
+
+        <RelatedServicesSection page={page} onNavigateView={onNavigateView} />
       </div>
     </div>
   );

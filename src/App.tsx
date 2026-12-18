@@ -261,24 +261,41 @@ export function App({ initialPath = '/', initialHash = '' }: { initialPath?: str
         )}
 
         {activeView === 'hajj' && (
-          <HajUmrahPage onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })} />
+          <HajUmrahPage
+            page={activeSeoPage}
+            onNavigateView={handleNavigateView}
+            onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })}
+          />
         )}
 
         {activeView === 'clinic' && (
-          <ClinicSuitePage onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })} />
+          <ClinicSuitePage
+            page={activeSeoPage}
+            onNavigateView={handleNavigateView}
+            onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })}
+          />
         )}
 
         {activeView === 'digital-marketing' && (
-          <DigitalMarketingPage onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })} />
+          <DigitalMarketingPage
+            page={activeSeoPage}
+            onNavigateView={handleNavigateView}
+            onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })}
+          />
         )}
 
         {activeView === 'video-drm' && activeSeoPage && (
-          <VideoDrmPage page={activeSeoPage} onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })} />
+          <VideoDrmPage
+            page={activeSeoPage}
+            onNavigateView={handleNavigateView}
+            onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })}
+          />
         )}
 
         {activeView === 'video-editing' && activeSeoPage && (
           <VideoEditingAgencyPage
             page={activeSeoPage}
+            onNavigateView={handleNavigateView}
             onOpenQuote={(subj) => setQuoteModal({ open: true, subject: subj })}
           />
         )}

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Phone, MessageCircle, FolderOpen, Sparkles, MapPin, Mail, ArrowUpRight } from 'lucide-react';
 import { CONTACT, buildWhatsAppUrl } from '../data/siteConfig';
-import { SEO_PAGES } from '../data/seoPages';
+import { SEO_PAGES, getViewForSeoPage } from '../data/seoPages';
 import { ActiveView } from './Navbar';
 
 interface FooterProps {
@@ -11,19 +11,17 @@ interface FooterProps {
 
 const STUDIO_DISCIPLINES: Array<{ label: string; view: ActiveView; url: string }> = [
   { label: 'Home', view: 'home', url: '/' },
+  { label: 'Video Editing Agency', view: 'video-editing', url: '/video-editing-agency-lucknow' },
+  { label: '4K Video Production', view: 'lucknow-seo', url: '/video-production-lucknow' },
+  { label: 'Website Development', view: 'lucknow-seo', url: '/website-development-company-lucknow' },
+  { label: 'E-commerce Stores', view: 'lucknow-seo', url: '/ecommerce-development-lucknow' },
+  { label: 'Software & ERP', view: 'lucknow-seo', url: '/software-company-lucknow' },
+  { label: 'Digital Marketing & SEO', view: 'digital-marketing', url: '/digital-marketing' },
   { label: 'Hajj & Umrah Software', view: 'hajj', url: '/hajj-umrah-software' },
   { label: 'Clinic Suite Pro', view: 'clinic', url: '/clinic-management-software-lucknow' },
-  { label: '57 Demos', view: 'demos', url: '/#demos' },
-  { label: 'Solutions', view: 'solutions', url: '/#solutions' },
-  { label: 'Video Editing Agency', view: 'video-editing', url: '/video-editing-agency-lucknow' },
-  { label: 'Web & App', view: 'web', url: '/#web' },
-  { label: 'Digital Marketing', view: 'digital-marketing', url: '/digital-marketing' },
-  { label: 'Software POS', view: 'software', url: '/#software' },
-  { label: 'Work', view: 'portfolio', url: '/#portfolio' },
-  { label: 'Pricing', view: 'pricing', url: '/#pricing' },
-  { label: 'About & Team', view: 'about', url: '/#about' },
+  { label: '57 Live Demos', view: 'demos', url: '/#demos' },
+  { label: 'Pricing & Rate Card', view: 'pricing', url: '/#pricing' },
   { label: 'Contact', view: 'contact', url: '/#contact' },
-  { label: 'Graphic Ad Posters', view: 'posters', url: '/posters' },
 ];
 
 export const Footer: React.FC<FooterProps> = ({ onNavigateView }) => {
@@ -127,38 +125,38 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateView }) => {
               </li>
               <li>
                 <a
-                  href="/#solutions"
+                  href="/pos-billing-software-lucknow"
                   onClick={(e) => {
                     e.preventDefault();
-                    onNavigateView('solutions', '/#solutions');
+                    onNavigateView('lucknow-seo', '/pos-billing-software-lucknow');
                   }}
                   className="hover:text-white transition-colors"
                 >
-                  Mobile Shop Retail POS
+                  Offline GST Retail POS Billing
                 </a>
               </li>
               <li>
                 <a
-                  href="/#solutions"
+                  href="/kot-pos-spot-billing-software"
                   onClick={(e) => {
                     e.preventDefault();
-                    onNavigateView('solutions', '/#solutions');
+                    onNavigateView('lucknow-seo', '/kot-pos-spot-billing-software');
                   }}
                   className="hover:text-white transition-colors"
                 >
-                  Law Chamber Management
+                  Restaurant KOT &amp; Spot Billing POS
                 </a>
               </li>
               <li>
                 <a
-                  href="/#solutions"
+                  href="/ecommerce-development-lucknow"
                   onClick={(e) => {
                     e.preventDefault();
-                    onNavigateView('solutions', '/#solutions');
+                    onNavigateView('lucknow-seo', '/ecommerce-development-lucknow');
                   }}
                   className="hover:text-white transition-colors"
                 >
-                  Restaurant KOT &amp; Bakery Store
+                  E-commerce &amp; Shopify Store Dev
                 </a>
               </li>
             </ul>
@@ -215,20 +213,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateView }) => {
                 href={p.slug}
                 onClick={(e) => {
                   e.preventDefault();
-                  onNavigateView(
-                    p.kind === 'digital-marketing'
-                      ? 'digital-marketing'
-                      : p.kind === 'video-editing'
-                      ? 'video-editing'
-                      : p.kind === 'hajj-umrah'
-                      ? 'hajj'
-                      : p.kind === 'video-drm'
-                      ? 'video-drm'
-                      : p.slug === '/clinic-management-software-lucknow'
-                      ? 'clinic'
-                      : 'lucknow-seo',
-                    p.slug
-                  );
+                  onNavigateView(getViewForSeoPage(p), p.slug);
                 }}
                 className="text-gray-400 hover:text-amber-300 transition-colors inline-flex items-center gap-1 py-0.5 leading-snug"
               >

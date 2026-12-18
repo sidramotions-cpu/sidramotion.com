@@ -26,7 +26,7 @@ Sidra Motion (https://sidramotion.com) is an enterprise technology development c
 
 ### 3.2 KarwanMate / Karwan-e-Haram — Hajj, Umrah & Ziyarat ERP Suite
 - Target: Hajj & Umrah Tour Operators, Ziyarat Caravan Organizers.
-- Live Portal: https://sidramotion.com/hajj-umrah-tours.html
+- Live Portal: https://sidramotion.com/hajj-umrah-software
 - Key Capabilities:
   - Pilgrim ledger management (passports, visas, room allocation in Makkah/Madinah/Karbala).
   - Package pricing calculator with real-time currency conversions (INR, SAR, USD).

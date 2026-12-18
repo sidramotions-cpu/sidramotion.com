@@ -75,7 +75,9 @@ const SHOWREEL_VIDEO_SCHEMA = {
     'Showreel featuring commercial video editing, color grading, and post-production by Sidra Motion in Lucknow.',
   thumbnailUrl: `${SITE_URL}/images/hero-studio-bg.jpg`,
   contentUrl: `${SITE_URL}/videos/video-02-showreel.mp4`,
-  uploadDate: '2026-12-16',
+  embedUrl: `${SITE_URL}/video-editing-agency-lucknow`,
+  duration: 'PT10S',
+  uploadDate: '2026-12-16T09:00:00+05:30',
   publisher: { '@type': 'Organization', name: 'Sidra Motion', url: SITE_URL },
 };
 
@@ -120,8 +122,10 @@ async function main() {
       jsonLdBlocks.unshift(`<meta name="robots" content="noindex, follow" />`);
     }
 
-    if (page.slug === '/' || page.slug === '/video-editing-agency-lucknow' || page.slug === '/video-production-lucknow') {
+    if (page.slug === '/') {
       jsonLdBlocks.push(`<script type="application/ld+json">${JSON.stringify(VIDEO_SERVICE_SCHEMA)}</script>`);
+    }
+    if (page.slug === '/' || page.slug === '/video-editing-agency-lucknow' || page.slug === '/video-production-lucknow') {
       jsonLdBlocks.push(`<script type="application/ld+json">${JSON.stringify(SHOWREEL_VIDEO_SCHEMA)}</script>`);
     }
 
@@ -160,6 +164,38 @@ async function main() {
       );
     }
 
+    if (page.schemaType === 'Service') {
+      jsonLdBlocks.push(
+        `<script type="application/ld+json">${JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: page.h1,
+          description: page.description,
+          serviceType: page.schemaCategory || page.footerLabel,
+          url: canonical,
+          provider: { '@type': 'LocalBusiness', name: 'Sidra Motion', url: SITE_URL },
+          areaServed: [
+            { '@type': 'City', name: 'Lucknow' },
+            { '@type': 'State', name: 'Uttar Pradesh' },
+            { '@type': 'Country', name: 'India' },
+          ],
+        })}</script>`
+      );
+    } else if (page.schemaType === 'SoftwareApplication') {
+      jsonLdBlocks.push(
+        `<script type="application/ld+json">${JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'SoftwareApplication',
+          name: page.h1,
+          description: page.description,
+          applicationCategory: page.schemaCategory || 'BusinessApplication',
+          operatingSystem: 'Web, Android, Windows',
+          url: canonical,
+          provider: { '@type': 'Organization', name: 'Sidra Motion', url: SITE_URL },
+        })}</script>`
+      );
+    }
+
     if (page.faqs && page.faqs.length > 0) {
       jsonLdBlocks.push(
         `<script type="application/ld+json">${JSON.stringify({
@@ -170,39 +206,6 @@ async function main() {
             name: f.q,
             acceptedAnswer: { '@type': 'Answer', text: f.a },
           })),
-        })}</script>`
-      );
-    } else if (page.slug === '/digital-marketing') {
-      jsonLdBlocks.push(
-        `<script type="application/ld+json">${JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          mainEntity: [
-            {
-              '@type': 'Question',
-              name: 'What does Sidra Motion offer for Digital Marketing Complete Service?',
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: 'Full-funnel digital marketing and 12-phase SEO execution with direct WhatsApp inquiry on every service. Complete Digital Marketing & SEO Services by Sidra Motion: On-Page, Off-Page, Technical & Local SEO, Google Ads, Social Media, Content, WhatsApp & Video Marketing.',
-              },
-            },
-            {
-              '@type': 'Question',
-              name: 'Does Sidra Motion provide Digital Marketing Complete Service in Lucknow and outside India?',
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: 'Yes. Sidra Motion is based in Lucknow, Uttar Pradesh and serves businesses across Lucknow, Uttar Pradesh, India, as well as international clients in the US, UK, Canada, Europe, and the Middle East.',
-              },
-            },
-            {
-              '@type': 'Question',
-              name: 'How can I request a demo or quote for Digital Marketing Complete Service?',
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: 'You can contact Sidra Motion directly on WhatsApp or phone at +91 6306348371, email contact@sidramotion.com, or visit https://sidramotion.com/digital-marketing to schedule a live demo and consultation.',
-              },
-            },
-          ],
         })}</script>`
       );
     }
@@ -278,7 +281,7 @@ async function main() {
   fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf-8');
 
   // Generate sitemap.xml cleanly from indexable SEO_PAGES (exclude noindex pages)
-  const today = '2026-12-16';
+  const today = new Date().toISOString().slice(0, 10);
   const urlEntries = pages
     .filter((p) => !p.noindex)
     .map((p) => {
