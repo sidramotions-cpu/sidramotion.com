@@ -1298,7 +1298,7 @@ export const VideoEditingAgencyPage: React.FC<{
               <MessageCircle className="w-4 h-4" /> WhatsApp Video Brief ({CONTACT.primaryPhoneDisplay})
             </a>
             <a
-              href={`tel:${CONTACT.primaryPhoneRaw}`}
+              href={`tel:+${CONTACT.whatsappNumber}`}
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl glass-panel hover:bg-white/10 text-white font-bold text-sm transition-colors"
             >
               <Phone className="w-4 h-4 text-amber-400" /> Call Studio

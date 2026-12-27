@@ -177,7 +177,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateView }) => {
                 </a>
               </li>
               <li>
-                <a href={`tel:${CONTACT.primaryPhoneRaw}`} className="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200">
+                <a href={`tel:+${CONTACT.whatsappNumber}`} className="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200">
                   <Phone className="w-3.5 h-3.5" /> {CONTACT.primaryPhoneDisplay} (Call)
                 </a>
               </li>
@@ -259,7 +259,7 @@ export const FloatingContact: React.FC<{
       <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0a0d14]/95 backdrop-blur-xl border-t border-white/15 px-2 py-2">
         <div className="grid grid-cols-4 gap-1.5 max-w-md mx-auto">
           <a
-            href={`tel:${CONTACT.primaryPhoneRaw}`}
+            href={`tel:+${CONTACT.whatsappNumber}`}
             className="flex flex-col items-center justify-center py-1.5 rounded-xl bg-white/5 text-amber-300 text-[11px] font-semibold"
           >
             <Phone className="w-4 h-4 mb-0.5" />

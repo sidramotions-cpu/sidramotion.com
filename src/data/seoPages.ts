@@ -47,10 +47,10 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/digital-marketing',
-    title: 'Digital Marketing & SEO Company in Lucknow | 160-Step SEO Service',
+    title: 'SEO Company in Lucknow & Digital Marketing Agency | Sidra Motion',
     description:
-      'Results-driven Digital Marketing & SEO company in Lucknow: Technical SEO, Local GMB ranking, Google/Meta Ads & 160-point SEO checklist. WhatsApp +91 6306348371.',
-    h1: 'Digital Marketing & SEO Company in Lucknow',
+      'SEO company in Lucknow for Google Search & Maps ranking, technical SEO audits, Google/Meta Ads & 160-step checklist. Call/WhatsApp +91 6306348371.',
+    h1: 'SEO Company & Digital Marketing Agency in Lucknow',
     eyebrow: 'DIGITAL MARKETING & SEO SERVICES IN LUCKNOW',
     intro:
       'Complete Digital Marketing & SEO Company in Lucknow helping local businesses and global brands rank on Google Search & Maps. Browse 76 marketing services across 12 disciplines and our 160-deliverable SEO checklist.',
@@ -221,6 +221,7 @@ export const SEO_PAGES: SeoPageConfig[] = [
       },
     ],
     relatedSlugs: [
+      '/seller-suite-pro',
       '/erp-software-development-company-lucknow',
       '/crm-software-development-lucknow',
       '/pos-billing-software-lucknow',
@@ -228,6 +229,53 @@ export const SEO_PAGES: SeoPageConfig[] = [
     ],
     ctaTab: 'demos',
     footerLabel: 'Software Company in Lucknow',
+  },
+  {
+    slug: '/seller-suite-pro',
+    title: 'Seller Suite Pro | Meesho, Amazon & Flipkart Profit & Order ERP',
+    description:
+      'Seller Suite Pro by Sidra Motion: Meesho, Amazon & Flipkart order reconciliation, RTO/return loss tracking, settlement & profit ERP. Call/WhatsApp +91 6306348371.',
+    h1: 'Seller Suite Pro — E-Commerce Order, Settlement & Profit ERP',
+    eyebrow: 'SIDRA MOTION • MEESHO, AMAZON & FLIPKART SELLER SOFTWARE',
+    intro:
+      'Dedicated marketplace seller ERP built for Indian Meesho, Amazon, and Flipkart sellers to reconcile payouts, track RTO & customer return losses, calculate true SKU-wise net profit, and monitor stock from one dashboard.',
+    kind: 'lucknow-service',
+    changefreq: 'weekly',
+    priority: '0.95',
+    schemaType: 'SoftwareApplication',
+    schemaCategory: 'BusinessApplication',
+    startingPrice: 'Custom Plan / One-Time Setup Quote',
+    deliveryTime: 'Demo & Setup Confirmed on Call',
+    highlights: [
+      'SKU-wise net profit calculator after shipping, ads, commissions & returns',
+      'Meesho, Amazon & Flipkart payment settlement & discrepancy reconciliation',
+      'RTO vs. customer return loss tracking with courier claim visibility',
+      'Centralized inventory, purchase cost tracking & GST-ready export reports',
+      'Direct WhatsApp & phone support on +91 6306348371 from Lucknow team',
+    ],
+    useCases: [
+      'Meesho suppliers & resellers tracking real margin per order',
+      'Amazon & Flipkart sellers reconciling weekly payouts and return losses',
+      'Multi-marketplace D2C & wholesale brands managing central stock',
+    ],
+    faqs: [
+      {
+        q: 'Which marketplaces does Seller Suite Pro support?',
+        a: 'Seller Suite Pro is built for Indian online sellers operating on Meesho, Amazon, and Flipkart—consolidating orders, settlements, returns, RTO losses, and SKU margins in one place.',
+      },
+      {
+        q: 'How can I request a live demo of Seller Suite Pro?',
+        a: 'Call or WhatsApp +91 6306348371 directly to schedule a live walkthrough tailored to your marketplace order volume.',
+      },
+    ],
+    relatedSlugs: [
+      '/software-company-lucknow',
+      '/ecommerce-development-lucknow',
+      '/erp-software-development-company-lucknow',
+      '/pos-billing-software-lucknow',
+    ],
+    ctaTab: 'demos',
+    footerLabel: 'Seller Suite Pro (Meesho & Amazon ERP)',
   },
   {
     slug: '/crm-software-development-lucknow',
@@ -701,10 +749,10 @@ export const SEO_PAGES: SeoPageConfig[] = [
   },
   {
     slug: '/video-editing-agency-lucknow',
-    title: 'Best Video Editing Company & Agency in Lucknow | Sidra Motion',
+    title: 'Video Editing Company in Lucknow | Call +91 6306348371',
     description:
-      'Best video editing company in Lucknow for Instagram Reels, YouTube videos, podcasts, DaVinci color grading & commercial ads. Watch showreel & WhatsApp +91 6306348371.',
-    h1: 'Best Video Editing Company & Agency in Lucknow',
+      'Video editing company & agency in Lucknow for Reels, Shorts, YouTube videos, podcasts & DaVinci color grading. Contact +91 6306348371 (Call/WhatsApp).',
+    h1: 'Video Editing Company & Agency in Lucknow',
     eyebrow: 'SIDRA MOTION • VIDEO EDITING & POST-PRODUCTION LUCKNOW',
     intro:
       'Dedicated video editing company in Lucknow led by Anwar Haider & Ali Mazhar—editing high-retention Instagram Reels, YouTube videos, podcasts, and brand ads using Premiere Pro, After Effects, and DaVinci Resolve.',

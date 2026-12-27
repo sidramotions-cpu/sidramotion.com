@@ -540,7 +540,7 @@ export const ContactSection: React.FC = () => {
             </a>
 
             <a
-              href={`tel:${CONTACT.primaryPhoneRaw}`}
+              href={`tel:+${CONTACT.whatsappNumber}`}
               className="block rounded-2xl glass-panel p-5 hover:border-amber-500/40 transition-colors"
             >
               <div className="text-[11px] font-bold uppercase tracking-wider text-amber-400">DIRECT CALL ONLY</div>

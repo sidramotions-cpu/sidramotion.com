@@ -276,6 +276,10 @@ async function main() {
       /<meta name="description" content="[^"]*"\s*\/>/,
       `<meta name="description" content="The requested page could not be found on Sidra Motion." />`
     )
+    .replace(
+      /<link rel="canonical" href="[^"]*"\s*\/>/,
+      `<link rel="canonical" href="${SITE_URL}/404" />`
+    )
     .replace('<!--app-head-->', `<meta name="robots" content="noindex, nofollow" />`)
     .replace('<!--app-html-->', render('/__not_found_404__'));
   fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf-8');

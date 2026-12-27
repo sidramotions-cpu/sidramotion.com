@@ -96,7 +96,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeView, onNavigateView, onOp
           </div>
           <div className="flex items-center gap-4">
             <a
-              href={`tel:${CONTACT.primaryPhoneRaw}`}
+              href={`tel:+${CONTACT.whatsappNumber}`}
               className="hover:text-amber-400 transition-colors inline-flex items-center gap-1"
             >
               <Phone className="w-3 h-3 text-amber-400" /> Direct Call: {CONTACT.primaryPhoneDisplay}
